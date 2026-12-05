@@ -21,34 +21,41 @@ for (const e of eras) {
 }
 fs.writeFileSync('docs/dino-collection.md', md);
 
-// 무료 ChatGPT용: 한 번에 그림 1장. 모든 문구에 스타일이 들어 있어 어느 채팅에서든 그대로 붙여넣으면 된다.
-const SHORT_STYLE = `Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.`;
-const ERA_RIM: Record<string,string> = {
-  triassic: 'Rim light and highlights: warm amber gold and rose gold.',
-  jurassic: 'Rim light and highlights: emerald green and pearly cyan.',
-  cretaceous: 'Rim light and highlights: deep ruby red and aurora violet.',
+// 무료 ChatGPT용: 한 번에 2x2 시트(4종). 모든 문구에 스타일이 들어 있어 어느 채팅에서든 그대로 붙여넣으면 된다.
+// 받은 시트는 scripts/split-sheet.mjs 로 4장으로 잘라 배경을 지운다.
+type D = typeof DINO_ENTRIES[number];
+const RIM: Record<string,string> = {
+  triassic: 'amber gold and rose gold rim light',
+  jurassic: 'emerald green and pearly cyan rim light',
+  cretaceous: 'deep ruby red and aurora violet rim light',
 };
-const sizeOf = (d: typeof DINO_ENTRIES[number]) => { const m = d.size.match(/[0-9.]+(~[0-9.]+)?(m|cm)/); return m ? ', about ' + m[0].replace('~','-') : ''; };
-const block = (d: typeof DINO_ENTRIES[number], n: number) =>
-  `**${n}. ${d.nameKo}** → 저장 이름 \`${d.id}.png\`\n\`\`\`\nDraw: ${d.scientificName} (${ERA_EN[d.era]}${sizeOf(d)}): ${d.look}.\n${ERA_RIM[d.era]}\n${SHORT_STYLE}\n\`\`\`\n\n`;
-const TEST = ['d_tyrannosaurus','d_triceratops','d_stegosaurus','d_coelophysis','d_quetzalcoatlus','d_mosasaurus'];
+const sizeOf = (d: D) => { const m = d.size.match(/[0-9.]+(~[0-9.]+)?(m|cm)/); return m ? ', about ' + m[0].replace('~','-') : ''; };
+const POS = ['Top-left', 'Top-right', 'Bottom-left', 'Bottom-right'];
+const SHEET_STYLE = `Make ONE square image split into a 2x2 grid of four equal square cells, separated by wide empty gutters. Each cell shows exactly ONE prehistoric creature, full body, three-quarter view, centered in its cell, filling about 75% of the cell, never touching the cell edges or another creature. Background of the whole image: plain flat pure WHITE, no scenery, no ground, no shadows, no text, no labels, no numbers, no frames, no borders. Same art style in all four cells: semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing colored rim light along each outline. Strong simple silhouettes that read clearly at small icon size. Ignore any scenery words; only small props touching a creature are allowed.`;
+const sheet = (ds: D[], n: number) => {
+  let t = `**시트 ${String(n).padStart(2,'0')}** · ${ds.map(d => d.nameKo).join(', ')}\n저장 이름 \`sheet-${String(n).padStart(2,'0')}.png\`\n\`\`\`\n${SHEET_STYLE}\n\n`;
+  ds.forEach((d, i) => { t += `${POS[i]}: ${d.scientificName} (${ERA_EN[d.era]}${sizeOf(d)}): ${d.look}. Use ${RIM[d.era]}.\n`; });
+  if (ds.length < 4) t += `${POS.slice(ds.length).join(', ')}: leave empty (plain white).\n`;
+  return t + `\`\`\`\n\n`;
+};
+const TEST = ['d_coelophysis','d_stegosaurus','d_tyrannosaurus','d_quetzalcoatlus'];
 const rest = DINO_ENTRIES.filter(d => !TEST.includes(d.id));
-const PER_DAY = 5;
-let p = `# GPT 그림 요청 문구 (공룡카드 ${DINO_ENTRIES.length}종 · 무료 ChatGPT용)\n\n`;
+const sheets: D[][] = [TEST.map(id => DINO_ENTRIES.find(d => d.id === id)!)];
+for (let i = 0; i < rest.length; i += 4) sheets.push(rest.slice(i, i + 4));
+let p = `# GPT 그림 요청 문구 (공룡카드 ${DINO_ENTRIES.length}종 · 2x2 시트 ${sheets.length}장)\n\n`;
 p += `## 쓰는 방법\n\n`;
-p += `1. 회색 상자 하나 = 그림 1장이에요. 상자 하나를 통째로 복사해서 ChatGPT에 붙여넣으면 끝이에요.\n`;
+p += `1. 회색 상자 하나 = 그림 1장(공룡 4마리, 2x2)이에요. 상자를 통째로 복사해서 ChatGPT에 붙여넣으면 돼요.\n`;
 p += `2. 상자마다 스타일 설명이 다 들어 있어서, 새 채팅에서 해도 되고 날짜가 달라져도 그림체가 맞아요.\n`;
-p += `3. 무료 버전은 하루에 그릴 수 있는 장수가 정해져 있어서, 하루 ${PER_DAY}장씩 나눠 뒀어요. 한도에 걸리면 거기서 멈추고 다음 날 이어서 하면 돼요.\n`;
-p += `4. 받은 그림은 상자 위에 적힌 저장 이름 그대로 저장해 주세요 (예: \`d_tyrannosaurus.png\`).\n`;
-p += `5. 배경이 투명하게 안 나오면 같은 채팅에 \`Make the background transparent\` 라고 한 줄 보내 주세요.\n`;
-p += `6. 그림체가 처음과 달라 보이면, 처음에 마음에 든 그림을 같이 올리고 \`Same style as this image\` 라고 덧붙이면 잘 맞아요.\n\n`;
-p += `## 먼저 시험 그림 6장\n\n시대와 모양이 다른 6종으로 그림체부터 확인해요. 마음에 들면 1일차부터 시작하세요.\n\n`;
-TEST.forEach((id, k) => { p += block(DINO_ENTRIES.find(d => d.id === id)!, k + 1); });
-let n = TEST.length;
-for (let day = 0; day * PER_DAY < rest.length; day++) {
-  const batch = rest.slice(day * PER_DAY, (day + 1) * PER_DAY);
-  p += `## ${day + 1}일차 · ${ERA_KO[batch[0].era]}${batch[batch.length-1].era !== batch[0].era ? '~' + ERA_KO[batch[batch.length-1].era] : ''} (${n + 1}~${n + batch.length}번)\n\n`;
-  for (const d of batch) p += block(d, ++n);
-}
+p += `3. 배경은 일부러 **흰색**으로 받아요. 칸마다 투명 배경은 잘 안 나와서, 흰 배경을 제가 지우는 게 더 깔끔해요.\n`;
+p += `4. 받은 그림은 상자 위의 이름(예: \`sheet-01.png\`)으로 저장해서 이 스레드에 올려 주세요. 제가 4장으로 잘라서 게임에 넣을게요.\n`;
+p += `5. 공룡이 서로 붙어 있거나, 글자·테두리가 들어가거나, 칸이 4개가 아니면 같은 채팅에 \`Redo: 4 separate creatures, wide white gutters, no text\` 라고 보내 주세요.\n`;
+p += `6. 무료 버전은 하루에 그릴 수 있는 장수가 정해져 있어요. 한도에 걸리면 다음 날 그다음 시트부터 이어서 하면 돼요.\n\n`;
+p += `## 먼저 시험 시트 1장\n\n트라이아스기·쥐라기·백악기·익룡이 하나씩 섞여 있어요. 그림체가 마음에 들면 시트 02부터 차례로 하세요.\n\n`;
+sheets.forEach((ds, k) => {
+  if (k === 1) p += `## 본 시트\n\n`;
+  p += sheet(ds, k + 1);
+});
 fs.writeFileSync('docs/gpt-image-prompts.md', p);
+fs.mkdirSync('public/dinos', { recursive: true });
+fs.writeFileSync('public/dinos/sheets.json', JSON.stringify(Object.fromEntries(sheets.map((ds, k) => [String(k + 1).padStart(2, '0'), ds.map(d => d.id)])), null, 1) + '\n');
 console.log(DINO_ENTRIES.length, eras.map(e=>DINO_ENTRIES.filter(d=>d.era===e).length));

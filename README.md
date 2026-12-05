@@ -8,6 +8,7 @@ React + Vite + TypeScript + Tailwind CSS.
 - 공룡 도감 데이터 215종: `src/data/dino/` (트라이아스기 53 · 쥐라기 73 · 백악기 89)
 - 도감 읽기용: `docs/dino-collection.md`
 - GPT 그림 요청 문구: `docs/gpt-image-prompts.md`
+- 2x2 그림 시트 자르기: `node scripts/split-sheet.mjs <시트 번호> <그림 파일>` → `public/dinos/<id>.png`
 - 두 문서는 데이터에서 다시 만들어요: `npx tsx scripts/gen-dino-docs.ts`
 - 12개 언어 구조: `src/i18n/` (언어별 파일, 고른 언어만 내려받기)
 

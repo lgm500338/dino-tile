@@ -1,0 +1,325 @@
+{
+ "10": [
+  "d_erythrosuchus",
+  "d_saurosuchus",
+  "d_postosuchus",
+  "d_desmatosuchus"
+ ],
+ "11": [
+  "d_stagonolepis",
+  "d_effigia",
+  "d_smilosuchus",
+  "d_longisquama"
+ ],
+ "12": [
+  "d_sharovipteryx",
+  "d_kuehneosaurus",
+  "d_drepanosaurus",
+  "d_trilophosaurus"
+ ],
+ "13": [
+  "d_lystrosaurus",
+  "d_cynognathus",
+  "d_thrinaxodon",
+  "d_morganucodon"
+ ],
+ "14": [
+  "d_mastodonsaurus",
+  "d_metoposaurus",
+  "d_odontochelys",
+  "d_proganochelys"
+ ],
+ "15": [
+  "d_dilophosaurus",
+  "d_cryolophosaurus",
+  "d_megalosaurus",
+  "d_eustreptospondylus"
+ ],
+ "16": [
+  "d_monolophosaurus",
+  "d_guanlong",
+  "d_yangchuanosaurus",
+  "d_sinraptor"
+ ],
+ "17": [
+  "d_allosaurus",
+  "d_torvosaurus",
+  "d_ceratosaurus",
+  "d_limusaurus"
+ ],
+ "18": [
+  "d_compsognathus",
+  "d_juravenator",
+  "d_ornitholestes",
+  "d_anchiornis"
+ ],
+ "19": [
+  "d_yiqi",
+  "d_epidexipteryx",
+  "d_archaeopteryx",
+  "d_massospondylus"
+ ],
+ "20": [
+  "d_lufengosaurus",
+  "d_anchisaurus",
+  "d_vulcanodon",
+  "d_shunosaurus"
+ ],
+ "21": [
+  "d_cetiosaurus",
+  "d_omeisaurus",
+  "d_mamenchisaurus",
+  "d_brachiosaurus"
+ ],
+ "22": [
+  "d_giraffatitan",
+  "d_diplodocus",
+  "d_apatosaurus",
+  "d_brontosaurus"
+ ],
+ "23": [
+  "d_barosaurus",
+  "d_supersaurus",
+  "d_camarasaurus",
+  "d_dicraeosaurus"
+ ],
+ "24": [
+  "d_europasaurus",
+  "d_turiasaurus",
+  "d_heterodontosaurus",
+  "d_lesothosaurus"
+ ],
+ "25": [
+  "d_scutellosaurus",
+  "d_scelidosaurus",
+  "d_huayangosaurus",
+  "d_tuojiangosaurus"
+ ],
+ "26": [
+  "d_kentrosaurus",
+  "d_miragaia",
+  "d_gargoyleosaurus",
+  "d_camptosaurus"
+ ],
+ "27": [
+  "d_dryosaurus",
+  "d_kulindadromeus",
+  "d_yinlong",
+  "d_fruitadens"
+ ],
+ "28": [
+  "d_dimorphodon",
+  "d_dorygnathus",
+  "d_rhamphorhynchus",
+  "d_pterodactylus"
+ ],
+ "29": [
+  "d_darwinopterus",
+  "d_anurognathus",
+  "d_ichthyosaurus",
+  "d_temnodontosaurus"
+ ],
+ "30": [
+  "d_stenopterygius",
+  "d_ophthalmosaurus",
+  "d_plesiosaurus",
+  "d_rhomaleosaurus"
+ ],
+ "31": [
+  "d_cryptoclidus",
+  "d_liopleurodon",
+  "d_pliosaurus",
+  "d_metriorhynchus"
+ ],
+ "32": [
+  "d_dakosaurus",
+  "d_castorocauda",
+  "d_juramaia",
+  "d_volaticotherium"
+ ],
+ "33": [
+  "d_tarbosaurus",
+  "d_albertosaurus",
+  "d_yutyrannus",
+  "d_giganotosaurus"
+ ],
+ "34": [
+  "d_carcharodontosaurus",
+  "d_mapusaurus",
+  "d_concavenator",
+  "d_spinosaurus"
+ ],
+ "35": [
+  "d_baryonyx",
+  "d_suchomimus",
+  "d_irritator",
+  "d_carnotaurus"
+ ],
+ "36": [
+  "d_majungasaurus",
+  "d_masiakasaurus",
+  "d_deinonychus",
+  "d_velociraptor"
+ ],
+ "37": [
+  "d_utahraptor",
+  "d_microraptor",
+  "d_sinosauropteryx",
+  "d_austroraptor"
+ ],
+ "38": [
+  "d_halszkaraptor",
+  "d_troodon",
+  "d_mononykus",
+  "d_therizinosaurus"
+ ],
+ "39": [
+  "d_oviraptor",
+  "d_citipati",
+  "d_gigantoraptor",
+  "d_anzu"
+ ],
+ "40": [
+  "d_gallimimus",
+  "d_deinocheirus",
+  "d_confuciusornis",
+  "d_hesperornis"
+ ],
+ "41": [
+  "d_vegavis",
+  "d_argentinosaurus",
+  "d_patagotitan",
+  "d_dreadnoughtus"
+ ],
+ "42": [
+  "d_sauroposeidon",
+  "d_amargasaurus",
+  "d_nigersaurus",
+  "d_saltasaurus"
+ ],
+ "43": [
+  "d_rapetosaurus",
+  "d_pukyongosaurus",
+  "d_iguanodon",
+  "d_ouranosaurus"
+ ],
+ "44": [
+  "d_hypsilophodon",
+  "d_leaellynasaura",
+  "d_thescelosaurus",
+  "d_psittacosaurus"
+ ],
+ "45": [
+  "d_protoceratops",
+  "d_koreaceratops",
+  "d_koreanosaurus",
+  "d_triceratops"
+ ],
+ "46": [
+  "d_styracosaurus",
+  "d_chasmosaurus",
+  "d_kosmoceratops",
+  "d_pachyrhinosaurus"
+ ],
+ "47": [
+  "d_ankylosaurus",
+  "d_euoplocephalus",
+  "d_borealopelta",
+  "d_edmontonia"
+ ],
+ "48": [
+  "d_minmi",
+  "d_pachycephalosaurus",
+  "d_parasaurolophus",
+  "d_corythosaurus"
+ ],
+ "49": [
+  "d_lambeosaurus",
+  "d_edmontosaurus",
+  "d_maiasaura",
+  "d_shantungosaurus"
+ ],
+ "50": [
+  "d_hatzegopteryx",
+  "d_pteranodon",
+  "d_nyctosaurus",
+  "d_tupandactylus"
+ ],
+ "51": [
+  "d_pterodaustro",
+  "d_anhanguera",
+  "d_mosasaurus",
+  "d_tylosaurus"
+ ],
+ "52": [
+  "d_elasmosaurus",
+  "d_kronosaurus",
+  "d_archelon",
+  "d_xiphactinus"
+ ],
+ "53": [
+  "d_cretoxyrhina",
+  "d_sarcosuchus",
+  "d_deinosuchus",
+  "d_simosuchus"
+ ],
+ "54": [
+  "d_repenomamus",
+  "d_beelzebufo",
+  "d_sanajeh"
+ ],
+ "01": [
+  "d_coelophysis",
+  "d_stegosaurus",
+  "d_tyrannosaurus",
+  "d_quetzalcoatlus"
+ ],
+ "02": [
+  "d_nyasasaurus",
+  "d_eoraptor",
+  "d_eodromaeus",
+  "d_herrerasaurus"
+ ],
+ "03": [
+  "d_staurikosaurus",
+  "d_saturnalia",
+  "d_buriolestes",
+  "d_pisanosaurus"
+ ],
+ "04": [
+  "d_tawa",
+  "d_chindesaurus",
+  "d_liliensternus",
+  "d_plateosaurus"
+ ],
+ "05": [
+  "d_riojasaurus",
+  "d_thecodontosaurus",
+  "d_mussaurus",
+  "d_lessemsaurus"
+ ],
+ "06": [
+  "d_silesaurus",
+  "d_lagerpeton",
+  "d_eudimorphodon",
+  "d_peteinosaurus"
+ ],
+ "07": [
+  "d_preondactylus",
+  "d_utatsusaurus",
+  "d_cymbospondylus",
+  "d_mixosaurus"
+ ],
+ "08": [
+  "d_shonisaurus",
+  "d_nothosaurus",
+  "d_placodus",
+  "d_henodus"
+ ],
+ "09": [
+  "d_atopodentatus",
+  "d_tanystropheus",
+  "d_euparkeria",
+  "d_proterosuchus"
+ ]
+}
