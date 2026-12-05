@@ -86,7 +86,7 @@ const ROWS: DinoRow[] = [
     '쥐 도마뱀', '어른 몸길이 약 6~8m', '초식', '아르헨티나 파타고니아',
     '처음 발견된 화석이 손바닥만 한 새끼여서 "쥐"라는 이름이 붙었지만, 어른은 몇 톤에 이르렀습니다.',
     '100개가 넘는 알과 80마리가 넘는 개체가 한곳에서 발견되어, 공룡이 무리 지어 산 가장 오래된 증거로 꼽힙니다.',
-    'tiny hatchling early sauropodomorph curled beside cracked eggs, big eyes, short snout'],
+    'large long-necked early sauropodomorph walking on four legs, small head, long tail, with a tiny big-eyed hatchling beside cracked eggs at its feet'],
   ['d_lessemsaurus', 'Lessemsaurus', '레셈사우루스', 'S', '후기 트라이아스기 (약 2억 1천만 년 전)',
     '레셈의 도마뱀 (공룡 작가 돈 레셈의 이름)', '몸길이 약 9m', '초식', '아르헨티나',
     '트라이아스기가 끝나기 전에 이미 몇 톤 무게로 커진, 거대 용각류의 선구자입니다.',

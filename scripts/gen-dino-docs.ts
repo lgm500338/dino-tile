@@ -64,10 +64,14 @@ let li = 0, si = 0;
 const colorOf = (d: D) => HAS_COLOR.test(d.look) ? '' : ` Coloring: ${d.group === 'M' ? SEA[si++ % SEA.length] : LAND[li++ % LAND.length]}.`;
 const sizeOf = (d: D) => { const m = d.size.match(/[0-9.]+(~[0-9.]+)?(m|cm)/); return m ? ', about ' + m[0].replace('~','-') : ''; };
 const POS = ['Top-left', 'Top-right', 'Bottom-left', 'Bottom-right'];
-const SHEET_STYLE = `Make ONE square image split into a 2x2 grid of four equal square cells, separated by wide empty gutters. Each cell shows exactly ONE prehistoric creature, full body, three-quarter view, centered in its cell, filling about 75% of the cell, never touching the cell edges or another creature. Background of the whole image: plain flat pure WHITE, no scenery, no ground, no shadows, no text, no labels, no numbers, no frames, no borders. Same art style in all four cells: semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated natural colors (not pastel), subtle glossy sheen, soft neutral daylight from upper left, thin soft white rim light along each outline. IMPORTANT: the four creatures must look clearly different from each other: follow each one's own coloring, body shape, head shape, posture and size exactly as written; do not give them a shared color scheme. Strong simple silhouettes that read clearly at small icon size. Ignore any scenery words; only small props touching a creature are allowed.`;
+const SHEET_STYLE = `Make ONE square image split into a 2x2 grid of four equal square quarters. Each quarter shows exactly ONE prehistoric creature, full body, three-quarter side view, centered inside its own quarter and filling about 70% of it, with clear empty white space between the quarters; creatures never overlap or touch each other or the image edges. The image contains ONLY the four creatures: plain flat pure WHITE background everywhere, no sun, no moon, no glow or halo behind them, no ground, no cast shadows, no plants, no water, no scenery, no text, no labels, no numbers, no frames, no borders, no vignette. Bright, evenly lit, high detail, sharp focus, crisp clean edges. Same art style in all four quarters: semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Vivid rich saturated natural colors (not dark, not muddy, not pastel), subtle glossy sheen, soft daylight from upper left, thin soft white rim light along each outline. IMPORTANT: the four creatures must look clearly different from each other: follow each one's own coloring, body shape, head shape, posture and size exactly as written; do not give them a shared color scheme. Strong simple silhouettes that read clearly at small icon size.`;
+// 배경·장소를 말하는 부분은 그림 요청에서 뺀다 (Gemini가 해·땅을 그려 넣는 것을 막기 위해)
+const SCENERY = /\b(desert|forest|sky|sea|ocean|water|river|lake|lagoon|shore|shoreline|coast|coastline|landscape|plains|badlands|island|swamp|swampy|mountain|peaks|night|dusk|twilight|valley|ground|beach|cliff|sun|thunderstorm|snowy|misty|aurora|dunes|rocky|rock|trees|tree|branch|jungle|wetland|tidal|flat|sandstorm|delta|stream|lava|scale|frame|footprints|burrow|termite|plants?|leaves|reservoir|limestone|petrified|logs|silhouette ahead|behind|background)\b/i;
+const cleanLook = (look: string) => look.split(/,\s*/).filter((c, i) => i === 0 || !SCENERY.test(c)).map(c => i0(c)).join(', ');
+const i0 = (c: string) => c.replace(/\s+(in|on|under|among|between|over|along|at|near|across|through|into|above)\s+(a|an|the)?\s*[^,]*$/i, (m) => SCENERY.test(m) ? '' : m);
 const sheet = (ds: D[], n: number) => {
   let t = `**시트 ${String(n).padStart(2,'0')}** · ${ds.map(d => d.nameKo).join(', ')}\n저장 이름 \`sheet-${String(n).padStart(2,'0')}.png\`\n\`\`\`\n${SHEET_STYLE}\n\n`;
-  ds.forEach((d, i) => { t += `${POS[i]}: ${d.scientificName} (${d.groupKo === '익룡' ? 'pterosaur' : d.group === 'M' ? 'marine reptile' : 'prehistoric animal'}, ${ERA_EN[d.era]}${sizeOf(d)}): ${d.look}.${colorOf(d)}\n`; });
+  ds.forEach((d, i) => { t += `${POS[i]}: ${d.scientificName} (${d.groupKo === '익룡' ? 'pterosaur' : d.group === 'M' ? 'marine reptile' : 'prehistoric animal'}, ${ERA_EN[d.era]}${sizeOf(d)}): ${cleanLook(d.look)}.${colorOf(d)}\n`; });
   if (ds.length < 4) t += `${POS.slice(ds.length).join(', ')}: leave empty (plain white).\n`;
   return t + `\`\`\`\n\n`;
 };
@@ -100,7 +104,7 @@ for (const e of eras) sheets.push(...mix(DINO_ENTRIES.filter(d => d.era === e &&
 const PER_DAY = 3;
 let p = `# GPT 그림 요청 문구 (공룡카드 ${DINO_ENTRIES.length}종 · 2x2 시트 ${sheets.length}장)\n\n`;
 p += `## 쓰는 방법\n\n`;
-p += `1. 회색 상자 하나 = 그림 1장(공룡 4마리, 2x2)이에요. 상자를 통째로 복사해서 ChatGPT에 붙여넣으면 돼요.\n`;
+p += `0. ChatGPT와 Gemini 둘 다 같은 문구로 쓸 수 있어요.\n1. 회색 상자 하나 = 그림 1장(공룡 4마리, 2x2)이에요. 상자를 통째로 복사해서 ChatGPT에 붙여넣으면 돼요.\n`;
 p += `2. 상자마다 스타일 설명이 다 들어 있어서, 새 채팅에서 해도 되고 날짜가 달라져도 그림체가 맞아요.\n`;
 p += `3. 배경은 일부러 **흰색**으로 받아요. 칸마다 투명 배경은 잘 안 나와서, 흰 배경을 제가 지우는 게 더 깔끔해요.\n`;
 p += `4. 받은 그림은 상자 위의 이름(예: \`sheet-01.png\`)으로 저장해서 이 스레드에 올려 주세요. 제가 4장으로 잘라서 게임에 넣을게요.\n`;
