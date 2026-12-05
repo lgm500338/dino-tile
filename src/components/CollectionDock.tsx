@@ -61,9 +61,8 @@ export const CollectionDock: React.FC<CollectionDockProps> = ({
           {Array.from({ length: maxSlots }).map((_, idx) => (
             <div
               key={`slot-bg-${idx}`}
-              className="w-full h-full rounded-lg bg-[#0e1724]/90 border border-[#1b2b3d] shadow-[inset_0_2px_4px_rgba(0,0,0,0.7)] flex items-center justify-center"
+              className="w-full h-full rounded-lg bg-gradient-to-b from-[#fffdf8] to-[#f1e9da] border border-[#d9ccb4] shadow-[inset_0_-2px_3px_rgba(150,120,80,0.25)] flex items-center justify-center"
             >
-              <div className="w-1.5 h-1.5 rounded-full bg-slate-800/60" />
             </div>
           ))}
         </div>
@@ -101,6 +100,7 @@ export const CollectionDock: React.FC<CollectionDockProps> = ({
                     size="sm"
                     isInDock={true}
                     highlightMatch={isClearing}
+                    layoutKey={`dino-${dockTile.originalTileId}`}
                     language={language}
                   />
                 </motion.div>

@@ -29,7 +29,7 @@ const speckles = (c: string) =>
     `radial-gradient(circle at 55% 88%, ${c} 0 1px, transparent 2px)`,
   ].join(',');
 
-export const Shell: React.FC<{ dino: Pick<DinoEntry, 'id' | 'era' | 'nameKo'>; covered: boolean; thin?: boolean }> = ({ dino, covered, thin }) => {
+export const Shell: React.FC<{ dino: Pick<DinoEntry, 'id' | 'era' | 'nameKo'>; covered: boolean; thin?: boolean; noArt?: boolean; layoutId?: string }> = ({ dino, covered, thin, noArt, layoutId }) => {
   const s = SHELL[dino.era];
   return (
     <>
@@ -42,13 +42,26 @@ export const Shell: React.FC<{ dino: Pick<DinoEntry, 'id' | 'era' | 'nameKo'>; c
           boxShadow: 'inset 0 -5px 8px rgba(120,80,50,0.25), inset 0 3px 4px rgba(255,255,255,0.9)',
         }}
       />
-      <img
-        src={`/dinos/${dino.id}.png`}
-        alt={dino.nameKo}
-        draggable={false}
-        className="absolute pointer-events-none select-none"
-        style={{ left: '4%', top: '-6%', width: '92%', height: '112%', objectFit: 'contain', filter: 'drop-shadow(0 1px 1px rgba(0,0,0,0.35))' }}
-      />
+      {/* 알 껍데기에 그려진 그림처럼: 알 모양 안으로 잘라 넣고 위에 광택을 한 겹 덮는다 */}
+      {!noArt && (
+        <div className="absolute overflow-hidden" style={{ inset: '7% 6% 8% 6%', borderRadius: EGG_RADIUS }}>
+          <motion.img
+            layoutId={layoutId}
+            src={`/dinos/${dino.id}.png`}
+            alt={dino.nameKo}
+            draggable={false}
+            className="absolute inset-0 w-full h-full pointer-events-none select-none"
+            style={{ objectFit: 'contain', transform: 'scale(1.08)', filter: 'saturate(1.08) contrast(1.04)' }}
+          />
+        </div>
+      )}
+      {/* 가는 금 장식 */}
+      <svg viewBox="0 0 84 64" className="absolute inset-0 pointer-events-none" style={{ opacity: 0.45 }}>
+        <path d="M60 6 L57 11 L61 14 L58 19" fill="none" stroke="#6b4a33" strokeWidth={0.7} strokeLinecap="round" />
+        <path d="M14 46 L18 49 L16 53" fill="none" stroke="#6b4a33" strokeWidth={0.6} strokeLinecap="round" />
+      </svg>
+      {/* 안쪽 테두리 그림자 (그림이 껍데기 안쪽에 있는 느낌) */}
+      <div className="absolute inset-0 pointer-events-none" style={{ borderRadius: EGG_RADIUS, boxShadow: 'inset 0 0 0 3px rgba(255,250,240,0.55), inset 0 -6px 10px rgba(120,80,50,0.28), inset 0 4px 6px rgba(255,255,255,0.6)' }} />
       {/* 윗면 광택 */}
       <div
         className="absolute pointer-events-none"
@@ -70,6 +83,10 @@ interface Props {
   height?: number;
   /** 1 = 기본 속도, 0.4 = 빠르게 (보관함에서 3개 맞출 때) */
   speed?: number;
+  /** 알 껍데기만 (공룡은 보관함으로 날아간 뒤 깨지는 장면) */
+  noArt?: boolean;
+  /** 보관함으로 날아가는 공룡 그림의 공유 id */
+  layoutId?: string;
   /** 버튼 없이 그림만 (게임판·보관함 타일 안에 넣을 때) */
   bare?: boolean;
   covered?: boolean;
@@ -78,7 +95,7 @@ interface Props {
   onCracked?: () => void;
 }
 
-export const DinoEggTile: React.FC<Props> = ({ dino, width = EGG_W, height = EGG_H, speed = 1, bare = false, covered = false, cracking = false, onClick, onCracked }) => {
+export const DinoEggTile: React.FC<Props> = ({ dino, width = EGG_W, height = EGG_H, speed = 1, bare = false, noArt = false, layoutId, covered = false, cracking = false, onClick, onCracked }) => {
   const k = speed;
   const sc = width / EGG_W;
   const [shake, setShake] = useState(false);
@@ -89,10 +106,10 @@ export const DinoEggTile: React.FC<Props> = ({ dino, width = EGG_W, height = EGG
   const box = { width, height };
 
   const inner = (
-      <AnimatePresence initial={false}>
+      <AnimatePresence>
         {!cracking ? (
           <motion.div key="whole" className="absolute inset-0" exit={{ opacity: 0, transition: { duration: 0.01, delay: 0.18 * k } }}>
-            <Shell dino={dino} covered={covered} thin={sc < 0.7} />
+            <Shell dino={dino} covered={covered} thin={sc < 0.7} noArt={noArt} layoutId={layoutId} />
           </motion.div>
         ) : (
           <motion.div key="crack" className="absolute inset-0 pointer-events-none" initial={{ opacity: 1 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
@@ -104,11 +121,11 @@ export const DinoEggTile: React.FC<Props> = ({ dino, width = EGG_W, height = EGG
             {/* 2) 위·아래 껍데기가 갈라져 날아간다 */}
             <motion.div className="absolute inset-0" style={{ clipPath: clipTop }}
               animate={{ y: [0, 0, -26 * sc], rotate: [0, 0, -14], opacity: [1, 1, 0] }} transition={{ duration: 0.75 * k, times: [0, 0.38, 1], ease: 'easeOut' }}>
-              <Shell dino={dino} covered={false} />
+              <Shell dino={dino} covered={false} noArt={noArt} />
             </motion.div>
             <motion.div className="absolute inset-0" style={{ clipPath: clipBottom }}
               animate={{ y: [0, 0, 22 * sc], rotate: [0, 0, 10], opacity: [1, 1, 0] }} transition={{ duration: 0.75 * k, times: [0, 0.38, 1], ease: 'easeOut' }}>
-              <Shell dino={dino} covered={false} />
+              <Shell dino={dino} covered={false} noArt={noArt} />
             </motion.div>
             {/* 3) 껍데기 조각 */}
             {[...Array(7)].map((_, i) => {

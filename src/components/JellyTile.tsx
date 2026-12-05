@@ -21,6 +21,8 @@ interface JellyTileProps {
   alienKind?: AlienKind;
   isInDock?: boolean;
   onClick?: () => void;
+  /** 공룡카드: 판 → 보관함으로 날아가는 그림을 잇는 id (판 타일 id) */
+  layoutKey?: string;
   size?: 'sm' | 'md' | 'lg';
   layer?: number;
   highlightMatch?: boolean;
@@ -940,6 +942,7 @@ export const JellyTile: React.FC<JellyTileProps> = ({
   language = 'ko',
   isBlockedShaking = false,
   onBlockedClick,
+  layoutKey,
 }) => {
   const [localShake, setLocalShake] = useState(false);
   const svgSuffix = useSvgSuffix();
@@ -962,6 +965,28 @@ export const JellyTile: React.FC<JellyTileProps> = ({
   };
 
   const isDino = item.symbolType === 'dino';
+  if (isDino && !isAlien && isInDock) {
+    // 보관함: 알 없이 공룡만 (흰 칸 위에서 잘 보이게)
+    return (
+      <motion.div
+        className="relative pointer-events-none"
+        style={{ width: 46, height: 42 }}
+        animate={highlightMatch ? { scale: [1, 1.35, 0], opacity: [1, 1, 0], transition: { duration: 0.26 } } : { scale: 1, opacity: 1 }}
+      >
+        <motion.img
+          layoutId={layoutKey}
+          src={`/dinos/${item.emoji}.png`}
+          alt={item.titleKo}
+          draggable={false}
+          className="absolute inset-0 w-full h-full select-none"
+          style={{ objectFit: 'contain', filter: 'drop-shadow(0 1px 1px rgba(0,0,0,0.3))' }}
+          transition={{ layout: { duration: 0.6, ease: [0.3, 0, 0.2, 1] } }}
+          initial={{ scale: 1, opacity: 0 }}
+          animate={{ scale: [1, 1.2, 1], opacity: 1, transition: { scale: { duration: 0.6, times: [0, 0.35, 1] }, opacity: { duration: 0.06, delay: 0.02 } } }}
+        />
+      </motion.div>
+    );
+  }
   if (isDino && !isAlien) {
     const [w, h] = { sm: [44, 34], md: [84, 64], lg: [92, 70] }[size];
     return (
@@ -983,8 +1008,7 @@ export const JellyTile: React.FC<JellyTileProps> = ({
           width={w}
           height={h}
           covered={isCovered}
-          cracking={highlightMatch}
-          speed={0.35}
+          layoutId={layoutKey}
         />
       </motion.button>
     );

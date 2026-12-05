@@ -1,3 +1,6 @@
+import { DinoEggTile } from './DinoEggTile';
+import { DINO_ERA_OF } from '../data/dino/tiles';
+import type { DinoEra } from '../data/dino';
 import React, { useMemo, useRef, useState, useEffect } from 'react';
 import { motion } from 'motion/react';
 import { AppLanguage, BoardTile, TileThemeItem } from '../types/game';
@@ -120,6 +123,21 @@ export const GameBoard: React.FC<GameBoardProps> = ({
 
   const activeTilesCount = tiles.filter(t => !t.isCollected).length;
 
+  // 공룡카드: 눌린 알은 그 자리에서 깨지고, 공룡은 보관함으로 날아간다
+  const prevCollected = useRef<Set<string>>(new Set());
+  const [cracks, setCracks] = useState<{ key: string; tile: BoardTile }[]>([]);
+  useEffect(() => {
+    const now = new Set(tiles.filter(t => t.isCollected).map(t => t.id));
+    const fresh = tiles.filter(t => t.isCollected && !prevCollected.current.has(t.id) && !t.isAlien);
+    // 레벨이 바뀌어 한꺼번에 많이 사라질 때(새 판)는 연출하지 않는다
+    if (fresh.length > 0 && fresh.length <= 3 && prevCollected.current.size + fresh.length === now.size) {
+      const add = fresh.map(t => ({ key: `${t.id}-${Date.now()}`, tile: t }));
+      setCracks(c => [...c, ...add]);
+      window.setTimeout(() => setCracks(c => c.filter(x => !add.some(a => a.key === x.key))), 700);
+    }
+    prevCollected.current = now;
+  }, [tiles]);
+
   return (
     <div
       ref={containerRef}
@@ -174,10 +192,22 @@ export const GameBoard: React.FC<GameBoardProps> = ({
                 isAlien={tile.isAlien}
                 alienKind={tile.alienKind}
                 onClick={() => onTileClick(tile)}
+                layoutKey={`dino-${tile.id}`}
                 size="md"
                 showTileText={showTileText}
                 language={language}
               />
+            </div>
+          );
+        })}
+
+        {cracks.map(({ key, tile }) => {
+          const item = tileThemeMap[tile.typeId];
+          if (!item || item.symbolType !== 'dino') return null;
+          return (
+            <div key={key} className="absolute pointer-events-none" style={{ left: paddingX + (tile.x - minX) * gridUnitX, top: paddingTop + (tile.y - minY) * gridUnitY - tile.layer * layerLiftY, zIndex: 900 }}>
+              <DinoEggTile bare noArt cracking speed={0.6} width={tileWidth} height={tileHeight}
+                dino={{ id: item.id, era: (DINO_ERA_OF[item.id] || 'cretaceous') as DinoEra, nameKo: item.titleKo }} />
             </div>
           );
         })}
