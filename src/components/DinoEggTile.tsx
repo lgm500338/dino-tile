@@ -29,7 +29,7 @@ const speckles = (c: string) =>
     `radial-gradient(circle at 55% 88%, ${c} 0 1px, transparent 2px)`,
   ].join(',');
 
-const Shell: React.FC<{ dino: DinoEntry; covered: boolean }> = ({ dino, covered }) => {
+export const Shell: React.FC<{ dino: Pick<DinoEntry, 'id' | 'era' | 'nameKo'>; covered: boolean; thin?: boolean }> = ({ dino, covered, thin }) => {
   const s = SHELL[dino.era];
   return (
     <>
@@ -38,7 +38,7 @@ const Shell: React.FC<{ dino: DinoEntry; covered: boolean }> = ({ dino, covered 
         style={{
           borderRadius: EGG_RADIUS,
           background: `${speckles(s.speck)}, radial-gradient(ellipse at 38% 30%, #fffdf8 0%, ${s.base} 55%, ${s.rim} 100%)`,
-          border: `2px solid ${covered ? 'rgba(60,45,35,0.9)' : 'rgba(90,60,40,0.55)'}`,
+          border: `${thin ? 1 : 2}px solid ${covered ? 'rgba(60,45,35,0.9)' : 'rgba(90,60,40,0.55)'}`,
           boxShadow: 'inset 0 -5px 8px rgba(120,80,50,0.25), inset 0 3px 4px rgba(255,255,255,0.9)',
         }}
       />
@@ -65,21 +65,70 @@ const clipTop = `polygon(0% 0%, 100% 0%, 100% 54%, 83% 47%, 71% 59%, 60% 45%, 48
 const clipBottom = `polygon(0% 53%, 14% 44%, 24% 56%, 36% 42%, 48% 58%, 60% 45%, 71% 59%, 83% 47%, 100% 54%, 100% 100%, 0% 100%)`;
 
 interface Props {
-  dino: DinoEntry;
+  dino: Pick<DinoEntry, 'id' | 'era' | 'nameKo'>;
+  width?: number;
+  height?: number;
+  /** 1 = 기본 속도, 0.4 = 빠르게 (보관함에서 3개 맞출 때) */
+  speed?: number;
+  /** 버튼 없이 그림만 (게임판·보관함 타일 안에 넣을 때) */
+  bare?: boolean;
   covered?: boolean;
   cracking?: boolean;
   onClick?: () => void;
   onCracked?: () => void;
 }
 
-export const DinoEggTile: React.FC<Props> = ({ dino, covered = false, cracking = false, onClick, onCracked }) => {
+export const DinoEggTile: React.FC<Props> = ({ dino, width = EGG_W, height = EGG_H, speed = 1, bare = false, covered = false, cracking = false, onClick, onCracked }) => {
+  const k = speed;
+  const sc = width / EGG_W;
   const [shake, setShake] = useState(false);
   const tap = () => {
     if (covered) { setShake(true); setTimeout(() => setShake(false), 350); return; }
     onClick?.();
   };
-  const box = { width: EGG_W, height: EGG_H };
+  const box = { width, height };
 
+  const inner = (
+      <AnimatePresence initial={false}>
+        {!cracking ? (
+          <motion.div key="whole" className="absolute inset-0" exit={{ opacity: 0, transition: { duration: 0.01, delay: 0.18 * k } }}>
+            <Shell dino={dino} covered={covered} thin={sc < 0.7} />
+          </motion.div>
+        ) : (
+          <motion.div key="crack" className="absolute inset-0 pointer-events-none" initial={{ opacity: 1 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
+            {/* 1) 금이 그어진다 */}
+            <motion.svg viewBox="0 0 84 64" className="absolute inset-0 z-20" style={{ overflow: 'visible' }} animate={{ opacity: [1, 1, 0] }} transition={{ duration: 0.75 * k, times: [0, 0.4, 0.55] }}>
+              <motion.path d={CRACK} fill="none" stroke="#3b2416" strokeWidth={2.2} strokeLinejoin="round"
+                initial={{ pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ duration: 0.2 * k }} />
+            </motion.svg>
+            {/* 2) 위·아래 껍데기가 갈라져 날아간다 */}
+            <motion.div className="absolute inset-0" style={{ clipPath: clipTop }}
+              animate={{ y: [0, 0, -26 * sc], rotate: [0, 0, -14], opacity: [1, 1, 0] }} transition={{ duration: 0.75 * k, times: [0, 0.38, 1], ease: 'easeOut' }}>
+              <Shell dino={dino} covered={false} />
+            </motion.div>
+            <motion.div className="absolute inset-0" style={{ clipPath: clipBottom }}
+              animate={{ y: [0, 0, 22 * sc], rotate: [0, 0, 10], opacity: [1, 1, 0] }} transition={{ duration: 0.75 * k, times: [0, 0.38, 1], ease: 'easeOut' }}>
+              <Shell dino={dino} covered={false} />
+            </motion.div>
+            {/* 3) 껍데기 조각 */}
+            {[...Array(7)].map((_, i) => {
+              const a = (i / 7) * Math.PI * 2;
+              return (
+                <motion.span key={i} className="absolute" style={{ left: '48%', top: '46%', width: 7 * sc, height: 5 * sc, background: SHELL[dino.era].base, border: `1px solid ${SHELL[dino.era].rim}`, borderRadius: '40% 60% 30% 70%' }}
+                  initial={{ x: 0, y: 0, opacity: 0, rotate: 0 }}
+                  animate={{ x: Math.cos(a) * 46 * sc, y: (Math.sin(a) * 34 + 10) * sc, opacity: [0, 1, 0], rotate: 180 + i * 40 }}
+                  transition={{ duration: 0.55 * k, delay: 0.28 * k, ease: 'easeOut' }} />
+              );
+            })}
+            {/* 4) 은은한 빛 */}
+            <motion.div className="absolute" style={{ left: '20%', top: '15%', width: '60%', height: '70%', borderRadius: '50%', background: 'radial-gradient(circle, rgba(255,230,170,0.9), rgba(255,200,120,0) 70%)' }}
+              initial={{ scale: 0.2, opacity: 0 }} animate={{ scale: [0.2, 1.6], opacity: [0, 0.9, 0] }} transition={{ duration: 0.5 * k, delay: 0.25 * k }}
+              onAnimationComplete={onCracked} />
+          </motion.div>
+        )}
+      </AnimatePresence>
+  );
+  if (bare) return <div className="relative pointer-events-none" style={box}>{inner}</div>;
   return (
     <motion.button
       type="button"
@@ -89,44 +138,7 @@ export const DinoEggTile: React.FC<Props> = ({ dino, covered = false, cracking =
       whileTap={covered || cracking ? {} : { scaleX: 1.1, scaleY: 0.9 }}
       animate={shake ? { x: [0, -6, 6, -4, 4, 0], transition: { duration: 0.3 } } : { x: 0 }}
     >
-      <AnimatePresence>
-        {!cracking ? (
-          <motion.div key="whole" className="absolute inset-0" exit={{ opacity: 0, transition: { duration: 0.01, delay: 0.18 } }}>
-            <Shell dino={dino} covered={covered} />
-          </motion.div>
-        ) : (
-          <motion.div key="crack" className="absolute inset-0 pointer-events-none" initial={{ opacity: 1 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
-            {/* 1) 금이 그어진다 */}
-            <motion.svg viewBox="0 0 84 64" className="absolute inset-0 z-20" style={{ overflow: 'visible' }} animate={{ opacity: [1, 1, 0] }} transition={{ duration: 0.75, times: [0, 0.4, 0.55] }}>
-              <motion.path d={CRACK} fill="none" stroke="#3b2416" strokeWidth={2.2} strokeLinejoin="round"
-                initial={{ pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ duration: 0.2 }} />
-            </motion.svg>
-            {/* 2) 위·아래 껍데기가 갈라져 날아간다 */}
-            <motion.div className="absolute inset-0" style={{ clipPath: clipTop }}
-              animate={{ y: [0, 0, -26], rotate: [0, 0, -14], opacity: [1, 1, 0] }} transition={{ duration: 0.75, times: [0, 0.38, 1], ease: 'easeOut' }}>
-              <Shell dino={dino} covered={false} />
-            </motion.div>
-            <motion.div className="absolute inset-0" style={{ clipPath: clipBottom }}
-              animate={{ y: [0, 0, 22], rotate: [0, 0, 10], opacity: [1, 1, 0] }} transition={{ duration: 0.75, times: [0, 0.38, 1], ease: 'easeOut' }}>
-              <Shell dino={dino} covered={false} />
-            </motion.div>
-            {/* 3) 껍데기 조각 */}
-            {[...Array(7)].map((_, i) => {
-              const a = (i / 7) * Math.PI * 2;
-              return (
-                <motion.span key={i} className="absolute" style={{ left: '48%', top: '46%', width: 7, height: 5, background: SHELL[dino.era].base, border: `1px solid ${SHELL[dino.era].rim}`, borderRadius: '40% 60% 30% 70%' }}
-                  initial={{ x: 0, y: 0, opacity: 0, rotate: 0 }}
-                  animate={{ x: Math.cos(a) * 46, y: Math.sin(a) * 34 + 10, opacity: [0, 1, 0], rotate: 180 + i * 40 }}
-                  transition={{ duration: 0.55, delay: 0.28, ease: 'easeOut' }} />
-              );
-            })}
-            {/* 4) 은은한 빛 */}
-            <motion.div className="absolute" style={{ left: '20%', top: '15%', width: '60%', height: '70%', borderRadius: '50%', background: 'radial-gradient(circle, rgba(255,230,170,0.9), rgba(255,200,120,0) 70%)' }}
-              initial={{ scale: 0.2, opacity: 0 }} animate={{ scale: [0.2, 1.6], opacity: [0, 0.9, 0] }} transition={{ duration: 0.5, delay: 0.25 }}
-              onAnimationComplete={onCracked} />
-          </motion.div>
-        )}
-      </AnimatePresence>
+      {inner}
     </motion.button>
   );
 };

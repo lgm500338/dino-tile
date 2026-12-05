@@ -1798,22 +1798,24 @@ export function generateLevel(levelNum: number, currentThemeId?: ThemeId): {
 
   const tilesWithOcclusion = assignAliens(recalculateOcclusion(rawTiles), levelNum);
 
-  const levelBriefing = {
-    ...briefing,
-    featuredTiles: availableTiles.slice(0, 6).map(t => t.id),
-  };
+  // 공룡카드: 이 레벨에 실제로 나오는 공룡을 브리핑에 보여 준다
+  const isDino = chapterTiles.length === 0;
+  const levelIds = Array.from(new Set(tileTypeIds.filter(id => theme.tiles.some(t => t.id === id))));
+  const levelBriefing = isDino
+    ? { title: `${levelNum}번째 발굴지`, titleEn: `Dig Site ${levelNum}`, description: '', tip: '', featuredTiles: levelIds.slice(0, 8) }
+    : { ...briefing, featuredTiles: availableTiles.slice(0, 6).map(t => t.id) };
 
   const config: LevelConfig = {
     levelNumber: levelNum,
     name: `레벨 ${levelNum}`,
     nameEn: `Level ${levelNum}`,
-    chapterTitle,
-    chapterTitleEn: chapter.chapterTitleEn || chapterTitle,
+    chapterTitle: isDino ? levelBriefing.title : chapterTitle,
+    chapterTitleEn: isDino ? levelBriefing.titleEn! : chapter.chapterTitleEn || chapterTitle,
     themeId,
     failureRateText,
     failureRateTextEn: `${failRate}% of players failed this level. Beat the odds!`,
     briefing: levelBriefing,
-    zone: {
+    zone: isDino ? undefined : {
       zone: zoneInfo.zone.zone,
       lap: zoneInfo.lap,
       nameKo: zoneInfo.zone.nameKo,

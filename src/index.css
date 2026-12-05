@@ -16,3 +16,9 @@
 @media (prefers-reduced-motion: reduce) {
   .tw-star { animation: none; opacity: 0.85; }
 }
+
+/* 공룡카드 배경 움직임 */
+@keyframes dino-mist { 0%, 100% { transform: translateX(-4%) } 50% { transform: translateX(4%) } }
+@keyframes dino-mote { 0% { transform: translateY(0); opacity: 0 } 20% { opacity: 0.9 } 100% { transform: translateY(-120px); opacity: 0 } }
+.dino-mist { animation: dino-mist 18s ease-in-out infinite; }
+.dino-mote { animation: dino-mote 11s linear infinite; }

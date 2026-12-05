@@ -75,10 +75,11 @@ export const GameBoard: React.FC<GameBoardProps> = ({
 
   // Exact tile dimensions and spacing factors (Proportioned to fit both 5-row and 7~8 row levels with large, crisp tiles)
   // 타일 실제 크기(md: 62x72)와 격자 간격을 일치시켜 반 칸 엇갈림이 정확히 보이게 한다
-  const tileWidth = 62;
-  const tileHeight = 72;
-  const gridUnitX = 63;
-  const gridUnitY = 73;
+  // 공룡카드: 가로로 긴 공룡알 타일 (84x64)
+  const tileWidth = 84;
+  const tileHeight = 64;
+  const gridUnitX = 85;
+  const gridUnitY = 65;
   // 층이 올라갈수록 위로 살짝 띄워 아래층 타일의 두께(가장자리)가 보이게 한다
   const layerLiftY = 6;
   const maxLayer = useMemo(() => tiles.reduce((m, t) => Math.max(m, t.layer), 0), [tiles]);

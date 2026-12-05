@@ -92,9 +92,9 @@ export const TRANSLATIONS: Record<AppLanguage, Translations> = {
     languageToggle: '한국어',
 
     // Level Briefing
-    briefingBadge: lvl => `레벨 ${lvl} 등장 천체 브리핑`,
-    briefingSubtitle: '이번 레벨에 출현하는 천체들의 과학적 특징과 탐사 정보입니다.',
-    startExpedition: '탐사 시작하기',
+    briefingBadge: lvl => `레벨 ${lvl} 발굴 브리핑`,
+    briefingSubtitle: '이번 레벨에 나오는 공룡시대 생물들이에요.',
+    startExpedition: '발굴 시작하기',
     discovered: '발견:',
 
     // Stage Clear
@@ -119,7 +119,7 @@ export const TRANSLATIONS: Record<AppLanguage, Translations> = {
 
     // Daily Quest
     dailyQuestTitle: '오늘의 10레벨 원정대',
-    dailyQuestSubtitle: '매일 10개 레벨씩 도전하고 단계별 우주 탐사 보상을 획득하세요!',
+    dailyQuestSubtitle: '매일 10개 레벨씩 도전하고 단계별 발굴 보상을 획득하세요!',
     dailyQuestProgress: count => `진행도: ${count}/10 레벨 클리어`,
     claimAllRewards: '받을 수 있는 보상 모두 받기',
     continueExpedition: '원정 계속하기',
@@ -130,8 +130,8 @@ export const TRANSLATIONS: Record<AppLanguage, Translations> = {
     nextPhaseBadge: (start, end) => `다음 구간: 레벨 ${start}~${end}`,
 
     // Daily Attendance
-    attendanceTitle: '7일 연속 우주 출석체크',
-    attendanceSubtitle: '매일 우주 기지에 출석 도장을 찍고 탐사 보급품을 받으세요!',
+    attendanceTitle: '7일 연속 출석체크',
+    attendanceSubtitle: '매일 발굴 캠프에 출석 도장을 찍고 보급품을 받으세요!',
     streakText: days => `${days}일 연속 출석 중!`,
     claimToday: '오늘 출석 도장 찍기',
     todayClaimed: '오늘 출석 완료!',
@@ -142,12 +142,12 @@ export const TRANSLATIONS: Record<AppLanguage, Translations> = {
     wandName: '타일 제거',
     shuffleName: '타일 섞기',
     undoDesc: '마지막으로 가져온 타일을 보드로 되돌립니다.',
-    wandDesc: '같은 천체 3개를 보드에서 바로 없애줍니다. 덮여 있는 타일도 가져가요.',
+    wandDesc: '같은 공룡 3개를 보드에서 바로 없애줍니다. 덮여 있는 타일도 가져가요.',
     shuffleDesc: '보드에 남은 타일들의 배치를 무작위로 재배열합니다.',
 
     // Shop Modal
-    shopTitle: '우주 탐사 보급소',
-    shopSubtitle: '탐사를 돕는 황금 코인과 부스터를 충전하세요.',
+    shopTitle: '발굴 보급소',
+    shopSubtitle: '발굴을 돕는 황금 코인과 부스터를 충전하세요.',
     freeDailyGift: '매일 무료 선물 받기 (+300 코인)',
     freeDailyClaimed: '오늘 수령 완료',
     buyCoins: '코인 충전',

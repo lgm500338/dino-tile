@@ -5,7 +5,7 @@ import { GAME_THEMES } from './data/themes';
 import { soundManager } from './utils/audio';
 import { generateLevel, recalculateOcclusion, getRoadmapRewardForLevel, reshuffleBoardSolvable, ALIEN_DEEP_LEVEL } from './utils/levelGenerator';
 import { AlienFlyAway } from './components/AlienTile';
-import { CosmicBackground } from './components/CosmicBackground';
+import { DinoBackground } from './components/DinoBackground';
 import { GameHUD } from './components/GameHUD';
 import { GameBoard } from './components/GameBoard';
 import { CollectionDock } from './components/CollectionDock';
@@ -724,7 +724,7 @@ export default function App() {
     <div
       className={`min-h-screen w-full flex flex-col items-center justify-center transition-colors duration-500 font-sans ${currentTheme.backgroundClass}`}
     >
-      <CosmicBackground themeId={themeId} levelNumber={levelNumber} onPhotoInfo={setPhotoInfo} />
+      <DinoBackground levelNumber={levelNumber} />
 
       {/* Waterfall Particle Shower & Golden Combo Banner (Fixed z-[100] top layer) */}
       {alienFly && <AlienFlyAway id={alienFly.id} x={alienFly.x} y={alienFly.y} kind={alienFly.kind} />}

@@ -1,3 +1,6 @@
+import { DinoEggTile } from './DinoEggTile';
+import { DINO_ERA_OF } from '../data/dino/tiles';
+import type { DinoEra } from '../data/dino';
 import React, { useState } from 'react';
 import { motion } from 'motion/react';
 import { AppLanguage, TileThemeItem } from '../types/game';
@@ -108,6 +111,10 @@ export const renderTileGraphic = (symbolType: string, isCovered: boolean = false
 };
 
 const renderTileGraphicBase = (symbolType: string, _isCovered: boolean = false, emoji: string = '✨', size: 'sm' | 'md' | 'lg' = 'md') => {
+  // 공룡카드: emoji 칸에 공룡 id 가 들어 있다
+  if (symbolType === 'dino') {
+    return <img src={`/dinos/${emoji}.png`} alt="" draggable={false} className="w-full h-full object-contain select-none pointer-events-none" />;
+  }
   // Retain identical vibrant colors whether in front or behind (user request 9: 타일 뒤에 있을 때 색이 달라지지 않도록 동일 유지)
   // 색을 진하고 또렷하게 (채도·명암 강화) + 타일에서 떠 보이는 그림자
   const filterStyle = 'saturate(2.2) contrast(1.32) brightness(0.96) drop-shadow(0 3px 4px rgba(0,0,0,0.38))';
@@ -954,7 +961,36 @@ export const JellyTile: React.FC<JellyTileProps> = ({
     }
   };
 
-  const sizeClasses = {
+  const isDino = item.symbolType === 'dino';
+  if (isDino && !isAlien) {
+    const [w, h] = { sm: [44, 34], md: [84, 64], lg: [92, 70] }[size];
+    return (
+      <motion.button
+        type="button"
+        onClick={handleClick}
+        className={`relative outline-none select-none ${isInDock ? 'pointer-events-none' : 'cursor-pointer'}`}
+        style={{
+          width: w, height: h, touchAction: 'manipulation',
+          filter: isCovered || isInDock ? 'drop-shadow(0 2px 3px rgba(0,0,0,0.35))' : `drop-shadow(0 ${3 + Math.min(layer, 4)}px 0 rgba(70,45,30,0.6)) drop-shadow(0 ${6 + Math.min(layer, 4) * 2}px 8px rgba(0,0,0,0.35))`,
+        }}
+        whileHover={!isCovered && !isInDock ? { scale: 1.05, y: -2 } : {}}
+        whileTap={isInDock ? {} : isCovered ? { scale: 0.97 } : { scaleX: 1.12, scaleY: 0.88, y: 2, transition: { type: 'spring', stiffness: 500, damping: 15 } }}
+        animate={isShaking ? { x: [0, -7, 7, -6, 6, -3, 3, 0], transition: { duration: 0.35 } } : { x: 0 }}
+      >
+        <DinoEggTile
+          bare
+          dino={{ id: item.id, era: (DINO_ERA_OF[item.id] || 'cretaceous') as DinoEra, nameKo: item.titleKo }}
+          width={w}
+          height={h}
+          covered={isCovered}
+          cracking={highlightMatch}
+          speed={0.35}
+        />
+      </motion.button>
+    );
+  }
+
+  const sizeClasses = isDino ? { sm: 'w-[44px] h-[34px] text-xs', md: 'w-[84px] h-[64px] text-base', lg: 'w-[92px] h-[70px] text-lg' }[size] : {
     sm: 'w-[36px] h-[44px] text-xs',
     md: 'w-[62px] h-[72px] text-base',
     lg: 'w-[70px] h-[82px] text-lg',

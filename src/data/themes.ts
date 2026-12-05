@@ -1,3 +1,4 @@
+import { DINO_TILES } from './dino/tiles';
 import { GameTheme, TileThemeItem } from '../types/game';
 import { EXTRA_CELESTIAL_TILES } from './celestialExtra';
 import { MORE_CELESTIAL_TILES } from './celestialMore';
@@ -813,3 +814,8 @@ export const GAME_THEMES: Record<string, GameTheme> = {
     tiles: CELESTIAL_TILES,
   },
 };
+
+// 공룡카드: 모든 테마의 타일을 그림이 준비된 공룡으로 바꾼다 (천체 데이터는 CELESTIAL_TILES 로 남겨 둔다)
+for (const th of Object.values(GAME_THEMES)) th.tiles = DINO_TILES;
+GAME_THEMES.cosmic.name = 'Dino Cards';
+GAME_THEMES.cosmic.nameKo = '공룡카드';
