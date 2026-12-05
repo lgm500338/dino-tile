@@ -1,1128 +1,1604 @@
-# GPT 그림 요청 문구 (공룡카드 215종)
+# GPT 그림 요청 문구 (공룡카드 215종 · 무료 ChatGPT용)
 
 ## 쓰는 방법
 
-1. ChatGPT에서 새 채팅을 열고 아래 **① 공통 스타일**을 먼저 붙여넣어요.
-2. 그다음 **③ 생물별 문구**를 한 줄씩 붙여넣고 그림을 받아요. 한 채팅에서 계속 이어서 그려야 그림체가 맞아요.
-3. 시대가 바뀔 때는 **② 시대 색**의 해당 줄을 한 번 보내 주세요.
-4. 그림은 배경이 투명한 PNG 정사각형으로 받아요. 카드 바탕(매트한 어두운 배경)과 홀로그램 박은 게임 코드에서 따로 입혀서, 작은 타일에서도 공룡이 또렷하게 보이게 할 거예요.
-5. 받은 파일 이름은 문구 앞의 id 그대로(예: `d_tyrannosaurus.png`) 저장해 주세요. 그러면 제가 바로 게임에 연결할 수 있어요.
-6. 30~40장쯤 그리면 그림체가 조금씩 흐트러질 수 있어요. 그럴 땐 새 채팅을 열고 ①부터 다시 붙여넣으세요. 처음 마음에 든 그림 한 장을 같이 올리며 "이 그림과 같은 스타일로"라고 덧붙이면 더 잘 맞아요.
+1. 회색 상자 하나 = 그림 1장이에요. 상자 하나를 통째로 복사해서 ChatGPT에 붙여넣으면 끝이에요.
+2. 상자마다 스타일 설명이 다 들어 있어서, 새 채팅에서 해도 되고 날짜가 달라져도 그림체가 맞아요.
+3. 무료 버전은 하루에 그릴 수 있는 장수가 정해져 있어서, 하루 5장씩 나눠 뒀어요. 한도에 걸리면 거기서 멈추고 다음 날 이어서 하면 돼요.
+4. 받은 그림은 상자 위에 적힌 저장 이름 그대로 저장해 주세요 (예: `d_tyrannosaurus.png`).
+5. 배경이 투명하게 안 나오면 같은 채팅에 `Make the background transparent` 라고 한 줄 보내 주세요.
+6. 그림체가 처음과 달라 보이면, 처음에 마음에 든 그림을 같이 올리고 `Same style as this image` 라고 덧붙이면 잘 맞아요.
 
-## ① 공통 스타일 (채팅 처음에 한 번)
+## 먼저 시험 그림 6장
 
-```
-You are illustrating a set of collectible creature cards for a premium mobile puzzle game called "Dino Cards". Every image in this chat must share the exact same art style:
-
-- Subject: ONE prehistoric creature, full body, three-quarter view, centered, filling about 80% of a square 1:1 canvas, with a little empty space around it.
-- Background: fully TRANSPARENT (PNG). No ground, no scenery, no text, no frame, no border, no card. The game adds its own card background and hologram foil.
-- Look: semi-realistic stylized digital painting, scientifically plausible anatomy, calm and mysterious mood, never cartoonish or cute, never scary or gory.
-- Light: soft warm key light from upper left plus a thin glowing rim light along the outline so the silhouette stays crisp on a dark card.
-- Surface: rich, deep, saturated colors (not pastel). Skin, scales and feathers have a subtle polished gemstone sheen, like amber or a jewel catching light.
-- If my line mentions scenery (desert, forest, sea, river, sky, night), do NOT draw the scenery: keep the background transparent and use it only as a hint for mood and lighting. Small props that touch the creature are fine (a fish in its mouth, eggs under it, a splash at its feet).
-- Must read clearly even at small icon size: strong simple silhouette, clear head shape, high contrast.
-- Consistency: same rendering, line quality, lighting direction and level of detail for every creature.
-
-I will send one creature at a time. Reply with just the image.
-```
+시대와 모양이 다른 6종으로 그림체부터 확인해요. 마음에 들면 1일차부터 시작하세요.
 
-## ② 시대 색 (시대가 바뀔 때 한 번)
-
-**트라이아스기**
+**1. 티라노사우루스** → 저장 이름 `d_tyrannosaurus.png`
 ```
-Era accent (Triassic): warm amber gold and rose gold tones in the rim light and highlights.
+Draw: Tyrannosaurus (Cretaceous, about 12-13m): massive predatory dinosaur with huge deep skull, thick banana-sized teeth, tiny two-fingered arms, powerful legs.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**쥐라기**
+**2. 트리케라톱스** → 저장 이름 `d_triceratops.png`
 ```
-Era accent (Jurassic): emerald green and pearly cyan tones in the rim light and highlights.
+Draw: Triceratops (Cretaceous, about 9m): massive ceratopsian with two long brow horns, short nose horn, solid bony frill, parrot beak.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**백악기**
+**3. 스테고사우루스** → 저장 이름 `d_stegosaurus.png`
 ```
-Era accent (Cretaceous): deep ruby red and aurora violet tones in the rim light and highlights.
+Draw: Stegosaurus (Jurassic, about 9m): stegosaur with large alternating diamond-shaped back plates and four tail spikes, small head held low.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
-
-## ③ 생물별 문구
 
-### 트라이아스기 (53종)
-
-**니아사사우루스** · `d_nyasasaurus`
+**4. 코엘로피시스** → 저장 이름 `d_coelophysis.png`
 ```
-Nyasasaurus (Triassic, about 2-3m): slender early dinosaur-like reptile, long neck and very long tail, upright legs, partial fossil-inspired silhouette.
+Draw: Coelophysis (Triassic, about 3m): slender agile bipedal predator, long narrow head, long S-shaped neck, many small sharp teeth, long tail.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**에오랍토르** · `d_eoraptor`
+**5. 케찰코아틀루스** → 저장 이름 `d_quetzalcoatlus.png`
 ```
-Eoraptor (Triassic, about 1m): small fox-sized bipedal early dinosaur, slender body, long tail, grasping hands, mixed curved and leaf-shaped teeth.
+Draw: Quetzalcoatlus (Cretaceous, about 10-11m): giant azhdarchid pterosaur standing giraffe-tall on the ground, long stiff neck, enormous toothless beak, folded wings.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**에오드로마이우스** · `d_eodromaeus`
+**6. 모사사우루스** → 저장 이름 `d_mosasaurus.png`
 ```
-Eodromaeus (Triassic, about 1.2m): small agile bipedal predator, long hind legs, sharp serrated teeth, long stiff tail, lightly built.
+Draw: Mosasaurus (Cretaceous, about 12-17m): huge marine lizard with long crocodile-like jaws, flippers and shark-like tail fin, deep ocean.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**헤레라사우루스** · `d_herrerasaurus`
+## 1일차 · 트라이아스기 (7~11번)
+
+**7. 니아사사우루스** → 저장 이름 `d_nyasasaurus.png`
 ```
-Herrerasaurus (Triassic, about 4-6m): large early predatory dinosaur, bipedal, long narrow skull, recurved serrated teeth, three-fingered clawed hands.
+Draw: Nyasasaurus (Triassic, about 2-3m): slender early dinosaur-like reptile, long neck and very long tail, upright legs, partial fossil-inspired silhouette.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**스타우리코사우루스** · `d_staurikosaurus`
+**8. 에오랍토르** → 저장 이름 `d_eoraptor.png`
 ```
-Staurikosaurus (Triassic, about 2m): small slender bipedal predator, long legs, narrow head with sharp teeth, under a southern night sky with the Southern Cross.
+Draw: Eoraptor (Triassic, about 1m): small fox-sized bipedal early dinosaur, slender body, long tail, grasping hands, mixed curved and leaf-shaped teeth.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**사투르날리아** · `d_saturnalia`
+**9. 에오드로마이우스** → 저장 이름 `d_eodromaeus.png`
 ```
-Saturnalia (Triassic, about 1.5m): small lightly built early sauropodomorph, small head on a slightly long neck, bipedal, long tail.
+Draw: Eodromaeus (Triassic, about 1.2m): small agile bipedal predator, long hind legs, sharp serrated teeth, long stiff tail, lightly built.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**부리올레스테스** · `d_buriolestes`
+**10. 헤레라사우루스** → 저장 이름 `d_herrerasaurus.png`
 ```
-Buriolestes (Triassic, about 1.5m): small agile bipedal early sauropodomorph with sharp curved teeth, slender neck, hunting a small lizard.
+Draw: Herrerasaurus (Triassic, about 4-6m): large early predatory dinosaur, bipedal, long narrow skull, recurved serrated teeth, three-fingered clawed hands.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**피사노사우루스** · `d_pisanosaurus`
+**11. 스타우리코사우루스** → 저장 이름 `d_staurikosaurus.png`
 ```
-Pisanosaurus (Triassic, about 1m): small bipedal herbivore, short beak-like snout, leaf-shaped teeth, slender legs.
+Draw: Staurikosaurus (Triassic, about 2m): small slender bipedal predator, long legs, narrow head with sharp teeth, under a southern night sky with the Southern Cross.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
+
+## 2일차 · 트라이아스기 (12~16번)
 
-**코엘로피시스** · `d_coelophysis`
+**12. 사투르날리아** → 저장 이름 `d_saturnalia.png`
 ```
-Coelophysis (Triassic, about 3m): slender agile bipedal predator, long narrow head, long S-shaped neck, many small sharp teeth, long tail.
+Draw: Saturnalia (Triassic, about 1.5m): small lightly built early sauropodomorph, small head on a slightly long neck, bipedal, long tail.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**타와** · `d_tawa`
+**13. 부리올레스테스** → 저장 이름 `d_buriolestes.png`
 ```
-Tawa (Triassic, about 2.5m): small agile bipedal predator, long tail, narrow skull with sharp teeth, sun disc glowing behind.
+Draw: Buriolestes (Triassic, about 1.5m): small agile bipedal early sauropodomorph with sharp curved teeth, slender neck, hunting a small lizard.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**친데사우루스** · `d_chindesaurus`
+**14. 피사노사우루스** → 저장 이름 `d_pisanosaurus.png`
 ```
-Chindesaurus (Triassic, about 2-2.4m): slender bipedal early predator among petrified fallen logs, long legs, long tail.
+Draw: Pisanosaurus (Triassic, about 1m): small bipedal herbivore, short beak-like snout, leaf-shaped teeth, slender legs.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**릴리엔스테르누스** · `d_liliensternus`
+**15. 타와** → 저장 이름 `d_tawa.png`
 ```
-Liliensternus (Triassic, about 5m): medium sized slender bipedal predator, long neck, possible thin paired head crests, long tail.
+Draw: Tawa (Triassic, about 2.5m): small agile bipedal predator, long tail, narrow skull with sharp teeth, sun disc glowing behind.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**플라테오사우루스** · `d_plateosaurus`
+**16. 친데사우루스** → 저장 이름 `d_chindesaurus.png`
 ```
-Plateosaurus (Triassic, about 5-10m): large bipedal prosauropod, long neck, small head, big thumb claw, long heavy tail.
+Draw: Chindesaurus (Triassic, about 2-2.4m): slender bipedal early predator among petrified fallen logs, long legs, long tail.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**리오하사우루스** · `d_riojasaurus`
+## 3일차 · 트라이아스기 (17~21번)
+
+**17. 릴리엔스테르누스** → 저장 이름 `d_liliensternus.png`
 ```
-Riojasaurus (Triassic, about 6-10m): heavy quadrupedal early sauropodomorph, long neck and tail, thick limbs, small head.
+Draw: Liliensternus (Triassic, about 5m): medium sized slender bipedal predator, long neck, possible thin paired head crests, long tail.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**테코돈토사우루스** · `d_thecodontosaurus`
+**18. 플라테오사우루스** → 저장 이름 `d_plateosaurus.png`
 ```
-Thecodontosaurus (Triassic, about 1.2-2.5m): small bipedal early sauropodomorph, long neck, small head with leaf-shaped teeth, on a limestone island.
+Draw: Plateosaurus (Triassic, about 5-10m): large bipedal prosauropod, long neck, small head, big thumb claw, long heavy tail.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**무사우루스** · `d_mussaurus`
+**19. 리오하사우루스** → 저장 이름 `d_riojasaurus.png`
 ```
-Mussaurus (Triassic, about 6-8m): tiny hatchling early sauropodomorph curled beside cracked eggs, big eyes, short snout.
+Draw: Riojasaurus (Triassic, about 6-10m): heavy quadrupedal early sauropodomorph, long neck and tail, thick limbs, small head.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**레셈사우루스** · `d_lessemsaurus`
+**20. 테코돈토사우루스** → 저장 이름 `d_thecodontosaurus.png`
 ```
-Lessemsaurus (Triassic, about 9m): large heavy quadrupedal sauropodomorph with tall spines along the back, long neck, columnar legs.
+Draw: Thecodontosaurus (Triassic, about 1.2-2.5m): small bipedal early sauropodomorph, long neck, small head with leaf-shaped teeth, on a limestone island.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**실레사우루스** · `d_silesaurus`
+**21. 무사우루스** → 저장 이름 `d_mussaurus.png`
 ```
-Silesaurus (Triassic, about 2.3m): slender long-legged quadrupedal reptile, small head with a beak tip, long thin tail, tiny beetles around.
+Draw: Mussaurus (Triassic, about 6-8m): tiny hatchling early sauropodomorph curled beside cracked eggs, big eyes, short snout.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**라게르페톤** · `d_lagerpeton`
+## 4일차 · 트라이아스기 (22~26번)
+
+**22. 레셈사우루스** → 저장 이름 `d_lessemsaurus.png`
 ```
-Lagerpeton (Triassic, about 70cm): small slender reptile with long hind legs, rabbit-like posture, long tail.
+Draw: Lessemsaurus (Triassic, about 9m): large heavy quadrupedal sauropodomorph with tall spines along the back, long neck, columnar legs.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**에우디모르포돈** · `d_eudimorphodon`
+**23. 실레사우루스** → 저장 이름 `d_silesaurus.png`
 ```
-Eudimorphodon (Triassic, about 1m): small long-tailed pterosaur with diamond tail vane, short head full of tiny teeth, catching a fish over water.
+Draw: Silesaurus (Triassic, about 2.3m): slender long-legged quadrupedal reptile, small head with a beak tip, long thin tail, tiny beetles around.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**페테이노사우루스** · `d_peteinosaurus`
+**24. 라게르페톤** → 저장 이름 `d_lagerpeton.png`
 ```
-Peteinosaurus (Triassic, about 60cm): tiny early pterosaur with short wings and long stiff tail, snapping at a dragonfly.
+Draw: Lagerpeton (Triassic, about 70cm): small slender reptile with long hind legs, rabbit-like posture, long tail.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**프레온닥틸루스** · `d_preondactylus`
+**25. 에우디모르포돈** → 저장 이름 `d_eudimorphodon.png`
 ```
-Preondactylus (Triassic, about 45cm): small primitive pterosaur, long legs, long tail, gliding over an alpine lagoon.
+Draw: Eudimorphodon (Triassic, about 1m): small long-tailed pterosaur with diamond tail vane, short head full of tiny teeth, catching a fish over water.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**우타츠사우루스** · `d_utatsusaurus`
+**26. 페테이노사우루스** → 저장 이름 `d_peteinosaurus.png`
 ```
-Utatsusaurus (Triassic, about 2-3m): primitive slender ichthyosaur, lizard-like body, small flippers, no dorsal fin, long thin tail.
+Draw: Peteinosaurus (Triassic, about 60cm): tiny early pterosaur with short wings and long stiff tail, snapping at a dragonfly.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
+
+## 5일차 · 트라이아스기 (27~31번)
 
-**심보스폰딜루스** · `d_cymbospondylus`
+**27. 프레온닥틸루스** → 저장 이름 `d_preondactylus.png`
 ```
-Cymbospondylus (Triassic, about 17m): huge elongated eel-like ichthyosaur, long snout with conical teeth, long tail without big fluke.
+Draw: Preondactylus (Triassic, about 45cm): small primitive pterosaur, long legs, long tail, gliding over an alpine lagoon.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**믹소사우루스** · `d_mixosaurus`
+**28. 우타츠사우루스** → 저장 이름 `d_utatsusaurus.png`
 ```
-Mixosaurus (Triassic, about 1m): small ichthyosaur with small dorsal fin and developing crescent tail, slender snout.
+Draw: Utatsusaurus (Triassic, about 2-3m): primitive slender ichthyosaur, lizard-like body, small flippers, no dorsal fin, long thin tail.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**쇼니사우루스** · `d_shonisaurus`
+**29. 심보스폰딜루스** → 저장 이름 `d_cymbospondylus.png`
 ```
-Shonisaurus (Triassic, about 15m): enormous deep-bodied ichthyosaur, long toothless-looking snout, long narrow flippers.
+Draw: Cymbospondylus (Triassic, about 17m): huge elongated eel-like ichthyosaur, long snout with conical teeth, long tail without big fluke.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**노토사우루스** · `d_nothosaurus`
+**30. 믹소사우루스** → 저장 이름 `d_mixosaurus.png`
 ```
-Nothosaurus (Triassic, about 4m): long-necked seal-like marine reptile with webbed paddles, long jaws with interlocking needle teeth.
+Draw: Mixosaurus (Triassic, about 1m): small ichthyosaur with small dorsal fin and developing crescent tail, slender snout.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**플라코두스** · `d_placodus`
+**31. 쇼니사우루스** → 저장 이름 `d_shonisaurus.png`
 ```
-Placodus (Triassic, about 2m): stocky marine reptile with protruding front teeth, flat crushing palate teeth, short paddles, prying a shell off a rock.
+Draw: Shonisaurus (Triassic, about 15m): enormous deep-bodied ichthyosaur, long toothless-looking snout, long narrow flippers.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**헤노두스** · `d_henodus`
+## 6일차 · 트라이아스기 (32~36번)
+
+**32. 노토사우루스** → 저장 이름 `d_nothosaurus.png`
 ```
-Henodus (Triassic, about 1m): flat square turtle-like placodont with wide carapace, broad square snout.
+Draw: Nothosaurus (Triassic, about 4m): long-necked seal-like marine reptile with webbed paddles, long jaws with interlocking needle teeth.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**아토포덴타투스** · `d_atopodentatus`
+**33. 플라코두스** → 저장 이름 `d_placodus.png`
 ```
-Atopodentatus (Triassic, about 3m): marine reptile with hammerhead-shaped wide jaw lined with fine needle teeth, long body, paddle limbs.
+Draw: Placodus (Triassic, about 2m): stocky marine reptile with protruding front teeth, flat crushing palate teeth, short paddles, prying a shell off a rock.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**타니스트로페우스** · `d_tanystropheus`
+**34. 헤노두스** → 저장 이름 `d_henodus.png`
 ```
-Tanystropheus (Triassic, about 6m): reptile with absurdly long stiff neck three times its body length, small head, in shallow water.
+Draw: Henodus (Triassic, about 1m): flat square turtle-like placodont with wide carapace, broad square snout.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**유파르케리아** · `d_euparkeria`
+**35. 아토포덴타투스** → 저장 이름 `d_atopodentatus.png`
 ```
-Euparkeria (Triassic, about 60cm): small lizard-like archosaur with bony scutes along back, rearing up on hind legs.
+Draw: Atopodentatus (Triassic, about 3m): marine reptile with hammerhead-shaped wide jaw lined with fine needle teeth, long body, paddle limbs.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**프로테로수쿠스** · `d_proterosuchus`
+**36. 타니스트로페우스** → 저장 이름 `d_tanystropheus.png`
 ```
-Proterosuchus (Triassic, about 1.5-3.5m): sprawling crocodile-like reptile with hooked downturned upper jaw tip, long tail.
+Draw: Tanystropheus (Triassic, about 6m): reptile with absurdly long stiff neck three times its body length, small head, in shallow water.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**에리트로수쿠스** · `d_erythrosuchus`
+## 7일차 · 트라이아스기 (37~41번)
+
+**37. 유파르케리아** → 저장 이름 `d_euparkeria.png`
 ```
-Erythrosuchus (Triassic, about 5m): massive big-headed predatory reptile, huge skull, sprawling sturdy legs, red rocky ground.
+Draw: Euparkeria (Triassic, about 60cm): small lizard-like archosaur with bony scutes along back, rearing up on hind legs.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**사우로수쿠스** · `d_saurosuchus`
+**38. 프로테로수쿠스** → 저장 이름 `d_proterosuchus.png`
 ```
-Saurosuchus (Triassic, about 6-7m): large crocodile-relative predator with upright legs, deep skull, armored back scutes.
+Draw: Proterosuchus (Triassic, about 1.5-3.5m): sprawling crocodile-like reptile with hooked downturned upper jaw tip, long tail.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**포스토수쿠스** · `d_postosuchus`
+**39. 에리트로수쿠스** → 저장 이름 `d_erythrosuchus.png`
 ```
-Postosuchus (Triassic, about 4-5m): large crocodile-relative predator walking upright, deep skull with big teeth, armored back.
+Draw: Erythrosuchus (Triassic, about 5m): massive big-headed predatory reptile, huge skull, sprawling sturdy legs, red rocky ground.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**데스마토수쿠스** · `d_desmatosuchus`
+**40. 사우로수쿠스** → 저장 이름 `d_saurosuchus.png`
 ```
-Desmatosuchus (Triassic, about 4.5m): armored crocodile-like herbivore with huge curved shoulder spikes, piglike snout, bony plates.
+Draw: Saurosuchus (Triassic, about 6-7m): large crocodile-relative predator with upright legs, deep skull, armored back scutes.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**스타고놀레피스** · `d_stagonolepis`
+**41. 포스토수쿠스** → 저장 이름 `d_postosuchus.png`
 ```
-Stagonolepis (Triassic, about 3m): armored crocodile-like herbivore with upturned shovel snout, rows of bony plates.
+Draw: Postosuchus (Triassic, about 4-5m): large crocodile-relative predator walking upright, deep skull with big teeth, armored back.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
+
+## 8일차 · 트라이아스기 (42~46번)
 
-**에피기아** · `d_effigia`
+**42. 데스마토수쿠스** → 저장 이름 `d_desmatosuchus.png`
 ```
-Effigia (Triassic, about 2-3m): bipedal toothless beaked reptile resembling an ostrich dinosaur, big eyes, long tail.
+Draw: Desmatosuchus (Triassic, about 4.5m): armored crocodile-like herbivore with huge curved shoulder spikes, piglike snout, bony plates.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**스밀로수쿠스** · `d_smilosuchus`
+**43. 스타고놀레피스** → 저장 이름 `d_stagonolepis.png`
 ```
-Smilosuchus (Triassic, about 7m): huge crocodile-like phytosaur, long toothy snout with nostrils on a raised crest right in front of eyes, lurking in a river.
+Draw: Stagonolepis (Triassic, about 3m): armored crocodile-like herbivore with upturned shovel snout, rows of bony plates.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**롱기스쿠아마** · `d_longisquama`
+**44. 에피기아** → 저장 이름 `d_effigia.png`
 ```
-Longisquama (Triassic, about 15cm): tiny lizard-like reptile with a row of tall hockey-stick shaped plumes rising from its back.
+Draw: Effigia (Triassic, about 2-3m): bipedal toothless beaked reptile resembling an ostrich dinosaur, big eyes, long tail.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**샤로비프테릭스** · `d_sharovipteryx`
+**45. 스밀로수쿠스** → 저장 이름 `d_smilosuchus.png`
 ```
-Sharovipteryx (Triassic, about 20cm): tiny gliding reptile with skin membrane stretched between long hind legs and tail, delta wing shape.
+Draw: Smilosuchus (Triassic, about 7m): huge crocodile-like phytosaur, long toothy snout with nostrils on a raised crest right in front of eyes, lurking in a river.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**쿠에네오사우루스** · `d_kuehneosaurus`
+**46. 롱기스쿠아마** → 저장 이름 `d_longisquama.png`
 ```
-Kuehneosaurus (Triassic, about 70cm): lizard-like glider with very long rib-supported side membranes spread wide.
+Draw: Longisquama (Triassic, about 15cm): tiny lizard-like reptile with a row of tall hockey-stick shaped plumes rising from its back.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**드레파노사우루스** · `d_drepanosaurus`
+## 9일차 · 트라이아스기 (47~51번)
+
+**47. 샤로비프테릭스** → 저장 이름 `d_sharovipteryx.png`
 ```
-Drepanosaurus (Triassic, about 50cm): chameleon-like tree reptile with one giant sickle claw on each hand and a hooked tail tip, clinging to a branch.
+Draw: Sharovipteryx (Triassic, about 20cm): tiny gliding reptile with skin membrane stretched between long hind legs and tail, delta wing shape.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**트릴로포사우루스** · `d_trilophosaurus`
+**48. 쿠에네오사우루스** → 저장 이름 `d_kuehneosaurus.png`
 ```
-Trilophosaurus (Triassic, about 2.5m): stocky lizard-like reptile with a toothless beak tip and broad cheek teeth, chewing plants.
+Draw: Kuehneosaurus (Triassic, about 70cm): lizard-like glider with very long rib-supported side membranes spread wide.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**리스트로사우루스** · `d_lystrosaurus`
+**49. 드레파노사우루스** → 저장 이름 `d_drepanosaurus.png`
 ```
-Lystrosaurus (Triassic, about 1-2.5m): stocky pig-sized mammal relative with a turtle-like beak and two downward tusks, barrel body.
+Draw: Drepanosaurus (Triassic, about 50cm): chameleon-like tree reptile with one giant sickle claw on each hand and a hooked tail tip, clinging to a branch.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**키노그나투스** · `d_cynognathus`
+**50. 트릴로포사우루스** → 저장 이름 `d_trilophosaurus.png`
 ```
-Cynognathus (Triassic, about 1.2m): wolf-like mammal relative with big canine teeth, large head, short fur hinted.
+Draw: Trilophosaurus (Triassic, about 2.5m): stocky lizard-like reptile with a toothless beak tip and broad cheek teeth, chewing plants.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**트리낙소돈** · `d_thrinaxodon`
+**51. 리스트로사우루스** → 저장 이름 `d_lystrosaurus.png`
 ```
-Thrinaxodon (Triassic, about 30-50cm): small curled-up furry-looking mammal relative sleeping inside a burrow, whiskers.
+Draw: Lystrosaurus (Triassic, about 1-2.5m): stocky pig-sized mammal relative with a turtle-like beak and two downward tusks, barrel body.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**모르가누코돈** · `d_morganucodon`
+## 10일차 · 트라이아스기 (52~56번)
+
+**52. 키노그나투스** → 저장 이름 `d_cynognathus.png`
 ```
-Morganucodon (Triassic, about 10cm): tiny shrew-like early mammal with whiskers and big night eyes, hunting a beetle at night.
+Draw: Cynognathus (Triassic, about 1.2m): wolf-like mammal relative with big canine teeth, large head, short fur hinted.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**마스토돈사우루스** · `d_mastodonsaurus`
+**53. 트리낙소돈** → 저장 이름 `d_thrinaxodon.png`
 ```
-Mastodonsaurus (Triassic, about 4-6m): giant flat-headed amphibian with huge triangular skull, fangs poking through holes in snout, in murky water.
+Draw: Thrinaxodon (Triassic, about 30-50cm): small curled-up furry-looking mammal relative sleeping inside a burrow, whiskers.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**메토포사우루스** · `d_metoposaurus`
+**54. 모르가누코돈** → 저장 이름 `d_morganucodon.png`
 ```
-Metoposaurus (Triassic, about 2m): large flat amphibian with very wide flat toilet-seat shaped head, small eyes, short limbs.
+Draw: Morganucodon (Triassic, about 10cm): tiny shrew-like early mammal with whiskers and big night eyes, hunting a beetle at night.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**오돈토켈리스** · `d_odontochelys`
+**55. 마스토돈사우루스** → 저장 이름 `d_mastodonsaurus.png`
 ```
-Odontochelys (Triassic, about 40cm): early turtle with full belly shell but no top shell, broad ribs, small teeth, in shallow sea.
+Draw: Mastodonsaurus (Triassic, about 4-6m): giant flat-headed amphibian with huge triangular skull, fangs poking through holes in snout, in murky water.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**프로가노켈리스** · `d_proganochelys`
+**56. 메토포사우루스** → 저장 이름 `d_metoposaurus.png`
 ```
-Proganochelys (Triassic, about 1m): primitive tortoise with domed shell, spiky neck and clubbed spiked tail, cannot retract head.
+Draw: Metoposaurus (Triassic, about 2m): large flat amphibian with very wide flat toilet-seat shaped head, small eyes, short limbs.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-### 쥐라기 (73종)
+## 11일차 · 트라이아스기~쥐라기 (57~61번)
 
-**딜로포사우루스** · `d_dilophosaurus`
+**57. 오돈토켈리스** → 저장 이름 `d_odontochelys.png`
 ```
-Dilophosaurus (Jurassic, about 7m): large slender predatory dinosaur with two thin parallel semicircular crests on top of its head, notched upper jaw.
+Draw: Odontochelys (Triassic, about 40cm): early turtle with full belly shell but no top shell, broad ribs, small teeth, in shallow sea.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**크리올로포사우루스** · `d_cryolophosaurus`
+**58. 프로가노켈리스** → 저장 이름 `d_proganochelys.png`
 ```
-Cryolophosaurus (Jurassic, about 6-7m): predatory dinosaur with a single fan-shaped crest running sideways across its forehead like a pompadour, in an ancient polar forest.
+Draw: Proganochelys (Triassic, about 1m): primitive tortoise with domed shell, spiky neck and clubbed spiked tail, cannot retract head.
+Rim light and highlights: warm amber gold and rose gold.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**메갈로사우루스** · `d_megalosaurus`
+**59. 딜로포사우루스** → 저장 이름 `d_dilophosaurus.png`
 ```
-Megalosaurus (Jurassic, about 6-9m): large heavy predatory dinosaur, big head with blade teeth, strong arms with claws, in an old English forest.
+Draw: Dilophosaurus (Jurassic, about 7m): large slender predatory dinosaur with two thin parallel semicircular crests on top of its head, notched upper jaw.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**에우스트렙토스폰딜루스** · `d_eustreptospondylus`
+**60. 크리올로포사우루스** → 저장 이름 `d_cryolophosaurus.png`
 ```
-Eustreptospondylus (Jurassic, about 5-6m): medium predatory dinosaur walking along a tropical island shoreline, slender, long tail.
+Draw: Cryolophosaurus (Jurassic, about 6-7m): predatory dinosaur with a single fan-shaped crest running sideways across its forehead like a pompadour, in an ancient polar forest.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**모놀로포사우루스** · `d_monolophosaurus`
+**61. 메갈로사우루스** → 저장 이름 `d_megalosaurus.png`
 ```
-Monolophosaurus (Jurassic, about 5-6m): predatory dinosaur with one long ridged hollow crest along the top of its snout, mid-sized, bipedal.
+Draw: Megalosaurus (Jurassic, about 6-9m): large heavy predatory dinosaur, big head with blade teeth, strong arms with claws, in an old English forest.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**관룡** · `d_guanlong`
-```
-Guanlong (Jurassic, about 3m): small early tyrannosaur with a tall thin ornate crest along its snout, three-fingered arms, feathered body.
-```
+## 12일차 · 쥐라기 (62~66번)
 
-**양촨사우루스** · `d_yangchuanosaurus`
+**62. 에우스트렙토스폰딜루스** → 저장 이름 `d_eustreptospondylus.png`
 ```
-Yangchuanosaurus (Jurassic, about 8-10m): large predatory dinosaur with bumpy ridges on snout, big head, heavy body, in a misty Chinese forest.
+Draw: Eustreptospondylus (Jurassic, about 5-6m): medium predatory dinosaur walking along a tropical island shoreline, slender, long tail.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**신랍토르** · `d_sinraptor`
+**63. 모놀로포사우루스** → 저장 이름 `d_monolophosaurus.png`
 ```
-Sinraptor (Jurassic, about 7.5m): large predatory dinosaur with scarred skull and bite marks, crests over eyes, roaring.
+Draw: Monolophosaurus (Jurassic, about 5-6m): predatory dinosaur with one long ridged hollow crest along the top of its snout, mid-sized, bipedal.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**알로사우루스** · `d_allosaurus`
+**64. 관룡** → 저장 이름 `d_guanlong.png`
 ```
-Allosaurus (Jurassic, about 8.5-9.7m): large predatory dinosaur with small horn-like ridges above eyes, three-fingered clawed hands, powerful legs.
+Draw: Guanlong (Jurassic, about 3m): small early tyrannosaur with a tall thin ornate crest along its snout, three-fingered arms, feathered body.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**토르보사우루스** · `d_torvosaurus`
+**65. 양촨사우루스** → 저장 이름 `d_yangchuanosaurus.png`
 ```
-Torvosaurus (Jurassic, about 10m): huge heavily built predatory dinosaur with long low skull and massive teeth, short strong arms.
+Draw: Yangchuanosaurus (Jurassic, about 8-10m): large predatory dinosaur with bumpy ridges on snout, big head, heavy body, in a misty Chinese forest.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**케라토사우루스** · `d_ceratosaurus`
+**66. 신랍토르** → 저장 이름 `d_sinraptor.png`
 ```
-Ceratosaurus (Jurassic, about 6m): predatory dinosaur with a blade-like nasal horn and two small brow horns, a row of small bony plates along the back, long blade teeth.
+Draw: Sinraptor (Jurassic, about 7.5m): large predatory dinosaur with scarred skull and bite marks, crests over eyes, roaring.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**리무사우루스** · `d_limusaurus`
-```
-Limusaurus (Jurassic, about 1.7m): small slender bipedal dinosaur with toothless beak, tiny arms, long neck, standing in mud.
-```
+## 13일차 · 쥐라기 (67~71번)
 
-**콤프소그나투스** · `d_compsognathus`
+**67. 알로사우루스** → 저장 이름 `d_allosaurus.png`
 ```
-Compsognathus (Jurassic, about 1m): chicken-sized slender predatory dinosaur, long tail, small head, chasing a tiny lizard on a lagoon shore.
+Draw: Allosaurus (Jurassic, about 8.5-9.7m): large predatory dinosaur with small horn-like ridges above eyes, three-fingered clawed hands, powerful legs.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**유라베나토르** · `d_juravenator`
+**68. 토르보사우루스** → 저장 이름 `d_torvosaurus.png`
 ```
-Juravenator (Jurassic, about 75cm): small juvenile predatory dinosaur with big eyes, partly scaly partly fuzzy, on a lagoon at night.
+Draw: Torvosaurus (Jurassic, about 10m): huge heavily built predatory dinosaur with long low skull and massive teeth, short strong arms.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**오르니톨레스테스** · `d_ornitholestes`
+**69. 케라토사우루스** → 저장 이름 `d_ceratosaurus.png`
 ```
-Ornitholestes (Jurassic, about 2m): small agile feathered predator with long grasping hands, lunging, long tail.
+Draw: Ceratosaurus (Jurassic, about 6m): predatory dinosaur with a blade-like nasal horn and two small brow horns, a row of small bony plates along the back, long blade teeth.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**안키오르니스** · `d_anchiornis`
+**70. 리무사우루스** → 저장 이름 `d_limusaurus.png`
 ```
-Anchiornis (Jurassic, about 40cm): pigeon-sized four-winged feathered dinosaur, grey-black body, white and black striped wing feathers, rusty red crown feathers.
+Draw: Limusaurus (Jurassic, about 1.7m): small slender bipedal dinosaur with toothless beak, tiny arms, long neck, standing in mud.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**이치** · `d_yiqi`
+**71. 콤프소그나투스** → 저장 이름 `d_compsognathus.png`
 ```
-Yi qi (Jurassic, about 30cm): tiny fuzzy dinosaur with bat-like skin membrane wings supported by a long rod-like wrist bone, gliding between trees.
+Draw: Compsognathus (Jurassic, about 1m): chicken-sized slender predatory dinosaur, long tail, small head, chasing a tiny lizard on a lagoon shore.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**에피덱시프테릭스** · `d_epidexipteryx`
-```
-Epidexipteryx (Jurassic, about 25cm): tiny fluffy dinosaur with four very long ribbon-like tail feathers, short tail, big teeth at front of jaw.
-```
+## 14일차 · 쥐라기 (72~76번)
 
-**시조새** · `d_archaeopteryx`
+**72. 유라베나토르** → 저장 이름 `d_juravenator.png`
 ```
-Archaeopteryx (Jurassic, about 50cm): raven-sized early bird with toothed jaws, clawed fingers on wings, long feathered bony tail, black feathers.
+Draw: Juravenator (Jurassic, about 75cm): small juvenile predatory dinosaur with big eyes, partly scaly partly fuzzy, on a lagoon at night.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**마소스폰딜루스** · `d_massospondylus`
+**73. 오르니톨레스테스** → 저장 이름 `d_ornitholestes.png`
 ```
-Massospondylus (Jurassic, about 4-6m): bipedal early sauropodomorph with long neck, small head and big thumb claw, beside a nest of eggs.
+Draw: Ornitholestes (Jurassic, about 2m): small agile feathered predator with long grasping hands, lunging, long tail.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**루펑사우루스** · `d_lufengosaurus`
+**74. 안키오르니스** → 저장 이름 `d_anchiornis.png`
 ```
-Lufengosaurus (Jurassic, about 6m): bipedal long-necked early sauropodomorph with small head, big thumb claw, in a red-earth forest.
+Draw: Anchiornis (Jurassic, about 40cm): pigeon-sized four-winged feathered dinosaur, grey-black body, white and black striped wing feathers, rusty red crown feathers.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**안키사우루스** · `d_anchisaurus`
+**75. 이치** → 저장 이름 `d_yiqi.png`
 ```
-Anchisaurus (Jurassic, about 2m): small slender long-necked dinosaur on two legs, small head, long tail, in a New England valley.
+Draw: Yi qi (Jurassic, about 30cm): tiny fuzzy dinosaur with bat-like skin membrane wings supported by a long rod-like wrist bone, gliding between trees.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**불카노돈** · `d_vulcanodon`
+**76. 에피덱시프테릭스** → 저장 이름 `d_epidexipteryx.png`
 ```
-Vulcanodon (Jurassic, about 6.5-11m): early four-legged sauropod with long neck and tail, columnar legs, between dark lava layers.
+Draw: Epidexipteryx (Jurassic, about 25cm): tiny fluffy dinosaur with four very long ribbon-like tail feathers, short tail, big teeth at front of jaw.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**수노사우루스** · `d_shunosaurus`
+## 15일차 · 쥐라기 (77~81번)
+
+**77. 시조새** → 저장 이름 `d_archaeopteryx.png`
 ```
-Shunosaurus (Jurassic, about 9.5m): medium sauropod with a bony club with small spikes at the end of its tail, relatively short neck.
+Draw: Archaeopteryx (Jurassic, about 50cm): raven-sized early bird with toothed jaws, clawed fingers on wings, long feathered bony tail, black feathers.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**케티오사우루스** · `d_cetiosaurus`
+**78. 마소스폰딜루스** → 저장 이름 `d_massospondylus.png`
 ```
-Cetiosaurus (Jurassic, about 16m): large heavy sauropod with long neck and tail, thick legs, misty English landscape.
+Draw: Massospondylus (Jurassic, about 4-6m): bipedal early sauropodomorph with long neck, small head and big thumb claw, beside a nest of eggs.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**오메이사우루스** · `d_omeisaurus`
+**79. 루펑사우루스** → 저장 이름 `d_lufengosaurus.png`
 ```
-Omeisaurus (Jurassic, about 15-20m): very long-necked sauropod, small head, misty mountain peaks behind.
+Draw: Lufengosaurus (Jurassic, about 6m): bipedal long-necked early sauropodomorph with small head, big thumb claw, in a red-earth forest.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**마멘키사우루스** · `d_mamenchisaurus`
+**80. 안키사우루스** → 저장 이름 `d_anchisaurus.png`
 ```
-Mamenchisaurus (Jurassic, about 22-26m): sauropod with an extremely long neck half its body length, tiny head reaching high trees.
+Draw: Anchisaurus (Jurassic, about 2m): small slender long-necked dinosaur on two legs, small head, long tail, in a New England valley.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**브라키오사우루스** · `d_brachiosaurus`
+**81. 불카노돈** → 저장 이름 `d_vulcanodon.png`
 ```
-Brachiosaurus (Jurassic, about 18-22m): giant sauropod with front legs longer than hind legs, giraffe-like upright neck, arched nasal crest on head.
+Draw: Vulcanodon (Jurassic, about 6.5-11m): early four-legged sauropod with long neck and tail, columnar legs, between dark lava layers.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
+
+## 16일차 · 쥐라기 (82~86번)
 
-**기라파티탄** · `d_giraffatitan`
+**82. 수노사우루스** → 저장 이름 `d_shunosaurus.png`
 ```
-Giraffatitan (Jurassic, about 22m): giant tall-shouldered sauropod with high arched crest on head, neck held upright like a giraffe.
+Draw: Shunosaurus (Jurassic, about 9.5m): medium sauropod with a bony club with small spikes at the end of its tail, relatively short neck.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**디플로도쿠스** · `d_diplodocus`
+**83. 케티오사우루스** → 저장 이름 `d_cetiosaurus.png`
 ```
-Diplodocus (Jurassic, about 25m): very long slender sauropod with horizontal neck and extremely long whip-like tail, peg-like front teeth.
+Draw: Cetiosaurus (Jurassic, about 16m): large heavy sauropod with long neck and tail, thick legs, misty English landscape.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**아파토사우루스** · `d_apatosaurus`
+**84. 오메이사우루스** → 저장 이름 `d_omeisaurus.png`
 ```
-Apatosaurus (Jurassic, about 21-23m): massive heavy sauropod with very thick wide neck, whip tail, stocky legs.
+Draw: Omeisaurus (Jurassic, about 15-20m): very long-necked sauropod, small head, misty mountain peaks behind.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**브론토사우루스** · `d_brontosaurus`
+**85. 마멘키사우루스** → 저장 이름 `d_mamenchisaurus.png`
 ```
-Brontosaurus (Jurassic, about 22m): classic massive sauropod with thick neck and long tail, standing under a thunderstorm sky.
+Draw: Mamenchisaurus (Jurassic, about 22-26m): sauropod with an extremely long neck half its body length, tiny head reaching high trees.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**바로사우루스** · `d_barosaurus`
+**86. 브라키오사우루스** → 저장 이름 `d_brachiosaurus.png`
 ```
-Barosaurus (Jurassic, about 26m): very long-necked slender sauropod rearing up on hind legs to defend a baby.
+Draw: Brachiosaurus (Jurassic, about 18-22m): giant sauropod with front legs longer than hind legs, giraffe-like upright neck, arched nasal crest on head.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**수퍼사우루스** · `d_supersaurus`
+## 17일차 · 쥐라기 (87~91번)
+
+**87. 기라파티탄** → 저장 이름 `d_giraffatitan.png`
 ```
-Supersaurus (Jurassic, about 33-35m): enormously long slender sauropod stretching across the frame, tiny figure of a tree for scale.
+Draw: Giraffatitan (Jurassic, about 22m): giant tall-shouldered sauropod with high arched crest on head, neck held upright like a giraffe.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**카마라사우루스** · `d_camarasaurus`
+**88. 디플로도쿠스** → 저장 이름 `d_diplodocus.png`
 ```
-Camarasaurus (Jurassic, about 15-18m): sauropod with short boxy blunt head, spoon-shaped teeth, shorter neck, sturdy body.
+Draw: Diplodocus (Jurassic, about 25m): very long slender sauropod with horizontal neck and extremely long whip-like tail, peg-like front teeth.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**디크라이오사우루스** · `d_dicraeosaurus`
+**89. 아파토사우루스** → 저장 이름 `d_apatosaurus.png`
 ```
-Dicraeosaurus (Jurassic, about 12-14m): short-necked sauropod with tall forked spines along neck and back forming a double ridge.
+Draw: Apatosaurus (Jurassic, about 21-23m): massive heavy sauropod with very thick wide neck, whip tail, stocky legs.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**에우로파사우루스** · `d_europasaurus`
+**90. 브론토사우루스** → 저장 이름 `d_brontosaurus.png`
 ```
-Europasaurus (Jurassic, about 6m): small compact sauropod like a miniature brachiosaur on a small island.
+Draw: Brontosaurus (Jurassic, about 22m): classic massive sauropod with thick neck and long tail, standing under a thunderstorm sky.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**투리아사우루스** · `d_turiasaurus`
+**91. 바로사우루스** → 저장 이름 `d_barosaurus.png`
 ```
-Turiasaurus (Jurassic, about 30m): giant heavy sauropod, broad body, long neck, heart-shaped teeth.
+Draw: Barosaurus (Jurassic, about 26m): very long-necked slender sauropod rearing up on hind legs to defend a baby.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**헤테로돈토사우루스** · `d_heterodontosaurus`
+## 18일차 · 쥐라기 (92~96번)
+
+**92. 수퍼사우루스** → 저장 이름 `d_supersaurus.png`
 ```
-Heterodontosaurus (Jurassic, about 1.2m): small fast bipedal dinosaur with beak, prominent tusks, and bristle-like quills on back.
+Draw: Supersaurus (Jurassic, about 33-35m): enormously long slender sauropod stretching across the frame, tiny figure of a tree for scale.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**레소토사우루스** · `d_lesothosaurus`
+**93. 카마라사우루스** → 저장 이름 `d_camarasaurus.png`
 ```
-Lesothosaurus (Jurassic, about 1m): small lightweight bipedal herbivore, big eyes, small beak, long running legs.
+Draw: Camarasaurus (Jurassic, about 15-18m): sauropod with short boxy blunt head, spoon-shaped teeth, shorter neck, sturdy body.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**스쿠텔로사우루스** · `d_scutellosaurus`
+**94. 디크라이오사우루스** → 저장 이름 `d_dicraeosaurus.png`
 ```
-Scutellosaurus (Jurassic, about 1.2m): small lightly armored dinosaur covered with rows of small bony scutes, long tail, walking on two legs.
+Draw: Dicraeosaurus (Jurassic, about 12-14m): short-necked sauropod with tall forked spines along neck and back forming a double ridge.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**스켈리도사우루스** · `d_scelidosaurus`
+**95. 에우로파사우루스** → 저장 이름 `d_europasaurus.png`
 ```
-Scelidosaurus (Jurassic, about 4m): four-legged herbivore with rows of conical bony scutes along back and sides, small head.
+Draw: Europasaurus (Jurassic, about 6m): small compact sauropod like a miniature brachiosaur on a small island.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**화양고사우루스** · `d_huayangosaurus`
+**96. 투리아사우루스** → 저장 이름 `d_turiasaurus.png`
 ```
-Huayangosaurus (Jurassic, about 4.5m): small primitive stegosaur with paired spikes and small plates, long shoulder spikes, tail spikes.
+Draw: Turiasaurus (Jurassic, about 30m): giant heavy sauropod, broad body, long neck, heart-shaped teeth.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
+
+## 19일차 · 쥐라기 (97~101번)
 
-**투오지앙고사우루스** · `d_tuojiangosaurus`
+**97. 헤테로돈토사우루스** → 저장 이름 `d_heterodontosaurus.png`
 ```
-Tuojiangosaurus (Jurassic, about 7m): stegosaur with two rows of pointed conical plates on back and four tail spikes.
+Draw: Heterodontosaurus (Jurassic, about 1.2m): small fast bipedal dinosaur with beak, prominent tusks, and bristle-like quills on back.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**스테고사우루스** · `d_stegosaurus`
+**98. 레소토사우루스** → 저장 이름 `d_lesothosaurus.png`
 ```
-Stegosaurus (Jurassic, about 9m): stegosaur with large alternating diamond-shaped back plates and four tail spikes, small head held low.
+Draw: Lesothosaurus (Jurassic, about 1m): small lightweight bipedal herbivore, big eyes, small beak, long running legs.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**켄트로사우루스** · `d_kentrosaurus`
+**99. 스쿠텔로사우루스** → 저장 이름 `d_scutellosaurus.png`
 ```
-Kentrosaurus (Jurassic, about 4.5m): small stegosaur with plates on front back turning into long paired spikes on hips and tail, shoulder spikes.
+Draw: Scutellosaurus (Jurassic, about 1.2m): small lightly armored dinosaur covered with rows of small bony scutes, long tail, walking on two legs.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**미라가이아** · `d_miragaia`
+**100. 스켈리도사우루스** → 저장 이름 `d_scelidosaurus.png`
 ```
-Miragaia (Jurassic, about 6m): stegosaur with unusually long neck, small plates along back, tail spikes.
+Draw: Scelidosaurus (Jurassic, about 4m): four-legged herbivore with rows of conical bony scutes along back and sides, small head.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**가르고일레오사우루스** · `d_gargoyleosaurus`
+**101. 화양고사우루스** → 저장 이름 `d_huayangosaurus.png`
 ```
-Gargoyleosaurus (Jurassic, about 3-4m): low armored dinosaur with knobby gargoyle-like skull, rows of side spikes, no tail club.
+Draw: Huayangosaurus (Jurassic, about 4.5m): small primitive stegosaur with paired spikes and small plates, long shoulder spikes, tail spikes.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**캄프토사우루스** · `d_camptosaurus`
+## 20일차 · 쥐라기 (102~106번)
+
+**102. 투오지앙고사우루스** → 저장 이름 `d_tuojiangosaurus.png`
 ```
-Camptosaurus (Jurassic, about 7m): stocky herbivore with toothless beak, can walk on two or four legs, heavy tail.
+Draw: Tuojiangosaurus (Jurassic, about 7m): stegosaur with two rows of pointed conical plates on back and four tail spikes.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**드리오사우루스** · `d_dryosaurus`
+**103. 켄트로사우루스** → 저장 이름 `d_kentrosaurus.png`
 ```
-Dryosaurus (Jurassic, about 3m): slender fast-running bipedal herbivore with big eyes, horny beak, long stiff tail.
+Draw: Kentrosaurus (Jurassic, about 4.5m): small stegosaur with plates on front back turning into long paired spikes on hips and tail, shoulder spikes.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**쿨린다드로메우스** · `d_kulindadromeus`
+**104. 미라가이아** → 저장 이름 `d_miragaia.png`
 ```
-Kulindadromeus (Jurassic, about 1.5m): small bipedal herbivore with fuzzy filament feathers on body, scales on tail and legs.
+Draw: Miragaia (Jurassic, about 6m): stegosaur with unusually long neck, small plates along back, tail spikes.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**인룽** · `d_yinlong`
+**105. 가르고일레오사우루스** → 저장 이름 `d_gargoyleosaurus.png`
 ```
-Yinlong (Jurassic, about 1.2m): small bipedal herbivore with parrot-like beak and tiny bony frill at back of skull.
+Draw: Gargoyleosaurus (Jurassic, about 3-4m): low armored dinosaur with knobby gargoyle-like skull, rows of side spikes, no tail club.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**프루이타덴스** · `d_fruitadens`
+**106. 캄프토사우루스** → 저장 이름 `d_camptosaurus.png`
 ```
-Fruitadens (Jurassic, about 70cm): tiny cat-sized bipedal dinosaur with small tusks, darting between giant sauropod feet.
+Draw: Camptosaurus (Jurassic, about 7m): stocky herbivore with toothless beak, can walk on two or four legs, heavy tail.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**디모르포돈** · `d_dimorphodon`
+## 21일차 · 쥐라기 (107~111번)
+
+**107. 드리오사우루스** → 저장 이름 `d_dryosaurus.png`
 ```
-Dimorphodon (Jurassic, about 1.45m): pterosaur with oversized tall puffin-like head, long tail, short wings, clinging to a cliff.
+Draw: Dryosaurus (Jurassic, about 3m): slender fast-running bipedal herbivore with big eyes, horny beak, long stiff tail.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**도리그나투스** · `d_dorygnathus`
+**108. 쿨린다드로메우스** → 저장 이름 `d_kulindadromeus.png`
 ```
-Dorygnathus (Jurassic, about 1m): long-tailed pterosaur with long fang-like front teeth projecting forward, skimming over water.
+Draw: Kulindadromeus (Jurassic, about 1.5m): small bipedal herbivore with fuzzy filament feathers on body, scales on tail and legs.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**람포린쿠스** · `d_rhamphorhynchus`
+**109. 인룽** → 저장 이름 `d_yinlong.png`
 ```
-Rhamphorhynchus (Jurassic, about 1.8m): long-tailed pterosaur with diamond-shaped tail vane, forward-pointing needle teeth, fish in mouth.
+Draw: Yinlong (Jurassic, about 1.2m): small bipedal herbivore with parrot-like beak and tiny bony frill at back of skull.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**프테로닥틸루스** · `d_pterodactylus`
+**110. 프루이타덴스** → 저장 이름 `d_fruitadens.png`
 ```
-Pterodactylus (Jurassic, about 1m): short-tailed pterosaur with long narrow beak and small teeth, wading on a lagoon shore.
+Draw: Fruitadens (Jurassic, about 70cm): tiny cat-sized bipedal dinosaur with small tusks, darting between giant sauropod feet.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**다르위놉테루스** · `d_darwinopterus`
+**111. 디모르포돈** → 저장 이름 `d_dimorphodon.png`
 ```
-Darwinopterus (Jurassic, about 90cm): pterosaur with long head and crest, long tail, mixed primitive and advanced features.
+Draw: Dimorphodon (Jurassic, about 1.45m): pterosaur with oversized tall puffin-like head, long tail, short wings, clinging to a cliff.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
+
+## 22일차 · 쥐라기 (112~116번)
 
-**아누로그나투스** · `d_anurognathus`
+**112. 도리그나투스** → 저장 이름 `d_dorygnathus.png`
 ```
-Anurognathus (Jurassic, about 50cm): tiny fuzzy pterosaur with short frog-like wide mouth and huge eyes, catching insects at dusk.
+Draw: Dorygnathus (Jurassic, about 1m): long-tailed pterosaur with long fang-like front teeth projecting forward, skimming over water.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**이크티오사우루스** · `d_ichthyosaurus`
+**113. 람포린쿠스** → 저장 이름 `d_rhamphorhynchus.png`
 ```
-Ichthyosaurus (Jurassic, about 2m): dolphin-shaped ichthyosaur with big eyes, dorsal fin, crescent tail fluke, long toothy snout.
+Draw: Rhamphorhynchus (Jurassic, about 1.8m): long-tailed pterosaur with diamond-shaped tail vane, forward-pointing needle teeth, fish in mouth.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**템노돈토사우루스** · `d_temnodontosaurus`
+**114. 프테로닥틸루스** → 저장 이름 `d_pterodactylus.png`
 ```
-Temnodontosaurus (Jurassic, about 9-12m): huge predatory ichthyosaur with enormous eyes and large conical teeth, deep blue sea.
+Draw: Pterodactylus (Jurassic, about 1m): short-tailed pterosaur with long narrow beak and small teeth, wading on a lagoon shore.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**스테놉테리기우스** · `d_stenopterygius`
+**115. 다르위놉테루스** → 저장 이름 `d_darwinopterus.png`
 ```
-Stenopterygius (Jurassic, about 3m): sleek tuna-shaped ichthyosaur with dorsal fin and tail fluke, mother with baby swimming beside.
+Draw: Darwinopterus (Jurassic, about 90cm): pterosaur with long head and crest, long tail, mixed primitive and advanced features.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**오프탈모사우루스** · `d_ophthalmosaurus`
+**116. 아누로그나투스** → 저장 이름 `d_anurognathus.png`
 ```
-Ophthalmosaurus (Jurassic, about 4m): teardrop-shaped ichthyosaur with gigantic eyes, diving into dark deep water, bioluminescent squid.
+Draw: Anurognathus (Jurassic, about 50cm): tiny fuzzy pterosaur with short frog-like wide mouth and huge eyes, catching insects at dusk.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**플레시오사우루스** · `d_plesiosaurus`
+## 23일차 · 쥐라기 (117~121번)
+
+**117. 이크티오사우루스** → 저장 이름 `d_ichthyosaurus.png`
 ```
-Plesiosaurus (Jurassic, about 3.5m): long-necked marine reptile with small head and four large paddle flippers.
+Draw: Ichthyosaurus (Jurassic, about 2m): dolphin-shaped ichthyosaur with big eyes, dorsal fin, crescent tail fluke, long toothy snout.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**로말레오사우루스** · `d_rhomaleosaurus`
+**118. 템노돈토사우루스** → 저장 이름 `d_temnodontosaurus.png`
 ```
-Rhomaleosaurus (Jurassic, about 7m): marine reptile with large crocodile-like head, medium neck, four strong flippers.
+Draw: Temnodontosaurus (Jurassic, about 9-12m): huge predatory ichthyosaur with enormous eyes and large conical teeth, deep blue sea.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**크립토클리두스** · `d_cryptoclidus`
+**119. 스테놉테리기우스** → 저장 이름 `d_stenopterygius.png`
 ```
-Cryptoclidus (Jurassic, about 4m): long-necked plesiosaur with many long thin interlocking needle teeth, four paddles.
+Draw: Stenopterygius (Jurassic, about 3m): sleek tuna-shaped ichthyosaur with dorsal fin and tail fluke, mother with baby swimming beside.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**리오플레우로돈** · `d_liopleurodon`
+**120. 오프탈모사우루스** → 저장 이름 `d_ophthalmosaurus.png`
 ```
-Liopleurodon (Jurassic, about 6-7m): short-necked marine reptile with huge crocodile-like head and four powerful flippers, hunting.
+Draw: Ophthalmosaurus (Jurassic, about 4m): teardrop-shaped ichthyosaur with gigantic eyes, diving into dark deep water, bioluminescent squid.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**플리오사우루스** · `d_pliosaurus`
+**121. 플레시오사우루스** → 저장 이름 `d_plesiosaurus.png`
 ```
-Pliosaurus (Jurassic, about 10-12m): massive short-necked marine predator with 2m long skull full of huge teeth, four flippers.
+Draw: Plesiosaurus (Jurassic, about 3.5m): long-necked marine reptile with small head and four large paddle flippers.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**메트리오린쿠스** · `d_metriorhynchus`
+## 24일차 · 쥐라기 (122~126번)
+
+**122. 로말레오사우루스** → 저장 이름 `d_rhomaleosaurus.png`
 ```
-Metriorhynchus (Jurassic, about 3m): sleek marine crocodile with flippers and shark-like tail fin, long snout.
+Draw: Rhomaleosaurus (Jurassic, about 7m): marine reptile with large crocodile-like head, medium neck, four strong flippers.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**다코사우루스** · `d_dakosaurus`
+**123. 크립토클리두스** → 저장 이름 `d_cryptoclidus.png`
 ```
-Dakosaurus (Jurassic, about 4-5m): marine crocodile with short deep snout and big serrated teeth, flippers, tail fin.
+Draw: Cryptoclidus (Jurassic, about 4m): long-necked plesiosaur with many long thin interlocking needle teeth, four paddles.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**카스토로카우다** · `d_castorocauda`
+**124. 리오플레우로돈** → 저장 이름 `d_liopleurodon.png`
 ```
-Castorocauda (Jurassic, about 45cm): otter-like furry early mammal with flat scaly beaver tail, swimming in a stream.
+Draw: Liopleurodon (Jurassic, about 6-7m): short-necked marine reptile with huge crocodile-like head and four powerful flippers, hunting.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**주라마이아** · `d_juramaia`
+**125. 플리오사우루스** → 저장 이름 `d_pliosaurus.png`
 ```
-Juramaia (Jurassic, about 10cm): tiny shrew-like mammal climbing a branch, whiskers, big eyes, night forest.
+Draw: Pliosaurus (Jurassic, about 10-12m): massive short-necked marine predator with 2m long skull full of huge teeth, four flippers.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**볼라티코테리움** · `d_volaticotherium`
+**126. 메트리오린쿠스** → 저장 이름 `d_metriorhynchus.png`
 ```
-Volaticotherium (Jurassic, about 12-14cm): small furry gliding mammal with skin membrane between limbs, gliding between jungle trees at night.
+Draw: Metriorhynchus (Jurassic, about 3m): sleek marine crocodile with flippers and shark-like tail fin, long snout.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-### 백악기 (89종)
+## 25일차 · 쥐라기~백악기 (127~131번)
 
-**티라노사우루스** · `d_tyrannosaurus`
+**127. 다코사우루스** → 저장 이름 `d_dakosaurus.png`
 ```
-Tyrannosaurus (Cretaceous, about 12-13m): massive predatory dinosaur with huge deep skull, thick banana-sized teeth, tiny two-fingered arms, powerful legs.
+Draw: Dakosaurus (Jurassic, about 4-5m): marine crocodile with short deep snout and big serrated teeth, flippers, tail fin.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**타르보사우루스** · `d_tarbosaurus`
+**128. 카스토로카우다** → 저장 이름 `d_castorocauda.png`
 ```
-Tarbosaurus (Cretaceous, about 10-12m): large tyrannosaur with narrower skull, tiny arms, in a Gobi desert landscape at dusk.
+Draw: Castorocauda (Jurassic, about 45cm): otter-like furry early mammal with flat scaly beaver tail, swimming in a stream.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**알베르토사우루스** · `d_albertosaurus`
+**129. 주라마이아** → 저장 이름 `d_juramaia.png`
 ```
-Albertosaurus (Cretaceous, about 9m): sleek lighter tyrannosaur running, small horn-like crests in front of eyes, pack in background.
+Draw: Juramaia (Jurassic, about 10cm): tiny shrew-like mammal climbing a branch, whiskers, big eyes, night forest.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**유티라누스** · `d_yutyrannus`
+**130. 볼라티코테리움** → 저장 이름 `d_volaticotherium.png`
 ```
-Yutyrannus (Cretaceous, about 9m): large early tyrannosaur covered in long shaggy filament feathers, snowy forest, three-fingered arms.
+Draw: Volaticotherium (Jurassic, about 12-14cm): small furry gliding mammal with skin membrane between limbs, gliding between jungle trees at night.
+Rim light and highlights: emerald green and pearly cyan.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**기가노토사우루스** · `d_giganotosaurus`
+**131. 타르보사우루스** → 저장 이름 `d_tarbosaurus.png`
 ```
-Giganotosaurus (Cretaceous, about 12-13m): huge predatory dinosaur with long narrow skull and blade-like teeth, three-fingered arms, Patagonian badlands.
+Draw: Tarbosaurus (Cretaceous, about 10-12m): large tyrannosaur with narrower skull, tiny arms, in a Gobi desert landscape at dusk.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
+
+## 26일차 · 백악기 (132~136번)
 
-**카르카로돈토사우루스** · `d_carcharodontosaurus`
+**132. 알베르토사우루스** → 저장 이름 `d_albertosaurus.png`
 ```
-Carcharodontosaurus (Cretaceous, about 12m): huge predatory dinosaur with long skull and serrated shark-like teeth, North African river delta.
+Draw: Albertosaurus (Cretaceous, about 9m): sleek lighter tyrannosaur running, small horn-like crests in front of eyes, pack in background.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**마푸사우루스** · `d_mapusaurus`
+**133. 유티라누스** → 저장 이름 `d_yutyrannus.png`
 ```
-Mapusaurus (Cretaceous, about 11-12m): several large predatory dinosaurs together, long skulls with blade teeth, giant sauropod silhouette ahead.
+Draw: Yutyrannus (Cretaceous, about 9m): large early tyrannosaur covered in long shaggy filament feathers, snowy forest, three-fingered arms.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**콘카베나토르** · `d_concavenator`
+**134. 기가노토사우루스** → 저장 이름 `d_giganotosaurus.png`
 ```
-Concavenator (Cretaceous, about 6m): predatory dinosaur with a tall pointed hump on its lower back, slender build, Spanish wetland.
+Draw: Giganotosaurus (Cretaceous, about 12-13m): huge predatory dinosaur with long narrow skull and blade-like teeth, three-fingered arms, Patagonian badlands.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**스피노사우루스** · `d_spinosaurus`
+**135. 카르카로돈토사우루스** → 저장 이름 `d_carcharodontosaurus.png`
 ```
-Spinosaurus (Cretaceous, about 14m): long crocodile-snouted predatory dinosaur with tall sail on back and paddle-like finned tail, wading in a river.
+Draw: Carcharodontosaurus (Cretaceous, about 12m): huge predatory dinosaur with long skull and serrated shark-like teeth, North African river delta.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**바리오닉스** · `d_baryonyx`
+**136. 마푸사우루스** → 저장 이름 `d_mapusaurus.png`
 ```
-Baryonyx (Cretaceous, about 9m): predatory dinosaur with long narrow crocodile-like snout and huge hooked thumb claw, catching a fish.
+Draw: Mapusaurus (Cretaceous, about 11-12m): several large predatory dinosaurs together, long skulls with blade teeth, giant sauropod silhouette ahead.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**수코미무스** · `d_suchomimus`
+## 27일차 · 백악기 (137~141번)
+
+**137. 콘카베나토르** → 저장 이름 `d_concavenator.png`
 ```
-Suchomimus (Cretaceous, about 9.5-11m): predatory dinosaur with long crocodile-like snout, low ridge on back, big thumb claws, in a lush river.
+Draw: Concavenator (Cretaceous, about 6m): predatory dinosaur with a tall pointed hump on its lower back, slender build, Spanish wetland.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**이리타토르** · `d_irritator`
+**138. 스피노사우루스** → 저장 이름 `d_spinosaurus.png`
 ```
-Irritator (Cretaceous, about 6-8m): spinosaurid with long narrow snout and small crest on its head, catching fish in a tropical lagoon.
+Draw: Spinosaurus (Cretaceous, about 14m): long crocodile-snouted predatory dinosaur with tall sail on back and paddle-like finned tail, wading in a river.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**카르노타우루스** · `d_carnotaurus`
+**139. 바리오닉스** → 저장 이름 `d_baryonyx.png`
 ```
-Carnotaurus (Cretaceous, about 8m): predatory dinosaur with two thick bull-like horns above eyes, short deep skull, extremely tiny arms, pebbly skin.
+Draw: Baryonyx (Cretaceous, about 9m): predatory dinosaur with long narrow crocodile-like snout and huge hooked thumb claw, catching a fish.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**마준가사우루스** · `d_majungasaurus`
+**140. 수코미무스** → 저장 이름 `d_suchomimus.png`
 ```
-Majungasaurus (Cretaceous, about 7m): stocky predatory dinosaur with short wide skull and a single small horn on forehead, tiny arms.
+Draw: Suchomimus (Cretaceous, about 9.5-11m): predatory dinosaur with long crocodile-like snout, low ridge on back, big thumb claws, in a lush river.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**마시아카사우루스** · `d_masiakasaurus`
+**141. 이리타토르** → 저장 이름 `d_irritator.png`
 ```
-Masiakasaurus (Cretaceous, about 2m): small predatory dinosaur with forward-projecting front teeth sticking out of lower jaw, catching fish.
+Draw: Irritator (Cretaceous, about 6-8m): spinosaurid with long narrow snout and small crest on its head, catching fish in a tropical lagoon.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**데이노니쿠스** · `d_deinonychus`
+## 28일차 · 백악기 (142~146번)
+
+**142. 카르노타우루스** → 저장 이름 `d_carnotaurus.png`
 ```
-Deinonychus (Cretaceous, about 3.4m): feathered raptor dinosaur with large sickle claw on each foot, winged arms, leaping.
+Draw: Carnotaurus (Cretaceous, about 8m): predatory dinosaur with two thick bull-like horns above eyes, short deep skull, extremely tiny arms, pebbly skin.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**벨로키랍토르** · `d_velociraptor`
+**143. 마준가사우루스** → 저장 이름 `d_majungasaurus.png`
 ```
-Velociraptor (Cretaceous, about 2m): turkey-sized fully feathered raptor with long low snout, sickle claw on foot, winged arms, desert dunes.
+Draw: Majungasaurus (Cretaceous, about 7m): stocky predatory dinosaur with short wide skull and a single small horn on forehead, tiny arms.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**유타랍토르** · `d_utahraptor`
+**144. 마시아카사우루스** → 저장 이름 `d_masiakasaurus.png`
 ```
-Utahraptor (Cretaceous, about 5-7m): large heavily built feathered raptor with huge sickle foot claw, stalking.
+Draw: Masiakasaurus (Cretaceous, about 2m): small predatory dinosaur with forward-projecting front teeth sticking out of lower jaw, catching fish.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**미크로랍토르** · `d_microraptor`
+**145. 데이노니쿠스** → 저장 이름 `d_deinonychus.png`
 ```
-Microraptor (Cretaceous, about 80cm): small four-winged dinosaur with iridescent glossy black feathers on arms and legs, gliding.
+Draw: Deinonychus (Cretaceous, about 3.4m): feathered raptor dinosaur with large sickle claw on each foot, winged arms, leaping.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**시노사우롭테릭스** · `d_sinosauropteryx`
+**146. 벨로키랍토르** → 저장 이름 `d_velociraptor.png`
 ```
-Sinosauropteryx (Cretaceous, about 1m): small fluffy dinosaur with ginger-and-white banded long tail and raccoon-like eye mask.
+Draw: Velociraptor (Cretaceous, about 2m): turkey-sized fully feathered raptor with long low snout, sickle claw on foot, winged arms, desert dunes.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
+
+## 29일차 · 백악기 (147~151번)
 
-**아우스트로랍토르** · `d_austroraptor`
+**147. 유타랍토르** → 저장 이름 `d_utahraptor.png`
 ```
-Austroraptor (Cretaceous, about 5m): large raptor with long low crocodile-like snout and short arms, feathered, near a river.
+Draw: Utahraptor (Cretaceous, about 5-7m): large heavily built feathered raptor with huge sickle foot claw, stalking.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**할슈카랍토르** · `d_halszkaraptor`
+**148. 미크로랍토르** → 저장 이름 `d_microraptor.png`
 ```
-Halszkaraptor (Cretaceous, about 60cm): small duck-like raptor relative with swan-like long neck, flipper-like arms, swimming.
+Draw: Microraptor (Cretaceous, about 80cm): small four-winged dinosaur with iridescent glossy black feathers on arms and legs, gliding.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**트로오돈** · `d_troodon`
+**149. 시노사우롭테릭스** → 저장 이름 `d_sinosauropteryx.png`
 ```
-Troodon (Cretaceous, about 2.4m): slender feathered dinosaur with very large forward-facing eyes, long legs, twilight.
+Draw: Sinosauropteryx (Cretaceous, about 1m): small fluffy dinosaur with ginger-and-white banded long tail and raccoon-like eye mask.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**모노니쿠스** · `d_mononykus`
+**150. 아우스트로랍토르** → 저장 이름 `d_austroraptor.png`
 ```
-Mononykus (Cretaceous, about 1m): small long-legged feathered dinosaur with stubby arms each bearing one thick claw, digging at a termite mound.
+Draw: Austroraptor (Cretaceous, about 5m): large raptor with long low crocodile-like snout and short arms, feathered, near a river.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**테리지노사우루스** · `d_therizinosaurus`
+**151. 할슈카랍토르** → 저장 이름 `d_halszkaraptor.png`
 ```
-Therizinosaurus (Cretaceous, about 9-10m): tall pot-bellied feathered dinosaur with enormous long scythe-like hand claws, small head, browsing leaves.
+Draw: Halszkaraptor (Cretaceous, about 60cm): small duck-like raptor relative with swan-like long neck, flipper-like arms, swimming.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**오비랍토르** · `d_oviraptor`
+## 30일차 · 백악기 (152~156번)
+
+**152. 트로오돈** → 저장 이름 `d_troodon.png`
 ```
-Oviraptor (Cretaceous, about 1.6-2m): feathered dinosaur with short toothless parrot-like beak and head crest, sitting on a ring of eggs.
+Draw: Troodon (Cretaceous, about 2.4m): slender feathered dinosaur with very large forward-facing eyes, long legs, twilight.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**키티파티** · `d_citipati`
+**153. 모노니쿠스** → 저장 이름 `d_mononykus.png`
 ```
-Citipati (Cretaceous, about 2.9m): feathered dinosaur with tall cassowary-like crest brooding on a nest with arms spread over eggs, sandstorm.
+Draw: Mononykus (Cretaceous, about 1m): small long-legged feathered dinosaur with stubby arms each bearing one thick claw, digging at a termite mound.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**기간토랍토르** · `d_gigantoraptor`
+**154. 테리지노사우루스** → 저장 이름 `d_therizinosaurus.png`
 ```
-Gigantoraptor (Cretaceous, about 8m): giant tall feathered beaked dinosaur like an enormous cassowary, long legs.
+Draw: Therizinosaurus (Cretaceous, about 9-10m): tall pot-bellied feathered dinosaur with enormous long scythe-like hand claws, small head, browsing leaves.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**안주** · `d_anzu`
+**155. 오비랍토르** → 저장 이름 `d_oviraptor.png`
 ```
-Anzu (Cretaceous, about 3.5m): tall feathered dinosaur with high bony head crest and toothless beak, like a giant cassowary, fiery sky.
+Draw: Oviraptor (Cretaceous, about 1.6-2m): feathered dinosaur with short toothless parrot-like beak and head crest, sitting on a ring of eggs.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**갈리미무스** · `d_gallimimus`
+**156. 키티파티** → 저장 이름 `d_citipati.png`
 ```
-Gallimimus (Cretaceous, about 6m): ostrich-like dinosaur with long legs, long neck, small toothless beaked head, running in a herd.
+Draw: Citipati (Cretaceous, about 2.9m): feathered dinosaur with tall cassowary-like crest brooding on a nest with arms spread over eggs, sandstorm.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**데이노케이루스** · `d_deinocheirus`
+## 31일차 · 백악기 (157~161번)
+
+**157. 기간토랍토르** → 저장 이름 `d_gigantoraptor.png`
 ```
-Deinocheirus (Cretaceous, about 11m): bizarre giant dinosaur with huge clawed arms, tall sail-like hump on back, duck-like bill, wading in a swamp.
+Draw: Gigantoraptor (Cretaceous, about 8m): giant tall feathered beaked dinosaur like an enormous cassowary, long legs.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**공자새** · `d_confuciusornis`
+**158. 안주** → 저장 이름 `d_anzu.png`
 ```
-Confuciusornis (Cretaceous, about 50cm): crow-sized early bird with toothless beak, clawed wings, two long ribbon tail feathers, perched on a branch.
+Draw: Anzu (Cretaceous, about 3.5m): tall feathered dinosaur with high bony head crest and toothless beak, like a giant cassowary, fiery sky.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**헤스페로르니스** · `d_hesperornis`
+**159. 갈리미무스** → 저장 이름 `d_gallimimus.png`
 ```
-Hesperornis (Cretaceous, about 1.8m): large flightless diving seabird with tiny vestigial wings, toothed beak, lobed feet, underwater.
+Draw: Gallimimus (Cretaceous, about 6m): ostrich-like dinosaur with long legs, long neck, small toothless beaked head, running in a herd.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**베가비스** · `d_vegavis`
+**160. 데이노케이루스** → 저장 이름 `d_deinocheirus.png`
 ```
-Vegavis (Cretaceous, about 60cm): goose-like waterbird standing on an Antarctic shore with forest, honking.
+Draw: Deinocheirus (Cretaceous, about 11m): bizarre giant dinosaur with huge clawed arms, tall sail-like hump on back, duck-like bill, wading in a swamp.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**아르헨티노사우루스** · `d_argentinosaurus`
+**161. 공자새** → 저장 이름 `d_confuciusornis.png`
 ```
-Argentinosaurus (Cretaceous, about 30-35m): colossal titanosaur sauropod, enormous body, long neck and tail, tiny predators at its feet for scale.
+Draw: Confuciusornis (Cretaceous, about 50cm): crow-sized early bird with toothless beak, clawed wings, two long ribbon tail feathers, perched on a branch.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
+
+## 32일차 · 백악기 (162~166번)
 
-**파타고티탄** · `d_patagotitan`
+**162. 헤스페로르니스** → 저장 이름 `d_hesperornis.png`
 ```
-Patagotitan (Cretaceous, about 31-37m): colossal titanosaur with long horizontal neck and tail, Patagonian plains.
+Draw: Hesperornis (Cretaceous, about 1.8m): large flightless diving seabird with tiny vestigial wings, toothed beak, lobed feet, underwater.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**드레드노투스** · `d_dreadnoughtus`
+**163. 베가비스** → 저장 이름 `d_vegavis.png`
 ```
-Dreadnoughtus (Cretaceous, about 26m): huge bulky titanosaur, thick neck, armored-looking tough skin.
+Draw: Vegavis (Cretaceous, about 60cm): goose-like waterbird standing on an Antarctic shore with forest, honking.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**사우로포세이돈** · `d_sauroposeidon`
+**164. 아르헨티노사우루스** → 저장 이름 `d_argentinosaurus.png`
 ```
-Sauroposeidon (Cretaceous, about 28-34m): extremely tall sauropod with neck raised high like a giraffe, towering above trees.
+Draw: Argentinosaurus (Cretaceous, about 30-35m): colossal titanosaur sauropod, enormous body, long neck and tail, tiny predators at its feet for scale.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**아마르가사우루스** · `d_amargasaurus`
+**165. 파타고티탄** → 저장 이름 `d_patagotitan.png`
 ```
-Amargasaurus (Cretaceous, about 10m): medium sauropod with two parallel rows of very long spines along its neck and back.
+Draw: Patagotitan (Cretaceous, about 31-37m): colossal titanosaur with long horizontal neck and tail, Patagonian plains.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**니게르사우루스** · `d_nigersaurus`
+**166. 드레드노투스** → 저장 이름 `d_dreadnoughtus.png`
 ```
-Nigersaurus (Cretaceous, about 9m): sauropod with very wide straight vacuum-cleaner shaped mouth lined with hundreds of teeth, head held low grazing.
+Draw: Dreadnoughtus (Cretaceous, about 26m): huge bulky titanosaur, thick neck, armored-looking tough skin.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**살타사우루스** · `d_saltasaurus`
+## 33일차 · 백악기 (167~171번)
+
+**167. 사우로포세이돈** → 저장 이름 `d_sauroposeidon.png`
 ```
-Saltasaurus (Cretaceous, about 12m): stocky sauropod with bony armor plates and studs on its back, nest of eggs nearby.
+Draw: Sauroposeidon (Cretaceous, about 28-34m): extremely tall sauropod with neck raised high like a giraffe, towering above trees.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**라페토사우루스** · `d_rapetosaurus`
+**168. 아마르가사우루스** → 저장 이름 `d_amargasaurus.png`
 ```
-Rapetosaurus (Cretaceous, about 15m): young sauropod with long neck, wide nostrils high on head, dry riverbed.
+Draw: Amargasaurus (Cretaceous, about 10m): medium sauropod with two parallel rows of very long spines along its neck and back.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**부경고사우루스** · `d_pukyongosaurus`
+**169. 니게르사우루스** → 저장 이름 `d_nigersaurus.png`
 ```
-Pukyongosaurus (Cretaceous): long-necked sauropod on a Korean southern coastline with rocky shore and dinosaur footprints.
+Draw: Nigersaurus (Cretaceous, about 9m): sauropod with very wide straight vacuum-cleaner shaped mouth lined with hundreds of teeth, head held low grazing.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**이구아노돈** · `d_iguanodon`
+**170. 살타사우루스** → 저장 이름 `d_saltasaurus.png`
 ```
-Iguanodon (Cretaceous, about 10m): large herbivorous dinosaur with conical thumb spike, horse-like beak, standing on two or four legs.
+Draw: Saltasaurus (Cretaceous, about 12m): stocky sauropod with bony armor plates and studs on its back, nest of eggs nearby.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**오우라노사우루스** · `d_ouranosaurus`
+**171. 라페토사우루스** → 저장 이름 `d_rapetosaurus.png`
 ```
-Ouranosaurus (Cretaceous, about 8m): large herbivore with tall sail of spines along its back, flat duck-like snout, thumb spike.
+Draw: Rapetosaurus (Cretaceous, about 15m): young sauropod with long neck, wide nostrils high on head, dry riverbed.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**힙실로포돈** · `d_hypsilophodon`
+## 34일차 · 백악기 (172~176번)
+
+**172. 부경고사우루스** → 저장 이름 `d_pukyongosaurus.png`
 ```
-Hypsilophodon (Cretaceous, about 1.8m): small fast bipedal herbivore with big eyes, beak, long stiff tail, running.
+Draw: Pukyongosaurus (Cretaceous): long-necked sauropod on a Korean southern coastline with rocky shore and dinosaur footprints.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**리엘리나사우라** · `d_leaellynasaura`
+**173. 이구아노돈** → 저장 이름 `d_iguanodon.png`
 ```
-Leaellynasaura (Cretaceous, about 1-2m): small bipedal herbivore with huge eyes and extremely long tail, under polar aurora in a dark winter forest.
+Draw: Iguanodon (Cretaceous, about 10m): large herbivorous dinosaur with conical thumb spike, horse-like beak, standing on two or four legs.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**테스켈로사우루스** · `d_thescelosaurus`
+**174. 오우라노사우루스** → 저장 이름 `d_ouranosaurus.png`
 ```
-Thescelosaurus (Cretaceous, about 3-4m): stocky bipedal herbivore with beak, small bony plates along sides, end-Cretaceous forest.
+Draw: Ouranosaurus (Cretaceous, about 8m): large herbivore with tall sail of spines along its back, flat duck-like snout, thumb spike.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**프시타코사우루스** · `d_psittacosaurus`
+**175. 힙실로포돈** → 저장 이름 `d_hypsilophodon.png`
 ```
-Psittacosaurus (Cretaceous, about 2m): small bipedal herbivore with parrot-like beak, cheek horns, quill-like bristles on upper tail, darker back lighter belly.
+Draw: Hypsilophodon (Cretaceous, about 1.8m): small fast bipedal herbivore with big eyes, beak, long stiff tail, running.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**프로토케라톱스** · `d_protoceratops`
+**176. 리엘리나사우라** → 저장 이름 `d_leaellynasaura.png`
 ```
-Protoceratops (Cretaceous, about 2m): sheep-sized frilled dinosaur with parrot-like beak, no real horns, Gobi desert sands.
+Draw: Leaellynasaura (Cretaceous, about 1-2m): small bipedal herbivore with huge eyes and extremely long tail, under polar aurora in a dark winter forest.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
+
+## 35일차 · 백악기 (177~181번)
 
-**코리아케라톱스** · `d_koreaceratops`
+**177. 테스켈로사우루스** → 저장 이름 `d_thescelosaurus.png`
 ```
-Koreaceratops (Cretaceous, about 1.7m): small beaked ceratopsian with tall deep paddle-like tail, near a Korean tidal flat.
+Draw: Thescelosaurus (Cretaceous, about 3-4m): stocky bipedal herbivore with beak, small bony plates along sides, end-Cretaceous forest.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**코리아노사우루스** · `d_koreanosaurus`
+**178. 프시타코사우루스** → 저장 이름 `d_psittacosaurus.png`
 ```
-Koreanosaurus (Cretaceous, about 2m): small bipedal herbivore with strong forelimbs, digging near a burrow, Korean coast with dinosaur egg nests.
+Draw: Psittacosaurus (Cretaceous, about 2m): small bipedal herbivore with parrot-like beak, cheek horns, quill-like bristles on upper tail, darker back lighter belly.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**트리케라톱스** · `d_triceratops`
+**179. 프로토케라톱스** → 저장 이름 `d_protoceratops.png`
 ```
-Triceratops (Cretaceous, about 9m): massive ceratopsian with two long brow horns, short nose horn, solid bony frill, parrot beak.
+Draw: Protoceratops (Cretaceous, about 2m): sheep-sized frilled dinosaur with parrot-like beak, no real horns, Gobi desert sands.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**스티라코사우루스** · `d_styracosaurus`
+**180. 코리아케라톱스** → 저장 이름 `d_koreaceratops.png`
 ```
-Styracosaurus (Cretaceous, about 5.5m): ceratopsian with one long nose horn and a crown of long spikes radiating from its frill.
+Draw: Koreaceratops (Cretaceous, about 1.7m): small beaked ceratopsian with tall deep paddle-like tail, near a Korean tidal flat.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**카스모사우루스** · `d_chasmosaurus`
+**181. 코리아노사우루스** → 저장 이름 `d_koreanosaurus.png`
 ```
-Chasmosaurus (Cretaceous, about 4.5m): ceratopsian with very large rectangular frill with two big openings covered by skin, short horns.
+Draw: Koreanosaurus (Cretaceous, about 2m): small bipedal herbivore with strong forelimbs, digging near a burrow, Korean coast with dinosaur egg nests.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**코스모케라톱스** · `d_kosmoceratops`
+## 36일차 · 백악기 (182~186번)
+
+**182. 스티라코사우루스** → 저장 이름 `d_styracosaurus.png`
 ```
-Kosmoceratops (Cretaceous, about 4.5m): ceratopsian with ornate head bearing 15 horns, sideways brow horns and a row of hooks curling down over the frill.
+Draw: Styracosaurus (Cretaceous, about 5.5m): ceratopsian with one long nose horn and a crown of long spikes radiating from its frill.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**파키리노사우루스** · `d_pachyrhinosaurus`
+**183. 카스모사우루스** → 저장 이름 `d_chasmosaurus.png`
 ```
-Pachyrhinosaurus (Cretaceous, about 8m): ceratopsian with thick flat bony boss on nose instead of horn, frill spikes, snowy forest.
+Draw: Chasmosaurus (Cretaceous, about 4.5m): ceratopsian with very large rectangular frill with two big openings covered by skin, short horns.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**안킬로사우루스** · `d_ankylosaurus`
+**184. 코스모케라톱스** → 저장 이름 `d_kosmoceratops.png`
 ```
-Ankylosaurus (Cretaceous, about 6-8m): wide low heavily armored dinosaur with bony plates, side spikes and large bony tail club.
+Draw: Kosmoceratops (Cretaceous, about 4.5m): ceratopsian with ornate head bearing 15 horns, sideways brow horns and a row of hooks curling down over the frill.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**에우오플로케팔루스** · `d_euoplocephalus`
+**185. 파키리노사우루스** → 저장 이름 `d_pachyrhinosaurus.png`
 ```
-Euoplocephalus (Cretaceous, about 5.5m): armored ankylosaur with bony eyelids, plates and spikes all over, tail club.
+Draw: Pachyrhinosaurus (Cretaceous, about 8m): ceratopsian with thick flat bony boss on nose instead of horn, frill spikes, snowy forest.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**보레알로펠타** · `d_borealopelta`
+**186. 안킬로사우루스** → 저장 이름 `d_ankylosaurus.png`
 ```
-Borealopelta (Cretaceous, about 5.5m): armored nodosaur with reddish-brown skin, large shoulder spikes, perfectly preserved statue-like look.
+Draw: Ankylosaurus (Cretaceous, about 6-8m): wide low heavily armored dinosaur with bony plates, side spikes and large bony tail club.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**에드몬토니아** · `d_edmontonia`
+## 37일차 · 백악기 (187~191번)
+
+**187. 에우오플로케팔루스** → 저장 이름 `d_euoplocephalus.png`
 ```
-Edmontonia (Cretaceous, about 6m): armored nodosaur with large forward-pointing shoulder spikes, no tail club.
+Draw: Euoplocephalus (Cretaceous, about 5.5m): armored ankylosaur with bony eyelids, plates and spikes all over, tail club.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**민미** · `d_minmi`
+**188. 보레알로펠타** → 저장 이름 `d_borealopelta.png`
 ```
-Minmi (Cretaceous, about 3m): small armored dinosaur with small plates covering body, eating fruits.
+Draw: Borealopelta (Cretaceous, about 5.5m): armored nodosaur with reddish-brown skin, large shoulder spikes, perfectly preserved statue-like look.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**파키케팔로사우루스** · `d_pachycephalosaurus`
+**189. 에드몬토니아** → 저장 이름 `d_edmontonia.png`
 ```
-Pachycephalosaurus (Cretaceous, about 4.5m): bipedal dinosaur with thick domed skull ringed with small bony knobs and spikes.
+Draw: Edmontonia (Cretaceous, about 6m): armored nodosaur with large forward-pointing shoulder spikes, no tail club.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**파라사우롤로푸스** · `d_parasaurolophus`
+**190. 민미** → 저장 이름 `d_minmi.png`
 ```
-Parasaurolophus (Cretaceous, about 9.5m): duck-billed dinosaur with long backward-curving tube-shaped head crest, blowing a call.
+Draw: Minmi (Cretaceous, about 3m): small armored dinosaur with small plates covering body, eating fruits.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**코리토사우루스** · `d_corythosaurus`
+**191. 파키케팔로사우루스** → 저장 이름 `d_pachycephalosaurus.png`
 ```
-Corythosaurus (Cretaceous, about 9m): duck-billed dinosaur with tall rounded helmet-shaped crest like a Corinthian helmet.
+Draw: Pachycephalosaurus (Cretaceous, about 4.5m): bipedal dinosaur with thick domed skull ringed with small bony knobs and spikes.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
+
+## 38일차 · 백악기 (192~196번)
 
-**람베오사우루스** · `d_lambeosaurus`
+**192. 파라사우롤로푸스** → 저장 이름 `d_parasaurolophus.png`
 ```
-Lambeosaurus (Cretaceous, about 9m): duck-billed dinosaur with hatchet-shaped head crest with a backward spur.
+Draw: Parasaurolophus (Cretaceous, about 9.5m): duck-billed dinosaur with long backward-curving tube-shaped head crest, blowing a call.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**에드몬토사우루스** · `d_edmontosaurus`
+**193. 코리토사우루스** → 저장 이름 `d_corythosaurus.png`
 ```
-Edmontosaurus (Cretaceous, about 12m): large flat-headed duck-billed dinosaur with fleshy rooster-like comb on its head.
+Draw: Corythosaurus (Cretaceous, about 9m): duck-billed dinosaur with tall rounded helmet-shaped crest like a Corinthian helmet.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**마이아사우라** · `d_maiasaura`
+**194. 람베오사우루스** → 저장 이름 `d_lambeosaurus.png`
 ```
-Maiasaura (Cretaceous, about 9m): duck-billed mother dinosaur tending a mound nest with hatchlings.
+Draw: Lambeosaurus (Cretaceous, about 9m): duck-billed dinosaur with hatchet-shaped head crest with a backward spur.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**산퉁고사우루스** · `d_shantungosaurus`
+**195. 에드몬토사우루스** → 저장 이름 `d_edmontosaurus.png`
 ```
-Shantungosaurus (Cretaceous, about 15m): gigantic duck-billed dinosaur with flat head and broad bill, herd in a river valley.
+Draw: Edmontosaurus (Cretaceous, about 12m): large flat-headed duck-billed dinosaur with fleshy rooster-like comb on its head.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**케찰코아틀루스** · `d_quetzalcoatlus`
+**196. 마이아사우라** → 저장 이름 `d_maiasaura.png`
 ```
-Quetzalcoatlus (Cretaceous, about 10-11m): giant azhdarchid pterosaur standing giraffe-tall on the ground, long stiff neck, enormous toothless beak, folded wings.
+Draw: Maiasaura (Cretaceous, about 9m): duck-billed mother dinosaur tending a mound nest with hatchlings.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**하체곱테릭스** · `d_hatzegopteryx`
+## 39일차 · 백악기 (197~201번)
+
+**197. 산퉁고사우루스** → 저장 이름 `d_shantungosaurus.png`
 ```
-Hatzegopteryx (Cretaceous, about 10m): massive robust giant pterosaur with thick neck and huge broad beak, hunting on a forested island.
+Draw: Shantungosaurus (Cretaceous, about 15m): gigantic duck-billed dinosaur with flat head and broad bill, herd in a river valley.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**프테라노돈** · `d_pteranodon`
+**198. 하체곱테릭스** → 저장 이름 `d_hatzegopteryx.png`
 ```
-Pteranodon (Cretaceous, about 6-7m): large pterosaur with long toothless beak and long backswept head crest, soaring over the sea.
+Draw: Hatzegopteryx (Cretaceous, about 10m): massive robust giant pterosaur with thick neck and huge broad beak, hunting on a forested island.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**닉토사우루스** · `d_nyctosaurus`
+**199. 프테라노돈** → 저장 이름 `d_pteranodon.png`
 ```
-Nyctosaurus (Cretaceous, about 2m): pterosaur with an enormous antler-like two-pronged head crest several times its skull length.
+Draw: Pteranodon (Cretaceous, about 6-7m): large pterosaur with long toothless beak and long backswept head crest, soaring over the sea.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**투판닥틸루스** · `d_tupandactylus`
+**200. 닉토사우루스** → 저장 이름 `d_nyctosaurus.png`
 ```
-Tupandactylus (Cretaceous, about 3-4m): pterosaur with a gigantic sail-like head crest taller than its body, short toothless beak.
+Draw: Nyctosaurus (Cretaceous, about 2m): pterosaur with an enormous antler-like two-pronged head crest several times its skull length.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**프테로다우스트로** · `d_pterodaustro`
+**201. 투판닥틸루스** → 저장 이름 `d_tupandactylus.png`
 ```
-Pterodaustro (Cretaceous, about 1.3m): pterosaur with upturned long jaw lined with a comb of over a thousand bristle-like teeth, filter feeding in shallow lake.
+Draw: Tupandactylus (Cretaceous, about 3-4m): pterosaur with a gigantic sail-like head crest taller than its body, short toothless beak.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
+
+## 40일차 · 백악기 (202~206번)
 
-**안항구에라** · `d_anhanguera`
+**202. 프테로다우스트로** → 저장 이름 `d_pterodaustro.png`
 ```
-Anhanguera (Cretaceous, about 4m): pterosaur with rounded keel crests at tip of upper and lower jaw, interlocking teeth, skimming the sea.
+Draw: Pterodaustro (Cretaceous, about 1.3m): pterosaur with upturned long jaw lined with a comb of over a thousand bristle-like teeth, filter feeding in shallow lake.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**모사사우루스** · `d_mosasaurus`
+**203. 안항구에라** → 저장 이름 `d_anhanguera.png`
 ```
-Mosasaurus (Cretaceous, about 12-17m): huge marine lizard with long crocodile-like jaws, flippers and shark-like tail fin, deep ocean.
+Draw: Anhanguera (Cretaceous, about 4m): pterosaur with rounded keel crests at tip of upper and lower jaw, interlocking teeth, skimming the sea.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**틸로사우루스** · `d_tylosaurus`
+**204. 틸로사우루스** → 저장 이름 `d_tylosaurus.png`
 ```
-Tylosaurus (Cretaceous, about 13-14m): giant mosasaur with pointed bony rostrum on snout, long body, tail fin, chasing prey.
+Draw: Tylosaurus (Cretaceous, about 13-14m): giant mosasaur with pointed bony rostrum on snout, long body, tail fin, chasing prey.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**엘라스모사우루스** · `d_elasmosaurus`
+**205. 엘라스모사우루스** → 저장 이름 `d_elasmosaurus.png`
 ```
-Elasmosaurus (Cretaceous, about 10-12m): plesiosaur with extremely long snake-like neck, tiny head, four paddle flippers.
+Draw: Elasmosaurus (Cretaceous, about 10-12m): plesiosaur with extremely long snake-like neck, tiny head, four paddle flippers.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**크로노사우루스** · `d_kronosaurus`
+**206. 크로노사우루스** → 저장 이름 `d_kronosaurus.png`
 ```
-Kronosaurus (Cretaceous, about 9-10m): massive short-necked pliosaur with huge crocodile-like head full of conical teeth, four flippers.
+Draw: Kronosaurus (Cretaceous, about 9-10m): massive short-necked pliosaur with huge crocodile-like head full of conical teeth, four flippers.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**아르켈론** · `d_archelon`
+## 41일차 · 백악기 (207~211번)
+
+**207. 아르켈론** → 저장 이름 `d_archelon.png`
 ```
-Archelon (Cretaceous, about 4m): gigantic sea turtle with leathery ridged shell and hooked beak, huge front flippers.
+Draw: Archelon (Cretaceous, about 4m): gigantic sea turtle with leathery ridged shell and hooked beak, huge front flippers.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**크시팍티누스** · `d_xiphactinus`
+**208. 크시팍티누스** → 저장 이름 `d_xiphactinus.png`
 ```
-Xiphactinus (Cretaceous, about 5-6m): huge predatory fish with bulldog-like upturned jaw and fangs, swallowing another fish.
+Draw: Xiphactinus (Cretaceous, about 5-6m): huge predatory fish with bulldog-like upturned jaw and fangs, swallowing another fish.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**크레톡시리나** · `d_cretoxyrhina`
+**209. 크레톡시리나** → 저장 이름 `d_cretoxyrhina.png`
 ```
-Cretoxyrhina (Cretaceous, about 7-8m): large mackerel shark like a great white with blade-like teeth, ancient sea.
+Draw: Cretoxyrhina (Cretaceous, about 7-8m): large mackerel shark like a great white with blade-like teeth, ancient sea.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**사르코수쿠스** · `d_sarcosuchus`
+**210. 사르코수쿠스** → 저장 이름 `d_sarcosuchus.png`
 ```
-Sarcosuchus (Cretaceous, about 9-9.5m): gigantic crocodile with long snout and a bulbous knob at the tip, lurking in a river.
+Draw: Sarcosuchus (Cretaceous, about 9-9.5m): gigantic crocodile with long snout and a bulbous knob at the tip, lurking in a river.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**데이노수쿠스** · `d_deinosuchus`
+**211. 데이노수쿠스** → 저장 이름 `d_deinosuchus.png`
 ```
-Deinosuchus (Cretaceous, about 10-12m): colossal alligator-like crocodile with broad snout and huge teeth, ambushing a dinosaur at the water edge.
+Draw: Deinosuchus (Cretaceous, about 10-12m): colossal alligator-like crocodile with broad snout and huge teeth, ambushing a dinosaur at the water edge.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
+
+## 42일차 · 백악기 (212~215번)
 
-**시모수쿠스** · `d_simosuchus`
+**212. 시모수쿠스** → 저장 이름 `d_simosuchus.png`
 ```
-Simosuchus (Cretaceous, about 75cm): tiny pug-faced short-snouted crocodile with leaf-shaped teeth, chewing a plant.
+Draw: Simosuchus (Cretaceous, about 75cm): tiny pug-faced short-snouted crocodile with leaf-shaped teeth, chewing a plant.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**레페노마무스** · `d_repenomamus`
+**213. 레페노마무스** → 저장 이름 `d_repenomamus.png`
 ```
-Repenomamus (Cretaceous, about 1m): badger-like stocky furry mammal attacking a small beaked dinosaur.
+Draw: Repenomamus (Cretaceous, about 1m): badger-like stocky furry mammal attacking a small beaked dinosaur.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**벨제부포** · `d_beelzebufo`
+**214. 벨제부포** → 저장 이름 `d_beelzebufo.png`
 ```
-Beelzebufo (Cretaceous, about 40cm): giant round horned frog with enormous wide mouth and bony head, swampy ground.
+Draw: Beelzebufo (Cretaceous, about 40cm): giant round horned frog with enormous wide mouth and bony head, swampy ground.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 
-**사나제** · `d_sanajeh`
+**215. 사나제** → 저장 이름 `d_sanajeh.png`
 ```
-Sanajeh (Cretaceous, about 3.5m): large snake coiled around a sauropod nest beside a hatching baby dinosaur.
+Draw: Sanajeh (Cretaceous, about 3.5m): large snake coiled around a sauropod nest beside a hatching baby dinosaur.
+Rim light and highlights: deep ruby red and aurora violet.
+Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.
 ```
 

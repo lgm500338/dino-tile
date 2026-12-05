@@ -21,34 +21,34 @@ for (const e of eras) {
 }
 fs.writeFileSync('docs/dino-collection.md', md);
 
-const STYLE = `You are illustrating a set of collectible creature cards for a premium mobile puzzle game called "Dino Cards". Every image in this chat must share the exact same art style:
-
-- Subject: ONE prehistoric creature, full body, three-quarter view, centered, filling about 80% of a square 1:1 canvas, with a little empty space around it.
-- Background: fully TRANSPARENT (PNG). No ground, no scenery, no text, no frame, no border, no card. The game adds its own card background and hologram foil.
-- Look: semi-realistic stylized digital painting, scientifically plausible anatomy, calm and mysterious mood, never cartoonish or cute, never scary or gory.
-- Light: soft warm key light from upper left plus a thin glowing rim light along the outline so the silhouette stays crisp on a dark card.
-- Surface: rich, deep, saturated colors (not pastel). Skin, scales and feathers have a subtle polished gemstone sheen, like amber or a jewel catching light.
-- If my line mentions scenery (desert, forest, sea, river, sky, night), do NOT draw the scenery: keep the background transparent and use it only as a hint for mood and lighting. Small props that touch the creature are fine (a fish in its mouth, eggs under it, a splash at its feet).
-- Must read clearly even at small icon size: strong simple silhouette, clear head shape, high contrast.
-- Consistency: same rendering, line quality, lighting direction and level of detail for every creature.
-
-I will send one creature at a time. Reply with just the image.`;
-
-const ERA_STYLE: Record<string,string> = {
-  triassic: 'Era accent (Triassic): warm amber gold and rose gold tones in the rim light and highlights.',
-  jurassic: 'Era accent (Jurassic): emerald green and pearly cyan tones in the rim light and highlights.',
-  cretaceous: 'Era accent (Cretaceous): deep ruby red and aurora violet tones in the rim light and highlights.',
+// 무료 ChatGPT용: 한 번에 그림 1장. 모든 문구에 스타일이 들어 있어 어느 채팅에서든 그대로 붙여넣으면 된다.
+const SHORT_STYLE = `Square 1:1 image, fully TRANSPARENT background (PNG): no scenery, no ground, no text, no frame. One prehistoric creature, full body, three-quarter view, centered, filling about 80% of the canvas. Semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing rim light along the outline. Strong simple silhouette that reads clearly at small icon size. If scenery is mentioned above, do not draw it; only small props touching the creature are allowed.`;
+const ERA_RIM: Record<string,string> = {
+  triassic: 'Rim light and highlights: warm amber gold and rose gold.',
+  jurassic: 'Rim light and highlights: emerald green and pearly cyan.',
+  cretaceous: 'Rim light and highlights: deep ruby red and aurora violet.',
 };
-let p = `# GPT 그림 요청 문구 (공룡카드 ${DINO_ENTRIES.length}종)\n\n`;
-p += `## 쓰는 방법\n\n1. ChatGPT에서 새 채팅을 열고 아래 **① 공통 스타일**을 먼저 붙여넣어요.\n2. 그다음 **③ 생물별 문구**를 한 줄씩 붙여넣고 그림을 받아요. 한 채팅에서 계속 이어서 그려야 그림체가 맞아요.\n3. 시대가 바뀔 때는 **② 시대 색**의 해당 줄을 한 번 보내 주세요.\n4. 그림은 배경이 투명한 PNG 정사각형으로 받아요. 카드 바탕(매트한 어두운 배경)과 홀로그램 박은 게임 코드에서 따로 입혀서, 작은 타일에서도 공룡이 또렷하게 보이게 할 거예요.\n5. 받은 파일 이름은 문구 앞의 id 그대로(예: \`d_tyrannosaurus.png\`) 저장해 주세요. 그러면 제가 바로 게임에 연결할 수 있어요.\n6. 30~40장쯤 그리면 그림체가 조금씩 흐트러질 수 있어요. 그럴 땐 새 채팅을 열고 ①부터 다시 붙여넣으세요. 처음 마음에 든 그림 한 장을 같이 올리며 "이 그림과 같은 스타일로"라고 덧붙이면 더 잘 맞아요.\n\n`;
-p += `## ① 공통 스타일 (채팅 처음에 한 번)\n\n\`\`\`\n${STYLE}\n\`\`\`\n\n## ② 시대 색 (시대가 바뀔 때 한 번)\n\n`;
-for (const e of eras) p += `**${ERA_KO[e]}**\n\`\`\`\n${ERA_STYLE[e]}\n\`\`\`\n\n`;
-p += `## ③ 생물별 문구\n\n`;
-for (const e of eras) {
-  p += `### ${ERA_KO[e]} (${DINO_ENTRIES.filter(d=>d.era===e).length}종)\n\n`;
-  for (const d of DINO_ENTRIES.filter(x=>x.era===e)) {
-    p += `**${d.nameKo}** · \`${d.id}\`\n\`\`\`\n${d.scientificName} (${ERA_EN[e]}${(()=>{const m=d.size.match(/[0-9.]+(~[0-9.]+)?(m|cm)/);return m?', about '+m[0].replace('~','-'):''})()}): ${d.look}.\n\`\`\`\n\n`;
-  }
+const sizeOf = (d: typeof DINO_ENTRIES[number]) => { const m = d.size.match(/[0-9.]+(~[0-9.]+)?(m|cm)/); return m ? ', about ' + m[0].replace('~','-') : ''; };
+const block = (d: typeof DINO_ENTRIES[number], n: number) =>
+  `**${n}. ${d.nameKo}** → 저장 이름 \`${d.id}.png\`\n\`\`\`\nDraw: ${d.scientificName} (${ERA_EN[d.era]}${sizeOf(d)}): ${d.look}.\n${ERA_RIM[d.era]}\n${SHORT_STYLE}\n\`\`\`\n\n`;
+const TEST = ['d_tyrannosaurus','d_triceratops','d_stegosaurus','d_coelophysis','d_quetzalcoatlus','d_mosasaurus'];
+const rest = DINO_ENTRIES.filter(d => !TEST.includes(d.id));
+const PER_DAY = 5;
+let p = `# GPT 그림 요청 문구 (공룡카드 ${DINO_ENTRIES.length}종 · 무료 ChatGPT용)\n\n`;
+p += `## 쓰는 방법\n\n`;
+p += `1. 회색 상자 하나 = 그림 1장이에요. 상자 하나를 통째로 복사해서 ChatGPT에 붙여넣으면 끝이에요.\n`;
+p += `2. 상자마다 스타일 설명이 다 들어 있어서, 새 채팅에서 해도 되고 날짜가 달라져도 그림체가 맞아요.\n`;
+p += `3. 무료 버전은 하루에 그릴 수 있는 장수가 정해져 있어서, 하루 ${PER_DAY}장씩 나눠 뒀어요. 한도에 걸리면 거기서 멈추고 다음 날 이어서 하면 돼요.\n`;
+p += `4. 받은 그림은 상자 위에 적힌 저장 이름 그대로 저장해 주세요 (예: \`d_tyrannosaurus.png\`).\n`;
+p += `5. 배경이 투명하게 안 나오면 같은 채팅에 \`Make the background transparent\` 라고 한 줄 보내 주세요.\n`;
+p += `6. 그림체가 처음과 달라 보이면, 처음에 마음에 든 그림을 같이 올리고 \`Same style as this image\` 라고 덧붙이면 잘 맞아요.\n\n`;
+p += `## 먼저 시험 그림 6장\n\n시대와 모양이 다른 6종으로 그림체부터 확인해요. 마음에 들면 1일차부터 시작하세요.\n\n`;
+TEST.forEach((id, k) => { p += block(DINO_ENTRIES.find(d => d.id === id)!, k + 1); });
+let n = TEST.length;
+for (let day = 0; day * PER_DAY < rest.length; day++) {
+  const batch = rest.slice(day * PER_DAY, (day + 1) * PER_DAY);
+  p += `## ${day + 1}일차 · ${ERA_KO[batch[0].era]}${batch[batch.length-1].era !== batch[0].era ? '~' + ERA_KO[batch[batch.length-1].era] : ''} (${n + 1}~${n + batch.length}번)\n\n`;
+  for (const d of batch) p += block(d, ++n);
 }
 fs.writeFileSync('docs/gpt-image-prompts.md', p);
 console.log(DINO_ENTRIES.length, eras.map(e=>DINO_ENTRIES.filter(d=>d.era===e).length));
