@@ -24,24 +24,69 @@ fs.writeFileSync('docs/dino-collection.md', md);
 // 무료 ChatGPT용: 한 번에 2x2 시트(4종). 모든 문구에 스타일이 들어 있어 어느 채팅에서든 그대로 붙여넣으면 된다.
 // 받은 시트는 scripts/split-sheet.mjs 로 4장으로 잘라 배경을 지운다.
 type D = typeof DINO_ENTRIES[number];
-const RIM: Record<string,string> = {
-  triassic: 'amber gold and rose gold rim light',
-  jurassic: 'emerald green and pearly cyan rim light',
-  cretaceous: 'deep ruby red and aurora violet rim light',
-};
+// 시대 색은 카드 테두리에만 쓴다. 동물 몸 색은 종마다 다르게 준다 (같은 시트에 비슷한 색이 겹치지 않게).
+const LAND = [
+  'deep olive green with a cream belly and dark brown bands',
+  'slate blue-grey with a pale throat and fine white speckles',
+  'charcoal black with bright yellow stripes',
+  'sandy tan with rust-brown spots',
+  'teal with a turquoise stripe down the back',
+  'chestnut brown with a white underside and a dark eye mask',
+  'forest green with an orange throat patch',
+  'ash grey with crimson head markings',
+  'dusky purple-brown with a pale lavender belly',
+  'ochre yellow with black tiger stripes',
+  'moss green with brown mottling',
+  'midnight navy with silver-blue speckles',
+  'ivory white with grey-brown saddle markings',
+  'steel blue with black bands',
+  'jade green with gold freckles',
+  'brick brown with a sky-blue face',
+  'dark bronze with an iridescent green sheen',
+  'pale sage with dark green stripes',
+  'warm grey with a peach underside',
+  'indigo with white spots',
+  'honey brown with dark chevrons',
+  'deep emerald with black rosettes',
+  'smoky grey-blue with an orange crest or head',
+  'copper red with a cream belly',
+];
+const SEA = [
+  'deep navy back with a white belly',
+  'slate grey with faint darker stripes and a pale belly',
+  'blue-black with silver flanks',
+  'dark teal with a light speckled belly',
+  'graphite grey with a white underside and pale spots',
+  'steel blue with a cream belly',
+];
+const HAS_COLOR = /\b(red|reddish|black|white|grey|gray|ginger|brown|iridescent|darker back)\b/i;
+let li = 0, si = 0;
+const colorOf = (d: D) => HAS_COLOR.test(d.look) ? '' : ` Coloring: ${d.group === 'M' ? SEA[si++ % SEA.length] : LAND[li++ % LAND.length]}.`;
 const sizeOf = (d: D) => { const m = d.size.match(/[0-9.]+(~[0-9.]+)?(m|cm)/); return m ? ', about ' + m[0].replace('~','-') : ''; };
 const POS = ['Top-left', 'Top-right', 'Bottom-left', 'Bottom-right'];
-const SHEET_STYLE = `Make ONE square image split into a 2x2 grid of four equal square cells, separated by wide empty gutters. Each cell shows exactly ONE prehistoric creature, full body, three-quarter view, centered in its cell, filling about 75% of the cell, never touching the cell edges or another creature. Background of the whole image: plain flat pure WHITE, no scenery, no ground, no shadows, no text, no labels, no numbers, no frames, no borders. Same art style in all four cells: semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated colors (not pastel), subtle polished gemstone sheen on skin and feathers, soft warm light from upper left, thin glowing colored rim light along each outline. Strong simple silhouettes that read clearly at small icon size. Ignore any scenery words; only small props touching a creature are allowed.`;
+const SHEET_STYLE = `Make ONE square image split into a 2x2 grid of four equal square cells, separated by wide empty gutters. Each cell shows exactly ONE prehistoric creature, full body, three-quarter view, centered in its cell, filling about 75% of the cell, never touching the cell edges or another creature. Background of the whole image: plain flat pure WHITE, no scenery, no ground, no shadows, no text, no labels, no numbers, no frames, no borders. Same art style in all four cells: semi-realistic stylized digital painting, scientifically plausible, calm and mysterious mood, not cartoonish, not gory. Rich deep saturated natural colors (not pastel), subtle glossy sheen, soft neutral daylight from upper left, thin soft white rim light along each outline. IMPORTANT: the four creatures must look clearly different from each other: follow each one's own coloring, body shape, head shape, posture and size exactly as written; do not give them a shared color scheme. Strong simple silhouettes that read clearly at small icon size. Ignore any scenery words; only small props touching a creature are allowed.`;
 const sheet = (ds: D[], n: number) => {
   let t = `**시트 ${String(n).padStart(2,'0')}** · ${ds.map(d => d.nameKo).join(', ')}\n저장 이름 \`sheet-${String(n).padStart(2,'0')}.png\`\n\`\`\`\n${SHEET_STYLE}\n\n`;
-  ds.forEach((d, i) => { t += `${POS[i]}: ${d.scientificName} (${ERA_EN[d.era]}${sizeOf(d)}): ${d.look}. Use ${RIM[d.era]}.\n`; });
+  ds.forEach((d, i) => { t += `${POS[i]}: ${d.scientificName} (${d.groupKo === '익룡' ? 'pterosaur' : d.group === 'M' ? 'marine reptile' : 'prehistoric animal'}, ${ERA_EN[d.era]}${sizeOf(d)}): ${d.look}.${colorOf(d)}\n`; });
   if (ds.length < 4) t += `${POS.slice(ds.length).join(', ')}: leave empty (plain white).\n`;
   return t + `\`\`\`\n\n`;
 };
 const TEST = ['d_coelophysis','d_stegosaurus','d_tyrannosaurus','d_quetzalcoatlus'];
-const rest = DINO_ENTRIES.filter(d => !TEST.includes(d.id));
+// 시트마다 몸 모양이 다른 무리를 섞는다 (같은 시대 안에서, 남은 수가 많은 무리부터 하나씩)
 const sheets: D[][] = [TEST.map(id => DINO_ENTRIES.find(d => d.id === id)!)];
-for (let i = 0; i < rest.length; i += 4) sheets.push(rest.slice(i, i + 4));
+for (const e of eras) {
+  const buckets = new Map<string, D[]>();
+  for (const d of DINO_ENTRIES) if (d.era === e && !TEST.includes(d.id)) (buckets.get(d.group) ?? buckets.set(d.group, []).get(d.group)!).push(d);
+  // 같은 무리 안에서도 비슷한 종이 붙지 않게 앞뒤로 번갈아 뽑는다
+  for (const [g, arr] of buckets) { const out: D[] = []; let i = 0, j = arr.length - 1; while (i <= j) { out.push(arr[i++]); if (i <= j) out.push(arr[j--]); } buckets.set(g, out); }
+  while ([...buckets.values()].some(a => a.length)) {
+    const order = [...buckets.entries()].filter(([, a]) => a.length).sort((x, y) => y[1].length - x[1].length);
+    const pick: D[] = [];
+    for (const [, a] of order) { if (pick.length < 4) pick.push(a.shift()!); }
+    while (pick.length < 4) { const a = [...buckets.values()].filter(a => a.length).sort((x, y) => y.length - x.length)[0]; if (!a) break; pick.push(a.shift()!); }
+    sheets.push(pick);
+  }
+}
 let p = `# GPT 그림 요청 문구 (공룡카드 ${DINO_ENTRIES.length}종 · 2x2 시트 ${sheets.length}장)\n\n`;
 p += `## 쓰는 방법\n\n`;
 p += `1. 회색 상자 하나 = 그림 1장(공룡 4마리, 2x2)이에요. 상자를 통째로 복사해서 ChatGPT에 붙여넣으면 돼요.\n`;
@@ -49,7 +94,8 @@ p += `2. 상자마다 스타일 설명이 다 들어 있어서, 새 채팅에서
 p += `3. 배경은 일부러 **흰색**으로 받아요. 칸마다 투명 배경은 잘 안 나와서, 흰 배경을 제가 지우는 게 더 깔끔해요.\n`;
 p += `4. 받은 그림은 상자 위의 이름(예: \`sheet-01.png\`)으로 저장해서 이 스레드에 올려 주세요. 제가 4장으로 잘라서 게임에 넣을게요.\n`;
 p += `5. 공룡이 서로 붙어 있거나, 글자·테두리가 들어가거나, 칸이 4개가 아니면 같은 채팅에 \`Redo: 4 separate creatures, wide white gutters, no text\` 라고 보내 주세요.\n`;
-p += `6. 무료 버전은 하루에 그릴 수 있는 장수가 정해져 있어요. 한도에 걸리면 다음 날 그다음 시트부터 이어서 하면 돼요.\n\n`;
+p += `6. 네 마리 색이 다 비슷하게 나오면 같은 채팅에 \`Redo: give each creature exactly the coloring written for it\` 라고 보내 주세요.\n`;
+p += `7. 무료 버전은 하루에 그릴 수 있는 장수가 정해져 있어요. 한도에 걸리면 다음 날 그다음 시트부터 이어서 하면 돼요.\n\n`;
 p += `## 먼저 시험 시트 1장\n\n트라이아스기·쥐라기·백악기·익룡이 하나씩 섞여 있어요. 그림체가 마음에 들면 시트 02부터 차례로 하세요.\n\n`;
 sheets.forEach((ds, k) => {
   if (k === 1) p += `## 본 시트\n\n`;
