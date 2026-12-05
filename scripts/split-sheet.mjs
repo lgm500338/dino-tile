@@ -42,7 +42,7 @@ for (let p0 = 0; p0 < N; p0++) {
   comps.push({ n, cx: sx / n, cy: sy / n, x0, y0, x1, y1 });
 }
 const cellOf = (c) => (c.cy >= H / 2 ? 2 : 0) + (c.cx >= W / 2 ? 1 : 0);
-const big = comps.map((c, i) => ({ ...c, i })).filter((c) => c.n > N * 0.0015);
+const big = comps.map((c, i) => ({ ...c, i })).filter((c) => c.n > N * 0.0015 && c.n / ((c.x1 - c.x0 + 1) * (c.y1 - c.y0 + 1)) > 0.03); // 칸 구분선(가늘고 긴 선)은 버린다
 
 for (let q = 0; q < 4; q++) {
   const id = ids[q]; if (!id || skip.has(q + 1)) continue;
