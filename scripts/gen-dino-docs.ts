@@ -72,21 +72,32 @@ const sheet = (ds: D[], n: number) => {
   return t + `\`\`\`\n\n`;
 };
 const TEST = ['d_coelophysis','d_stegosaurus','d_tyrannosaurus','d_quetzalcoatlus'];
-// 시트마다 몸 모양이 다른 무리를 섞는다 (같은 시대 안에서, 남은 수가 많은 무리부터 하나씩)
-const sheets: D[][] = [TEST.map(id => DINO_ENTRIES.find(d => d.id === id)!)];
-for (const e of eras) {
+// 유명한 종부터 먼저 그린다 (무료 ChatGPT는 하루 3장 = 12종)
+const FAMOUS = ['d_velociraptor','d_triceratops','d_brachiosaurus','d_spinosaurus','d_ankylosaurus','d_parasaurolophus','d_pteranodon','d_mosasaurus',
+  'd_allosaurus','d_diplodocus','d_archaeopteryx','d_dilophosaurus','d_pachycephalosaurus','d_iguanodon','d_plesiosaurus','d_ichthyosaurus',
+  'd_brontosaurus','d_carnotaurus','d_giganotosaurus','d_therizinosaurus','d_argentinosaurus','d_deinonychus','d_oviraptor','d_gallimimus',
+  'd_protoceratops','d_styracosaurus','d_compsognathus','d_maiasaura','d_elasmosaurus','d_rhamphorhynchus','d_plateosaurus','d_baryonyx',
+  'd_microraptor','d_kentrosaurus','d_liopleurodon','d_koreaceratops'];
+// 시트마다 몸 모양이 다른 무리를 섞는다 (남은 수가 많은 무리부터 하나씩)
+const mix = (list: D[]): D[][] => {
   const buckets = new Map<string, D[]>();
-  for (const d of DINO_ENTRIES) if (d.era === e && !TEST.includes(d.id)) (buckets.get(d.group) ?? buckets.set(d.group, []).get(d.group)!).push(d);
+  for (const d of list) (buckets.get(d.group) ?? buckets.set(d.group, []).get(d.group)!).push(d);
   // 같은 무리 안에서도 비슷한 종이 붙지 않게 앞뒤로 번갈아 뽑는다
   for (const [g, arr] of buckets) { const out: D[] = []; let i = 0, j = arr.length - 1; while (i <= j) { out.push(arr[i++]); if (i <= j) out.push(arr[j--]); } buckets.set(g, out); }
+  const res: D[][] = [];
   while ([...buckets.values()].some(a => a.length)) {
     const order = [...buckets.entries()].filter(([, a]) => a.length).sort((x, y) => y[1].length - x[1].length);
     const pick: D[] = [];
     for (const [, a] of order) { if (pick.length < 4) pick.push(a.shift()!); }
     while (pick.length < 4) { const a = [...buckets.values()].filter(a => a.length).sort((x, y) => y.length - x.length)[0]; if (!a) break; pick.push(a.shift()!); }
-    sheets.push(pick);
+    res.push(pick);
   }
-}
+  return res;
+};
+const byId = (id: string) => DINO_ENTRIES.find(d => d.id === id)!;
+const sheets: D[][] = [TEST.map(byId), ...mix(FAMOUS.map(byId))];
+for (const e of eras) sheets.push(...mix(DINO_ENTRIES.filter(d => d.era === e && !TEST.includes(d.id) && !FAMOUS.includes(d.id))));
+const PER_DAY = 3;
 let p = `# GPT 그림 요청 문구 (공룡카드 ${DINO_ENTRIES.length}종 · 2x2 시트 ${sheets.length}장)\n\n`;
 p += `## 쓰는 방법\n\n`;
 p += `1. 회색 상자 하나 = 그림 1장(공룡 4마리, 2x2)이에요. 상자를 통째로 복사해서 ChatGPT에 붙여넣으면 돼요.\n`;
@@ -95,10 +106,13 @@ p += `3. 배경은 일부러 **흰색**으로 받아요. 칸마다 투명 배경
 p += `4. 받은 그림은 상자 위의 이름(예: \`sheet-01.png\`)으로 저장해서 이 스레드에 올려 주세요. 제가 4장으로 잘라서 게임에 넣을게요.\n`;
 p += `5. 공룡이 서로 붙어 있거나, 글자·테두리가 들어가거나, 칸이 4개가 아니면 같은 채팅에 \`Redo: 4 separate creatures, wide white gutters, no text\` 라고 보내 주세요.\n`;
 p += `6. 네 마리 색이 다 비슷하게 나오면 같은 채팅에 \`Redo: give each creature exactly the coloring written for it\` 라고 보내 주세요.\n`;
-p += `7. 무료 버전은 하루에 그릴 수 있는 장수가 정해져 있어요. 한도에 걸리면 다음 날 그다음 시트부터 이어서 하면 돼요.\n\n`;
-p += `## 먼저 시험 시트 1장\n\n트라이아스기·쥐라기·백악기·익룡이 하나씩 섞여 있어요. 그림체가 마음에 들면 시트 02부터 차례로 하세요.\n\n`;
+p += `7. 무료 버전은 하루에 그릴 수 있는 장수가 정해져 있어요. 하루 3장(12종)씩 나눠 뒀어요. 유명한 공룡부터 그리게 순서를 잡았어요.\n\n`;
+p += `## 먼저 시험 시트 1장\n\n트라이아스기·쥐라기·백악기·익룡이 하나씩 섞여 있어요. 이미 그려서 확인했으니, 1일차(시트 02)부터 하면 돼요.\n\n`;
 sheets.forEach((ds, k) => {
-  if (k === 1) p += `## 본 시트\n\n`;
+  if (k >= 1 && (k - 1) % PER_DAY === 0) {
+    const day = (k - 1) / PER_DAY + 1;
+    p += `## ${day}일차 (시트 ${String(k + 1).padStart(2,'0')}~${String(Math.min(k + PER_DAY, sheets.length)).padStart(2,'0')})${k <= FAMOUS.length / 4 ? ' · 유명한 공룡 먼저' : ''}\n\n`;
+  }
   p += sheet(ds, k + 1);
 });
 fs.writeFileSync('docs/gpt-image-prompts.md', p);
