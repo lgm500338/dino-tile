@@ -22,3 +22,22 @@
 @keyframes dino-mote { 0% { transform: translateY(0); opacity: 0 } 20% { opacity: 0.9 } 100% { transform: translateY(-120px); opacity: 0 } }
 .dino-mist { animation: dino-mist 18s ease-in-out infinite; }
 .dino-mote { animation: dino-mote 11s linear infinite; }
+
+@keyframes dino-graze { 0%, 100% { transform: translateX(0) scaleX(var(--flip, 1)) rotate(0deg) } 25% { transform: translateX(6px) scaleX(var(--flip, 1)) rotate(-1.5deg) } 50% { transform: translateX(14px) scaleX(var(--flip, 1)) rotate(0deg) } 75% { transform: translateX(7px) scaleX(var(--flip, 1)) rotate(1.5deg) } }
+.dino-graze { transform-origin: 50% 95%; animation: dino-graze 18s ease-in-out infinite; }
+@keyframes dino-drift { 0%, 100% { transform: translateX(-2%) } 50% { transform: translateX(2%) } }
+.dino-drift { animation: dino-drift 30s ease-in-out infinite; }
+.dino-drift-slow { animation: dino-drift 50s ease-in-out infinite reverse; }
+@keyframes dino-fly { 0% { transform: translateX(-60px) translateY(0) } 50% { transform: translateX(50vw) translateY(-14px) } 100% { transform: translateX(calc(100vw + 60px)) translateY(4px) } }
+.dino-fly { animation: dino-fly 46s linear infinite; }
+@keyframes dino-flap { 0%, 100% { transform: scaleY(1) } 50% { transform: scaleY(0.35) } }
+.dino-flap { transform-origin: 50% 60%; animation: dino-flap 1.3s ease-in-out infinite; }
+@keyframes dino-smoke { 0% { transform: translate(0, 0) scale(0.6); opacity: 0 } 15% { opacity: 0.9 } 100% { transform: translate(18px, -90px) scale(2.6); opacity: 0 } }
+.dino-smoke { animation: dino-smoke 10s ease-out infinite; }
+@keyframes dino-lava { 0%, 100% { opacity: 0.6; transform: scale(1) } 50% { opacity: 1; transform: scale(1.25) } }
+.dino-lava { animation: dino-lava 4s ease-in-out infinite; }
+@keyframes dino-pan { 0%, 100% { transform: scale(1.02) translate(0, 0) } 50% { transform: scale(1.08) translate(-2%, -1%) } }
+.dino-pan { animation: dino-pan 60s ease-in-out infinite; }
+@keyframes dino-fade-in { from { opacity: 0 } to { opacity: 1 } }
+.dino-fade-in { animation: dino-pan 60s ease-in-out infinite, dino-fade-in 1.2s ease-out; }
+@media (prefers-reduced-motion: reduce) { .dino-graze, .dino-drift, .dino-drift-slow, .dino-fly, .dino-flap, .dino-smoke, .dino-pan, .dino-mist, .dino-mote { animation: none } }
