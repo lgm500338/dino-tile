@@ -7,7 +7,8 @@ import path from 'node:path';
 
 const args = process.argv.slice(2);
 const pair = args.includes('--pair');
-const [era, ...files] = args.filter((a) => a !== '--pair');
+const dewm = args.includes('--dewm');
+const [era, ...files] = args.filter((a) => !a.startsWith('--'));
 if (!['triassic', 'jurassic', 'cretaceous'].includes(era) || !files.length) {
   console.error('usage: node scripts/add-bg.mjs <triassic|jurassic|cretaceous> [--pair] <file...>');
   process.exit(1);
@@ -40,7 +41,20 @@ const save = async (buf) => {
   console.log(out, Math.round(fs.statSync(out).size / 1024) + 'KB');
 };
 
-for (const f of files) {
+// --dewm: Gemini 별 표시(오른쪽 아래 모서리에서 약 120px 안쪽)를 주변을 흐리게 펴 발라 지운다
+async function removeMark(file) {
+  const img = sharp(file).rotate();
+  const { width: W, height: H } = await img.metadata();
+  const cx = W - 120, cy = H - 120, R = 36, P = 90;
+  const patch = await sharp(file).extract({ left: cx - P, top: cy - P, width: P * 2, height: P * 2 }).blur(18)
+    .extract({ left: P - R, top: P - R, width: R * 2, height: R * 2 }).toBuffer();
+  const mask = Buffer.from(`<svg width="${R * 2}" height="${R * 2}"><defs><radialGradient id="g"><stop offset="60%" stop-color="#fff"/><stop offset="100%" stop-color="#fff" stop-opacity="0"/></radialGradient></defs><circle cx="${R}" cy="${R}" r="${R}" fill="url(#g)"/></svg>`);
+  const soft = await sharp(patch).ensureAlpha().composite([{ input: mask, blend: 'dest-in' }]).png().toBuffer();
+  return sharp(file).composite([{ input: soft, left: cx - R, top: cy - R }]).png().toBuffer();
+}
+
+for (const f0 of files) {
+  const f = dewm ? await removeMark(f0) : f0;
   if (!pair) { await save(await trimWhite(await sharp(f).rotate().toBuffer())); continue; }
   const { W, H, l, r } = await findGap(f);
   await save(await trimWhite(await sharp(f).extract({ left: 0, top: 0, width: l, height: H }).toBuffer()));
