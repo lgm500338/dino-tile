@@ -1,13 +1,15 @@
-import React from 'react';
+import React, { useState } from 'react';
+import { LANGUAGES } from '../i18n/languages';
+
+// 지금 화면 문구가 번역된 언어만 보여 준다 (나머지는 번역이 끝나면 여기에 나타난다)
+const UI_LANGUAGES = LANGUAGES.filter(l => l.code === 'ko' || l.code === 'en') as unknown as { code: AppLanguage; name: string }[];
 import {
   Volume2,
   VolumeX,
   Mic,
   MicOff,
-  Info,
-  ChevronLeft,
+  ChevronDown,
   Settings,
-  Type,
   Trophy,
   CalendarCheck,
   Globe,
@@ -32,6 +34,7 @@ interface GameHUDProps {
   onToggleVoice: () => void;
   onToggleTileText: () => void;
   onToggleLanguage: () => void;
+  onSelectLanguage: (lang: AppLanguage) => void;
   onOpenLevels: () => void;
   onOpenBriefing: () => void;
   onOpenSettings: () => void;
@@ -55,6 +58,7 @@ export const GameHUD: React.FC<GameHUDProps> = ({
   onToggleVoice,
   onToggleTileText,
   onToggleLanguage,
+  onSelectLanguage,
   onOpenLevels,
   onOpenBriefing,
   onOpenSettings,
@@ -62,25 +66,18 @@ export const GameHUD: React.FC<GameHUDProps> = ({
   onOpenAttendance,
 }) => {
   const t = TRANSLATIONS[language];
+  const [langOpen, setLangOpen] = useState(false);
   const progressPercent = Math.max(
     0,
     Math.min(100, Math.round(((totalTiles - remainingTiles) / Math.max(totalTiles, 1)) * 100))
   );
 
   return (
-    <header className="w-full max-w-[430px] px-2 pt-1.5 pb-0.5 flex flex-col gap-1 z-20 select-none shrink-0 pointer-events-none">
+    <header className={`relative w-full max-w-[430px] px-2 pt-1.5 pb-0.5 flex flex-col gap-1 select-none shrink-0 pointer-events-none ${langOpen ? 'z-[60]' : 'z-20'}`}>
       {/* Row 1: Left (Back, Settings), Center (Level Title), Right (Coins, Shop, Icons) - Exact layout of image.png */}
       <div className="flex items-center justify-between gap-1 w-full pointer-events-auto">
         {/* Left: Back & Settings (Matching image.png) */}
         <div className="flex items-center gap-[3px] shrink-0">
-          <button
-            type="button"
-            onClick={onOpenLevels}
-            className="w-8 h-8 rounded-xl bg-slate-900/90 border border-slate-700/80 hover:bg-slate-800 text-white flex items-center justify-center transition-colors cursor-pointer shadow-sm"
-            title={language === 'ko' ? '스테이지 선택' : 'Select Stage'}
-          >
-            <ChevronLeft className="w-5 h-5" />
-          </button>
 
           <button
             type="button"
@@ -95,9 +92,9 @@ export const GameHUD: React.FC<GameHUDProps> = ({
         {/* Center: Level Title (Matching image.png '레벨 63') */}
         <button
           type="button"
-          onClick={onOpenBriefing}
+          onClick={onOpenLevels}
           className="flex items-center gap-1 px-2 py-1 min-w-0 shrink rounded-xl bg-slate-900/90 border border-amber-400/40 text-white hover:text-amber-300 transition-colors cursor-pointer shadow-sm"
-          title={language === 'ko' ? '천체 브리핑 보기' : 'View Celestial Briefing'}
+          title={language === 'ko' ? '단계 고르기' : 'Choose stage'}
         >
           <span className="text-sm font-black whitespace-nowrap truncate text-amber-300 tracking-tight">
             <span className="hidden min-[400px]:inline">{t.levelText(levelNumber)}</span>
@@ -111,7 +108,7 @@ export const GameHUD: React.FC<GameHUDProps> = ({
               {language === 'ko' ? '다시하기' : 'Replay'}
             </span>
           )}
-          <Info className="w-3 h-3 text-cyan-400 shrink-0 hidden min-[400px]:block" />
+          <ChevronDown className="w-3.5 h-3.5 text-amber-300 shrink-0" />
         </button>
 
         {/* Right: Golden Coin Counter, Shop, & Compact Utilities (Matching image.png) */}
@@ -144,19 +141,36 @@ export const GameHUD: React.FC<GameHUDProps> = ({
             </button>
           )}
 
-          {/* Quick Tile Label Toggle: [Type] */}
-          <button
-            type="button"
-            onClick={onToggleTileText}
-            className={`w-8 h-8 rounded-xl border flex items-center justify-center transition-colors cursor-pointer shadow-sm ${
-              showTileText
-                ? 'bg-amber-400/25 border-amber-400/70 text-amber-300'
-                : 'bg-slate-900/90 border-slate-700/80 hover:bg-slate-800 text-slate-400'
-            }`}
-            title={language === 'ko' ? (showTileText ? '타일 이름 숨기기' : '타일 이름 표시하기') : (showTileText ? 'Hide Tile Labels' : 'Show Tile Labels')}
-          >
-            <Type className="w-4 h-4" />
-          </button>
+          {/* 언어 고르기 */}
+          <div className="relative">
+            <button
+              type="button"
+              onClick={() => setLangOpen(o => !o)}
+              className="h-8 px-2 rounded-xl bg-slate-900/90 border border-slate-700/80 hover:bg-slate-800 text-slate-200 flex items-center gap-1 transition-colors cursor-pointer shadow-sm"
+              title={language === 'ko' ? '언어' : 'Language'}
+            >
+              <Globe className="w-3.5 h-3.5 text-cyan-300" />
+              <span className="text-[11px] font-black">{language.toUpperCase()}</span>
+            </button>
+            {langOpen && (
+              <>
+                <div className="fixed inset-0 z-40" onClick={() => setLangOpen(false)} />
+                <div className="absolute right-0 top-9 z-50 w-40 rounded-2xl bg-slate-900/95 border border-slate-700 shadow-2xl p-1.5 flex flex-col gap-0.5">
+                  {UI_LANGUAGES.map(l => (
+                    <button
+                      key={l.code}
+                      type="button"
+                      onClick={() => { onSelectLanguage(l.code); setLangOpen(false); }}
+                      className={`w-full text-left px-3 py-2 rounded-xl text-sm font-bold flex items-center justify-between cursor-pointer ${l.code === language ? 'bg-amber-400/20 text-amber-200' : 'text-slate-200 hover:bg-slate-800'}`}
+                    >
+                      <span>{l.name}</span>
+                      {l.code === language && <span>✓</span>}
+                    </button>
+                  ))}
+                </div>
+              </>
+            )}
+          </div>
 
           {/* Sound Toggle */}
           <button

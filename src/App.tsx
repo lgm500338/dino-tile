@@ -130,6 +130,11 @@ export default function App() {
     });
   }, []);
 
+  const handleSelectLanguage = useCallback((next: AppLanguage) => {
+    setLanguage(next);
+    localStorage.setItem('jelly_app_language', next);
+  }, []);
+
   // Combo & Audio
   const [combo, setCombo] = useState<number>(0);
   const comboTimerRef = useRef<NodeJS.Timeout | null>(null);
@@ -778,6 +783,7 @@ export default function App() {
           onToggleVoice={handleToggleVoice}
           onToggleTileText={handleToggleTileText}
           onToggleLanguage={handleToggleLanguage}
+          onSelectLanguage={handleSelectLanguage}
           onOpenLevels={() => setShowLevelModal(true)}
           onOpenBriefing={() => setShowBriefingModal(true)}
           onOpenSettings={() => setShowSettingsModal(true)}
@@ -976,6 +982,7 @@ export default function App() {
           highestUnlockedLevel={highestUnlockedLevel}
           language={language}
           onSelectLevel={lvl => initLevel(lvl)}
+          onOpenBriefing={() => { setShowLevelModal(false); setShowBriefingModal(true); }}
           onClose={() => setShowLevelModal(false)}
         />
       )}

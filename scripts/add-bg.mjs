@@ -38,6 +38,8 @@ const save = async (buf) => {
   n += 1;
   const out = path.join(dir, `bg_${era}_${String(n).padStart(3, '0')}.webp`);
   await sharp(buf).resize(1080, 1920, { fit: 'cover', position: 'centre' }).webp({ quality: 74 }).toFile(out);
+  fs.mkdirSync(path.join(dir, 'thumbs'), { recursive: true });
+  await sharp(out).resize(144, 256).webp({ quality: 60 }).toFile(path.join(dir, 'thumbs', path.basename(out))); // 단계 고르기 화면용 작은 그림
   console.log(out, Math.round(fs.statSync(out).size / 1024) + 'KB');
 };
 

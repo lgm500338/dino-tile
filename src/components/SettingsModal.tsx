@@ -7,7 +7,6 @@ import {
   Mic,
   MicOff,
   Globe,
-  Type,
   RotateCcw,
   BookOpen,
   Settings as SettingsIcon,
@@ -139,14 +138,14 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
                     {isKo ? '게임 언어' : 'Language'}
                   </div>
                   <div className="text-[11px] text-slate-400">
-                    {isKo ? '한국어 / English 원터치 전환' : 'Toggle between Korean and English'}
+                    {isKo ? '게임 화면 위 🌐 버튼으로도 바꿔요' : 'Also from the 🌐 button at the top of the game'}
                   </div>
                 </div>
               </div>
               <button
                 type="button"
                 onClick={onToggleLanguage}
-                className="px-3 py-1.5 rounded-xl bg-indigo-600/30 hover:bg-indigo-600/40 border border-indigo-500/40 text-xs font-black text-indigo-200 transition-transform active:scale-95 cursor-pointer shadow-sm flex items-center gap-1.5"
+                className="shrink-0 whitespace-nowrap px-3 py-1.5 rounded-xl bg-indigo-600/30 hover:bg-indigo-600/40 border border-indigo-500/40 text-xs font-black text-indigo-200 transition-transform active:scale-95 cursor-pointer shadow-sm flex items-center gap-1.5"
               >
                 <span>{isKo ? '🇰🇷 한국어' : '🇺🇸 English'}</span>
                 <span className="text-[10px] text-indigo-400 font-normal">
@@ -155,47 +154,6 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
               </button>
             </div>
 
-            {/* Tile Labels (Text vs Pure Illustration) */}
-            <div className="flex items-center justify-between p-3 rounded-2xl bg-slate-950/60 border border-slate-800 hover:border-slate-700 transition-colors">
-              <div className="flex items-center gap-3">
-                <div className={`p-2 rounded-xl ${showTileText ? 'bg-amber-400/15 text-amber-300' : 'bg-slate-800 text-slate-400'}`}>
-                  <Type className="w-4 h-4" />
-                </div>
-                <div>
-                  <div className="text-sm font-bold text-white">
-                    {isKo ? '천체 이름 라벨 표시' : 'Show Tile Labels'}
-                  </div>
-                  <div className="text-[11px] text-slate-400">
-                    {showTileText
-                      ? isKo
-                        ? '모든 타일에 이름 표기 중'
-                        : 'Labels shown on all tiles'
-                      : isKo
-                      ? '일러스트 위주로 깔끔하게 보기'
-                      : 'Clean aesthetic (illustrations only)'}
-                  </div>
-                </div>
-              </div>
-              <button
-                type="button"
-                onClick={onToggleTileText}
-                className={`relative w-12 h-6.5 rounded-full transition-colors cursor-pointer p-0.5 ${
-                  showTileText ? 'bg-cyan-500' : 'bg-slate-800'
-                }`}
-              >
-                <motion.div
-                  animate={{ x: showTileText ? 22 : 0 }}
-                  transition={{ type: 'spring', stiffness: 500, damping: 30 }}
-                  className="w-5.5 h-5.5 rounded-full bg-white shadow-md flex items-center justify-center"
-                >
-                  {showTileText ? (
-                    <Check className="w-3 h-3 text-cyan-600 stroke-[3]" />
-                  ) : (
-                    <X className="w-3 h-3 text-slate-400 stroke-[3]" />
-                  )}
-                </motion.div>
-              </button>
-            </div>
           </div>
 
           {/* Group 3: Game Actions */}
@@ -264,7 +222,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
         <div className="mt-5 pt-3 border-t border-slate-800 flex items-center justify-between text-[11px] text-slate-500">
           <div className="flex items-center gap-1">
             <Sparkles className="w-3 h-3 text-cyan-400" />
-            <span>Space Odyssey 3-Match</span>
+            <span>{isKo ? '공룡카드' : 'Dino Cards'}</span>
           </div>
           <span className="font-mono text-slate-400">v1.2.0</span>
         </div>
