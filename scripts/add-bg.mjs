@@ -1,20 +1,48 @@
-// 배경 그림 넣기: node scripts/add-bg.mjs <triassic|jurassic|cretaceous> <파일...>
-// 세로 1080x1920 으로 가운데를 맞춰 자르고 webp 로 public/bgs/bg_<era>_<번호>.webp 에 저장한다.
+// 배경 그림 넣기: node scripts/add-bg.mjs <triassic|jurassic|cretaceous> [--pair] <파일...>
+// --pair: 한 장에 세로 그림 두 장이 나란히 있는 그림을 가운데 흰 줄에서 잘라 두 장으로 넣는다.
+// 세로 1080x1920 으로 맞춰 자르고 webp 로 public/bgs/bg_<era>_<번호>.webp 에 저장한다.
 import sharp from 'sharp';
 import fs from 'node:fs';
 import path from 'node:path';
 
-const [era, ...files] = process.argv.slice(2);
+const args = process.argv.slice(2);
+const pair = args.includes('--pair');
+const [era, ...files] = args.filter((a) => a !== '--pair');
 if (!['triassic', 'jurassic', 'cretaceous'].includes(era) || !files.length) {
-  console.error('usage: node scripts/add-bg.mjs <triassic|jurassic|cretaceous> <file...>');
+  console.error('usage: node scripts/add-bg.mjs <triassic|jurassic|cretaceous> [--pair] <file...>');
   process.exit(1);
 }
 const dir = path.resolve('public/bgs');
 fs.mkdirSync(dir, { recursive: true });
 let n = Math.max(0, ...fs.readdirSync(dir).filter((f) => f.startsWith(`bg_${era}_`)).map((f) => parseInt(f.split('_')[2], 10) || 0));
-for (const f of files) {
+
+// 흰 테두리 걷어내기 (실패하면 그대로)
+const trimWhite = async (buf) => { try { return await sharp(buf).trim({ background: '#ffffff', threshold: 40 }).toBuffer(); } catch { return buf; } };
+
+// 가운데 40~60% 에서 가장 밝은 세로줄(흰 틈)의 시작과 끝
+async function findGap(file) {
+  const { data, info } = await sharp(file).removeAlpha().greyscale().raw().toBuffer({ resolveWithObject: true });
+  const { width: W, height: H } = info;
+  const col = (x) => { let s = 0; for (let y = 0; y < H; y += 2) s += data[y * W + x]; return s / Math.ceil(H / 2); };
+  const xs = []; for (let x = Math.floor(W * 0.4); x < W * 0.6; x++) xs.push([x, col(x)]);
+  const best = xs.reduce((a, b) => (b[1] > a[1] ? b : a));
+  if (best[1] < 225) return { W, H, l: Math.floor(W / 2), r: Math.ceil(W / 2) }; // 흰 틈이 없으면 반으로
+  let l = best[0], r = best[0];
+  while (l > 0 && col(l - 1) > 225) l--;
+  while (r < W - 1 && col(r + 1) > 225) r++;
+  return { W, H, l, r: r + 1 };
+}
+
+const save = async (buf) => {
   n += 1;
   const out = path.join(dir, `bg_${era}_${String(n).padStart(3, '0')}.webp`);
-  await sharp(f).rotate().resize(1080, 1920, { fit: 'cover', position: 'attention' }).webp({ quality: 74 }).toFile(out);
+  await sharp(buf).resize(1080, 1920, { fit: 'cover', position: 'centre' }).webp({ quality: 74 }).toFile(out);
   console.log(out, Math.round(fs.statSync(out).size / 1024) + 'KB');
+};
+
+for (const f of files) {
+  if (!pair) { await save(await trimWhite(await sharp(f).rotate().toBuffer())); continue; }
+  const { W, H, l, r } = await findGap(f);
+  await save(await trimWhite(await sharp(f).extract({ left: 0, top: 0, width: l, height: H }).toBuffer()));
+  await save(await trimWhite(await sharp(f).extract({ left: r, top: 0, width: W - r, height: H }).toBuffer()));
 }

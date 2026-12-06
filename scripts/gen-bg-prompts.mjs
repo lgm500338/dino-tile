@@ -1,7 +1,7 @@
 // 배경 그림 프롬프트 100장 → docs/background-prompts.md
 import fs from 'node:fs';
 
-const STYLE = 'Vertical 9:16 phone game background, painterly digital matte painting, prehistoric world, mysterious and cinematic atmosphere, rich but soft colors. Keep the center of the image calm, simple and slightly dark (game pieces will sit on top of it): no big objects in the middle, detail only near the edges, top sky and bottom ground. Dinosaurs appear only as small or medium figures in the far and middle distance, partly in silhouette, never close-up and never in the center. No people, no text, no letters, no logo, no watermark, no frame, no border, no UI.';
+const STYLE = 'Vertical 9:16 phone game background, painterly digital matte painting, prehistoric world, mysterious and cinematic atmosphere, rich but soft colors. Keep the center of each panel calm, simple and slightly dark (game pieces will sit on top of it): no big objects in the middle, detail only near the edges, top sky and bottom ground. Dinosaurs appear only as small or medium figures in the far and middle distance, partly in silhouette, never close-up and never in the center. No people, no text, no letters, no logo, no watermark, no frame, no border, no UI.';
 
 const ERAS = {
   triassic: {
@@ -61,8 +61,8 @@ const ERAS = {
   },
 };
 
-// 시대별 장면 목록 (장소 × 분위기). 트라이아스기 33, 쥐라기 34, 백악기 33 = 100
-const COUNT = { triassic: 33, jurassic: 34, cretaceous: 33 };
+// 시대별 장면 목록 (장소 × 분위기). 트라이아스기 32, 쥐라기 36, 백악기 32 = 100
+const COUNT = { triassic: 32, jurassic: 36, cretaceous: 32 };
 const scenes = {};
 for (const [era, e] of Object.entries(ERAS)) {
   scenes[era] = [];
@@ -73,24 +73,28 @@ for (const [era, e] of Object.entries(ERAS)) {
     }
   scenes[era] = scenes[era].slice(0, COUNT[era]);
 }
-// 하루 10장: 시대를 섞어서 (트라이아스기·쥐라기·백악기가 고르게 채워지도록)
-const order = [];
-for (let i = 0; order.length < 100; i++) for (const era of ['triassic', 'jurassic', 'cretaceous']) if (scenes[era][i]) order.push(scenes[era][i]);
+// 한 번에 두 장(같은 시대, 나란히). 하루 5번 = 10장. 시대를 돌아가며 섞는다
+const pairs = [];
+for (let i = 0; pairs.length < 50 && i < 40; i += 2) for (const era of ['triassic', 'jurassic', 'cretaceous']) if (scenes[era][i + 1]) pairs.push([scenes[era][i], scenes[era][i + 1]]);
 
-let md = `# 공룡카드 배경 그림 프롬프트 (100장)
+const PAIR = 'Make ONE image that contains TWO separate vertical 9:16 phone game backgrounds placed side by side (left panel and right panel), the whole image is nearly square. Separate the two panels with a thin plain white vertical gap. Each panel is a complete picture on its own. No text or numbers anywhere.';
+const STYLE2 = STYLE.replace('Vertical 9:16 phone game background, ', 'Style for both panels: ');
 
-- **그리는 곳:** Gemini (Grok 도 좋아요). **한 번에 한 장**씩, 세로(9:16)로 받아 주세요.
-- **하루 10장씩**, 10일이면 100장이에요. 순서대로 안 해도 괜찮아요.
-- **올릴 때:** 그림과 함께 번호(예: BG-012)를 알려 주시면 그 시대에 넣어요. 번호를 잊어도 그림을 보고 시대를 골라요.
+let md = `# 공룡카드 배경 그림 프롬프트 (한 번에 2장 × 50번 = 100장)
+
+- **그리는 곳:** Gemini (Grok 도 좋아요). 한 번 요청하면 **세로 그림 두 장이 나란히** 나와요. 정사각형에 가깝게 받아 주세요.
+- **하루 5번(10장)**이면 10일에 100장이에요. 순서대로 안 해도 괜찮아요.
+- **올릴 때:** 그림과 번호(예: BG-07)를 같이 알려 주세요. 제가 가운데를 잘라 두 장으로 나눠 넣어요. 번호를 잊어도 그림을 보고 시대를 골라요.
+- 두 장이 가운데에서 이어져 한 장처럼 나오면 "왼쪽과 오른쪽을 흰 줄로 나눠서 따로 두 장" 이라고 한 번 더 말해 주세요.
+- 가운데는 게임판이 올라가니 각 그림의 **가운데가 비어 있고 조금 어두운** 게 좋아요.
 - 레벨 10개마다 시대가 바뀌고(트라이아스기 → 쥐라기 → 백악기), 같은 시대 그림이 레벨마다 돌아가며 나와요.
-- 가운데는 게임판이 올라가니 **가운데가 비어 있고 조금 어두운** 그림이 좋아요. 가운데에 큰 공룡이 있으면 다시 그려 주세요.
-- Gemini 가 가로로 그리면 "세로 9:16 로 다시" 라고 한 번 더 말해 주세요.
 
 `;
-order.forEach((sc, i) => {
-  if (i % 10 === 0) md += `\n## ${i / 10 + 1}일째\n\n`;
-  const no = String(i + 1).padStart(3, '0');
-  md += `### BG-${no} · ${ERAS[sc.era].ko}\n\n\`\`\`\n${STYLE} Scene: ${sc.setting}, ${sc.mood}. In the distance: ${sc.dino}; far away: ${sc.extra}.\n\`\`\`\n\n`;
+pairs.forEach(([a, b], i) => {
+  if (i % 5 === 0) md += `\n## ${i / 5 + 1}일째\n\n`;
+  const no = String(i + 1).padStart(2, '0');
+  const sc = (x) => `${x.setting}, ${x.mood}. In the distance: ${x.dino}; far away: ${x.extra}.`;
+  md += `### BG-${no} · ${ERAS[a.era].ko} 2장\n\n\`\`\`\n${PAIR} ${STYLE2}\nLEFT panel: ${sc(a)}\nRIGHT panel: ${sc(b)}\n\`\`\`\n\n`;
 });
 fs.writeFileSync('docs/background-prompts.md', md);
-console.log('wrote', order.length);
+console.log('wrote', pairs.length * 2);
