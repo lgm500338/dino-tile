@@ -90,7 +90,7 @@ export const DinoBackground: React.FC<{ levelNumber: number }> = ({ levelNumber 
     <div className="fixed inset-0 -z-0 pointer-events-none overflow-hidden" style={{ background: look.sky }}>
       {img ? (
         // 배경 그림: 아주 천천히 확대·이동 (레벨마다 그림이 바뀐다)
-        <div key={img} className="absolute -inset-[6%] dino-pan dino-fade-in" style={{ backgroundImage: `url(${img})`, backgroundSize: 'cover', backgroundPosition: 'center' }} />
+        <div key={img} className="absolute -inset-[6%] dino-pan dino-fade-in" style={{ backgroundImage: `url(${img})`, backgroundSize: 'cover', backgroundPosition: 'center', filter: 'brightness(0.82) saturate(1.05)' }} />
       ) : (
         <>
           {/* 먼 지평선 (천천히 흘러간다) */}
